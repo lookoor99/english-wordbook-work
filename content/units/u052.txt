@@ -1,0 +1,67 @@
+=UNIT 52 | 写技术方案（RFC / Design Doc）
+
+=GROUP 📝 | 邮件与写作 | 方案文档的骨架
+tip: 海外团队做大改动前，通常要先写一份 design doc 或 RFC 给大家评审。骨架基本固定：Problem statement → Goals / Non-goals → Proposal → Alternatives considered → Risks → Rollout plan。
+tip: 方案文档最被看重的不是答案，而是「为什么」。评审时最常听到的一句：What's the rationale here?（这么做的理由是什么？）
+fam: decide → decision；consider → alternatives considered；goal → non-goal
+w: RFC | /ˌɑːr ef ˈsiː/ | abbr. | 技术提案（征求意见稿） | Request for Comments 的缩写，读 R-F-C。公司内部的 RFC 就是「写下来请大家提意见的方案」。常说 write an RFC、an RFC for the new indexer。 | I'm writing an RFC for the new caching layer. Comments are welcome. | 我在写新缓存层的技术提案，欢迎大家提意见。
+w: design doc | /dɪˈzaɪn dɑːk/ | phr. | 设计文档；技术方案 | design document 的口语说法，和 RFC 基本可以互换。常说 write up a design doc、review a design doc。 | Before we build anything, let's write a short design doc. | 动手之前，我们先写一份简短的设计文档。
+w: problem statement | /ˈprɑːbləm ˌsteɪtmənt/ | phr. | 问题陈述 | 方案文档的第一节：现在哪里有问题、影响多大。写得好的标准：一段话说清，最好带数据。 | The problem statement needs numbers. How slow is it now? | 问题陈述里需要数据，现在到底有多慢？
+w: non-goal | /ˈnɑːn ɡoʊl/ | n. | 非目标；不在本次范围内的事 | 一般写复数 Non-goals，列出「这次明确不做的事」，避免评审时跑题。口语也说 out of scope。 | Supporting Solana is a non-goal for this version. | 支持 Solana 不是这个版本的目标。
+w: alternatives considered | /ɔːlˈtɜːrnətɪvz kənˈsɪdərd/ | phr. | 备选方案（考虑过的其他方案） | 方案文档里的固定小节标题。每个备选方案都要写清为什么没选它，否则评审人一定会问 Did you consider...? | In Alternatives Considered, explain why we didn't just use a hosted service. | 在「备选方案」那一节，说明为什么我们不直接用托管服务。
+w: rationale | /ˌræʃəˈnæl/ | n. | 理由；依据 | 重音在最后：ra-tio-NALE。比 reason 更正式，专指「决定背后的逻辑」：the rationale behind this decision。 | Can you add the rationale for choosing Postgres over MongoDB? | 你能补充一下选 Postgres 而不选 MongoDB 的理由吗？
+
+=GROUP 🏗️ | 架构与设计 | 比较方案、验证能不能做
+tip: 先做 PoC（proof of concept）证明「技术上行得通」，再做 prototype 让人看到「大概长什么样」。两者都可以扔掉重写。
+tip: 评估可行性最自然的问法：Is it feasible? / Is this even feasible in two weeks? 回答：It's feasible, but... / It's not feasible with our current setup.
+w: pros and cons | /ˌproʊz ən ˈkɑːnz/ | phr. | 优缺点；利弊 | 固定顺序，不说 cons and pros。常说 weigh the pros and cons（权衡利弊）。方案文档里常做成一个小表格。 | Let's list the pros and cons of each option in a table. | 我们把每个方案的优缺点列成一个表。
+w: proof of concept | /ˌpruːf əv ˈkɑːnsept/ | phr. | 概念验证（PoC） | 缩写 PoC，读 P-O-C。指快速写一个能跑的小东西，证明思路可行，代码质量不重要。 | I built a quick proof of concept over the weekend, and it works. | 我周末做了一个快速的概念验证，能跑通。
+w: prototype | /ˈproʊtətaɪp/ | n. / v. | 原型；做原型 | 比 PoC 更完整一些，可以给人看、给人用。也能当动词：Let's prototype it first. | The prototype is rough, but you can click through the whole flow. | 原型还很粗糙，但整个流程都能点下去。
+w: evaluate | /ɪˈvæljueɪt/ | v. | 评估 | 比 check 正式，常用于对比方案、工具：evaluate three options、evaluate the results。 | We evaluated three indexing tools before we picked this one. | 我们评估了三个索引工具，最后选了这个。
+w: feasible | /ˈfiːzəbl/ | adj. | 可行的 | 重音在前：FEA-si-ble。technically feasible 技术上可行。名词 feasibility：a feasibility check。 | Is it feasible to migrate everything before the launch? | 上线前把所有东西都迁完，可行吗？
+
+=GROUP 🤝 | 会议与协作 | 风险、上线计划和拍板
+tip: 写风险一定要成对出现：risk + mitigation。只写风险不写对策，评审人会觉得你没想清楚。
+tip: sign off 是动词短语（sign off on the RFC 签字同意），名词写成 sign-off：We need sign-off from security.
+w: risk | /rɪsk/ | n. | 风险 | 常见搭配：the main risk、a low-risk change、reduce the risk。注意 risky 是形容词：That's risky. | The main risk is that the indexer falls behind during traffic spikes. | 主要风险是流量高峰时索引器跟不上。
+w: mitigation | /ˌmɪtɪˈɡeɪʃn/ | n. | 缓解措施；应对方案 | 动词 mitigate（降低、缓解）。方案文档里常写成 Risks and Mitigations 一节。 | As a mitigation, we can fall back to the old API if anything goes wrong. | 作为应对措施，万一出问题我们可以退回旧 API。
+w: rollout plan | /ˈroʊlaʊt plæn/ | phr. | 上线计划；发布计划 | rollout 指逐步上线：a gradual rollout、roll out to 10% of users。动词短语写 roll out（两个词）。 | Our rollout plan is 10% of users first, then everyone next week. | 我们的上线计划是先放给 10% 的用户，下周再全量。
+w: decision | /dɪˈsɪʒn/ | n. | 决定 | make a decision（不说 do a decision）。会议里常说 We need a decision by Friday. 很多团队会写 decision log 记录每个决定。 | We need a decision by Friday, or we'll miss the release. | 我们周五前必须拍板，不然就赶不上这次发布了。
+w: sign off | /ˌsaɪn ˈɔːf/ | phr. | 签字同意；批准 | sign off on something 批准某事；Who needs to sign off? 谁要批？另一个意思是「下线、结束工作」：I'm signing off for today. | Daniel and Priya need to sign off on the RFC before we start. | 开工之前，Daniel 和 Priya 得先批准这份技术提案。
+
+=DIALOGUE
+#52 评审一份 RFC | Aisha 写了一份 RFC，提议用自建索引器代替轮询 RPC 节点。她约资深工程师 Marco 开个视频会，听听他的评审意见。
+@ Aisha, Marco
+A: Hey Marco, thanks for reading my RFC. {Be honest}. How bad is it? | 嘿 Marco，谢谢你看我的技术提案。说实话，有多糟？
+B: {Not bad at all}. The problem statement is really clear. Polling the RPC every ten seconds just doesn't scale. | 一点也不糟。问题陈述写得很清楚。每十秒轮询一次 RPC，确实撑不住了。
+A: Yeah, we hit the rate limit almost every day now. | 是啊，我们现在几乎每天都撞到限流。
+B: One thing, though. Can you add a non-goals section? People will ask about historical data. | 不过有一点。你能加一节「非目标」吗？肯定会有人问历史数据怎么办。
+A: Good call. Migrating old data is {out of scope} for now. I'll {spell that out}. | 好建议。迁移旧数据这次不做。我会写清楚。
+B: Great. And in Alternatives Considered, you only have two options. | 很好。还有，「备选方案」那一节你只写了两个。
+A: A self-hosted indexer and a hosted subgraph. What am I missing? | 自建索引器和托管 subgraph。我漏了什么？
+B: The boring one. Keep polling, but use WebSockets. You should explain why you rejected it. | 最无聊的那个：继续轮询，但改用 WebSocket。你得解释为什么不选它。
+A: Fair. So, more rationale, less "trust me." | 有道理。所以要多写理由，少说「相信我」。
+B: Exactly. A design doc isn't just about the answer. It's about the why. | 没错。设计文档不只是给出答案，更要讲清楚为什么。
+~ 风险和验证
+A: {For what it's worth}, I already built a proof of concept with the self-hosted option. | 顺便说一句，我已经用自建方案做了一个概念验证。
+B: Oh, nice. Does it handle reorgs? | 哦，不错。能处理链重组吗？
+A: In the prototype, yes. It rolls back the last few blocks and indexes them again. | 原型里可以。它会回滚最近几个区块，再重新索引。
+B: Cool. So it's feasible. What's the biggest risk? | 酷。那就是可行的。最大的风险是什么？
+A: The indexer falls behind, and users see old balances. | 索引器跟不上，用户看到的是旧余额。
+B: And the mitigation? | 那应对措施呢？
+A: If it's more than twenty blocks behind, we {fall back to} the RPC. Plus an alert. | 如果落后超过二十个区块，就退回用 RPC，同时触发告警。
+B: Love it. Add a small pros and cons table too. People love tables. | 很好。再加一个优缺点的小表格。大家都爱看表格。
+~ 上线和拍板
+A: Okay. What about the rollout plan? | 好。那上线计划呢？
+B: I'd run it in shadow mode first. Both systems run, and we evaluate the results side by side. | 我建议先跑影子模式。两套系统同时跑，我们把结果放在一起对比评估。
+A: For a week? Then ten percent of users, then everyone? | 跑一周？然后放给 10% 的用户，再全量？
+B: {Sounds about right}. Who needs to sign off? | 听起来差不多。谁需要批准？
+A: You, Daniel from infra, and Priya for the frontend. | 你、基础设施组的 Daniel，还有负责前端的 Priya。
+B: Send it to them today. I want a decision by Friday, so we're not stuck in comments for a month. | 今天就发给他们。我希望周五前能拍板，别在评论里耗一个月。
+A: {Will do}. Thanks, Marco. This really helped. | 好的。谢谢 Marco，帮大忙了。
+* ... is out of scope for this RFC. | ……不在这次方案的范围内 | Mobile support is out of scope for this RFC. | 移动端支持不在这次方案的范围内。
+* We considered ..., but decided against it because ... | 我们考虑过……，但没选，因为…… | We considered Redis, but decided against it because we don't need persistence. | 我们考虑过 Redis，但没选，因为我们不需要持久化。
+* The main risk is ..., and the mitigation is ... | 主要风险是……，应对措施是…… | The main risk is data loss, and the mitigation is daily backups. | 主要风险是数据丢失，应对措施是每天备份。
+* Who needs to sign off on ...? | ……需要谁批准？ | Who needs to sign off on the new database schema? | 新的数据库表结构需要谁批准？
+* I'd like a decision by ..., so ... | 我希望……之前能定下来，这样…… | I'd like a decision by Wednesday, so we can start next sprint. | 我希望周三前能定下来，这样下个 Sprint 就能开工。
+! 一份 RFC 的骨架，背下来就能写自己的方案：Problem statement: what's broken and how bad it is. Goals and non-goals. Proposal. Alternatives considered, with pros and cons and the rationale for our choice. Risks, and a mitigation for each risk. Rollout plan. Who needs to sign off, and when we need a decision. Tip: build a proof of concept first, so everyone knows it's feasible.
