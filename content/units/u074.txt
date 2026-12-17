@@ -1,0 +1,66 @@
+=UNIT 74 | 黑客松和 Web3 社区黑话
+
+=GROUP 🌐 | Web3 社区与行业 | 参加一次黑客松
+tip: 黑客松是转型 Web3 最快的路：认识队友、拿奖金、攒作品集，还常被赞助商直接招走。ETHGlobal 每年办很多场，线上线下都有。
+tip: 赛道和奖项的英文：track（赛道）、prize（奖）、bounty（赞助商专项赏金）、finals（决赛）、demo day（展示日）。
+fam: submit → submission；judge → judging criteria（评审标准）
+w: hackathon | /ˈhækəθɑːn/ | n. | 黑客松 | 介词用 at：at a hackathon。搭配 win a hackathon、an online / in-person hackathon。 | I met my cofounder at a hackathon in Bangkok. | 我是在曼谷的一次黑客松上认识我的联合创始人的。
+w: team up | /ˌtiːm ˈʌp/ | phr. | 组队；联手 | team up with someone。Discord 找队友的标准句：Looking to team up! I'm a frontend dev. | Looking to team up with a Solidity dev. I can handle the frontend and the demo. | 想找一个 Solidity 开发组队，前端和演示我来负责。
+w: pitch | /pɪtʃ/ | n. / v. | 路演；推介 | pitch an idea、a three-minute pitch、pitch deck（路演 PPT）。找工作时也有 elevator pitch（30 秒自我推销）。 | We only get three minutes for the pitch, so show the demo first. | 路演只有三分钟，所以先放演示。
+w: judge | /dʒʌdʒ/ | n. / v. | 评委；评审 | the judges、judging criteria（评审标准）。作动词：Projects are judged on technical difficulty and design. | The judges care more about a working demo than a pretty deck. | 评委更看重能跑的演示，而不是漂亮的 PPT。
+w: prize | /praɪz/ | n. | 奖；奖金 | win a prize、first prize、prize pool（奖池）。别和 price（价格）拼混。 | We won the 5,000-dollar prize on the Base track. | 我们拿了 Base 赛道 5000 美元的奖。
+w: bounty | /ˈbaʊnti/ | n. | 赏金任务 | 黑客松里指赞助商设的专项奖；平时也指社区发布的赏金任务。和 bug bounty（漏洞赏金）意思相近但不一样。 | Uniswap has a bounty for the best v4 hook, so let's aim for that. | Uniswap 给最佳 v4 hook 设了赏金，我们就冲这个。
+w: submission | /səbˈmɪʃn/ | n. | 提交（的作品） | Submissions close at ...（提交截止时间是……）；动词 submit a project。 | Submissions close at 9 a.m. on Sunday, so we need the demo video tonight. | 周日早上 9 点截止提交，所以演示视频今晚就得做好。
+
+=GROUP 👋 | 自我介绍与社交 | 独立开发者怎么被看见
+tip: build in public 是海外独立开发者最主流的获客方式：每周在 X 或 Farcaster 上发进度、数据、踩过的坑。英语不好也没关系，短句 + 截图就够。
+tip: IRL 只用在聊天和社交媒体；邮件和正式场合说 in person：Looking forward to meeting you in person.
+w: build in public | /ˌbɪld ɪn ˈpʌblɪk/ | phr. | 公开构建 | 公开分享开发过程，积累关注和早期用户。常说 I'm building in public。 | I'm building in public, so I post my progress on X every Friday. | 我在公开构建，所以每周五都在 X 上发进度。
+w: side project | /ˈsaɪd ˌprɑːdʒekt/ | phr. | 个人项目；副业项目 | 简历和面试的加分项，面试官常问 Tell me about your side projects。也说 I built it on the side（业余做的）。 | This started as a side project, and now it has 2,000 users. | 这原本是个业余项目，现在有 2000 个用户了。
+w: IRL | /ˌaɪ ɑːr ˈel/ | abbr. | 现实中；线下 | in real life。常说 meet IRL（线下见面）。很口语，正式邮件里用 in person。 | Great chatting online! Hope we can meet IRL at the next ETHGlobal event. | 线上聊得很开心！希望下次 ETHGlobal 活动能线下见面。
+
+=GROUP 🌐 | Web3 社区与行业 | X 和 Discord 上的黑话
+tip: 这些词只在 X、Discord、Telegram 等非正式场合用。面试、客户邮件、正式文档里一律不要用，会显得不专业。
+tip: 看懂比会用更重要：听到 alpha、FOMO、degen 这些词，要能分辨出「这是情绪和炒作，不是技术事实」。
+w: gm | /ˌdʒiː ˈem/ | interj. | 早（good morning） | Web3 圈打招呼的暗号，不管当地几点都能发，回复也是 gm。全小写更地道。还有 gn（晚安）。 | gm everyone! Who's ready for demo day? | 大家早！准备好展示日了吗？
+w: WAGMI | /ˈwæɡmi/ | abbr. | 我们都会成功的 | We're All Gonna Make It。用来互相打气，半开玩笑的语气。反义词 NGMI（Not Gonna Make It）。 | Rough week, but we shipped it. WAGMI. | 这周很难熬，但我们上线了。我们都会成功的。
+w: DYOR | /ˌdiː waɪ oʊ ˈɑːr/ | abbr. | 自己做研究 | Do Your Own Research。常放在推荐后面当免责声明：Not financial advice, DYOR。 | This token looks interesting, but DYOR. I haven't read the contract yet. | 这个代币看着挺有意思，但你自己研究一下，我还没看过合约。
+w: FOMO | /ˈfoʊmoʊ/ | n. | 错失恐惧；怕踏空 | fear of missing out。读 FOH-moh。也作动词：Don't FOMO into it（别冲动追高）。日常也很常用：I have FOMO about that conference. | Don't buy a token just because of FOMO. | 别因为怕踏空就去买一个代币。
+w: FUD | /fʌd/ | n. | 恐慌、不确定和怀疑（负面消息） | fear, uncertainty and doubt，读作一个词 "fud"。spread FUD（散布恐慌）。注意：有些人会把正当的批评也叫 FUD。 | The rumor about the hack was just FUD. All funds are safe. | 被黑的传言只是 FUD，所有资金都是安全的。
+w: degen | /ˈdiːdʒen/ | n. | 赌狗；高风险玩家 | degenerate 的简称，指什么新币都敢冲的人；圈内常拿来自嘲：I'm a degen. | He's a total degen. He buys every new memecoin on day one. | 他是个纯赌狗，每个新 meme 币第一天就买。
+w: alpha | /ˈælfə/ | n. | 内幕消息；领先信息 | 指别人还不知道的有价值信息：share some alpha、an alpha group。不是希腊字母，也不是 alpha 测试版的意思。 | Any alpha on which L2 teams are hiring right now? | 有没有内部消息，现在哪些 L2 团队在招人？
+
+=DIALOGUE
+#74 黑客松找队友 | 前端开发 Leo 在 ETHGlobal 线上黑客松的 Discord 里发帖找队友，Solidity 开发 Sofia 回复了他。
+@ Sofia, Leo
+A: gm Leo! I saw your post in the team-finding channel. Still looking to team up? | 早啊 Leo！我看到你在找队友频道的帖子了。还在找人组队吗？
+B: gm! Yes! I'm a frontend dev. I need someone who's good at Solidity. | 早！是的！我是前端，需要一个擅长 Solidity 的人。
+A: {Perfect match}. I've been writing contracts for three years. Is this your first hackathon? | 正好互补。我写合约三年了。这是你第一次参加黑客松吗？
+B: Yeah. I've done lots of side projects, but never a hackathon. | 对。我做过很多个人项目，但从没参加过黑客松。
+A: You'll love it. So, which prize are we going for? | 你会喜欢的。那我们冲哪个奖？
+B: The Base track has a bounty for consumer apps. Ten thousand dollars. | Base 赛道有一个消费类应用的赏金，一万美元。
+A: Nice. What's the idea? | 不错。点子是什么？
+B: A group savings app. Friends save together in USDC, and nobody needs to know about gas. | 一个群组储蓄应用。朋友们一起存 USDC，谁都不需要懂 Gas。
+A: {I'm in}. Let's do this. | 算我一个。干吧。
+~ 截止前的深夜
+B: Okay, it's 2 a.m. and the contract keeps reverting. {I'm losing it}. | 好吧，凌晨两点了，合约一直回滚。我要崩溃了。
+A: Ha, {welcome to hackathons}. Found it. Wrong token address. Fixed. | 哈，欢迎来到黑客松。找到了，代币地址写错了，已经修好。
+B: You're a legend. When's the submission deadline again? | 你太强了。提交截止时间是几点来着？
+A: 9 a.m. We need a demo video and the GitHub link. | 早上九点。要一个演示视频和 GitHub 链接。
+B: And the pitch? | 那路演呢？
+A: Only if we make the finals. Three minutes, live, in front of the judges. | 进了决赛才要。三分钟，现场，在评委面前讲。
+B: Okay. I'll {keep it simple}: problem, demo, why now. | 好。我会讲得简单点：问题、演示、为什么是现在。
+A: Love it. And hey, stay off Discord tonight. Too much FOMO and FUD. | 很好。还有，今晚别刷 Discord 了，全是 FOMO 和 FUD。
+B: Ha, someone just posted "alpha" about a new memecoin. Total degen stuff. | 哈，刚有人发了一个新 meme 币的「内幕」，纯赌狗行为。
+A: Classic. Not financial advice, DYOR... now {get back to work}! | 经典。不构成投资建议，自己研究吧……快回去干活！
+~ 结果出来了
+B: Sofia! We made the finals! | Sofia！我们进决赛了！
+A: No way! WAGMI! | 不会吧！我们都会成功的！
+B: Win or lose, I want to keep working on this. Maybe build in public on X? | 不管输赢，我都想继续做下去。要不在 X 上公开构建？
+A: {Hundred percent}. And we have to meet IRL at the next ETHGlobal event. | 百分之百支持。而且下次 ETHGlobal 活动我们一定要线下见一面。
+B: Deal. First coffee's on me. | 一言为定。第一杯咖啡我请。
+* Still looking to ...? | 还在找……吗？ | Still looking to hire a frontend dev for the hackathon? | 黑客松还在找前端开发吗？
+* I'm a ... I need someone who's good at ... | 我是……，需要一个擅长……的人 | I'm a backend dev. I need someone who's good at design. | 我是后端，需要一个擅长设计的人。
+* Which ... are we going for? | 我们冲哪个……？ | Which track are we going for this time? | 这次我们冲哪个赛道？
+* Win or lose, I want to ... | 不管输赢，我都想…… | Win or lose, I want to finish the mobile version. | 不管输赢，我都想把移动版做完。
+! 背熟这段 3 分钟黑客松路演开头：Hi judges, we're Team Piggy. The problem: saving money with friends is awkward and slow. Here's our demo. (show it) Why now? Stablecoins on L2s are fast and almost free. Users never see gas. Thank you, we'd love your feedback!
