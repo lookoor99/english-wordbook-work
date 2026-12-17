@@ -1,0 +1,65 @@
+=UNIT 9 | 周一早上的闲聊
+
+=GROUP 👋 | 自我介绍与社交 | 会前寒暄：开个好头
+tip: 海外团队开会前常有 2–3 分钟闲聊，这是和同事建立关系的好机会。最安全的话题：天气、周末、假期、宠物、美食。避开：工资、政治、年龄、婚育。
+tip: How's it going? 不是真的要听你详细汇报，回答 Not bad, you? / Pretty good, thanks! 就够了，然后记得反问一句。
+w: small talk | /ˈsmɔːl tɔːk/ | phr. | 闲聊；寒暄 | make small talk 寒暄。不可数，不说 a small talk。 | I'm not great at small talk, but I'm working on it. | 我不太擅长寒暄，不过在练。
+w: how's it going | /ˌhaʊz ɪt ˈɡoʊɪŋ/ | phr. | 最近怎么样；你好 | 比 How are you? 更随意，见面打招呼就用它。回答 Good / Not bad，再反问 How about you? | Hey Tom, how's it going? | 嗨 Tom，最近怎么样？
+w: not bad | /ˌnɑːt ˈbæd/ | phr. | 还不错 | not bad 在英文里是正面的，有时就是「挺好」的意思。语调上扬听起来更积极。 | Not bad, thanks. A bit busy, but good. | 还不错，谢谢。有点忙，但挺好的。
+w: weather | /ˈweðər/ | n. | 天气 | 不可数：nice weather，不说 a nice weather。和 whether 发音一样。 | How's the weather in Lisbon? Still warm? | 里斯本天气怎么样？还暖和吗？
+w: sunny | /ˈsʌni/ | adj. | 晴朗的；阳光充足的 | It's sunny today。sun 双写 n 再加 y。 | It's finally sunny here, so I'm working from the balcony. | 这边终于出太阳了，我在阳台上办公。
+w: rainy | /ˈreɪni/ | adj. | 下雨的；多雨的 | a rainy day 雨天；正在下雨更常说 It's raining。 | It's been rainy all week, so I haven't left the house. | 下了一整周雨，我都没出门。
+
+=GROUP 🏠 | 远程工作与生活 | 周末干了什么
+tip: 周一被问 How was your weekend? 别只回一个 Good。加一句细节，对话就能接下去：It was great. I went hiking with some friends.
+tip: chill 在口语里非常常用：a chill weekend（悠闲的周末）/ Just chilling（就是在放松）/ He's really chill（他人很随和）。
+w: weekend | /ˈwiːkend/ | n. | 周末 | 美式说 on the weekend / on weekends；英式说 at the weekend。 | How was your weekend? Do anything fun? | 周末过得怎么样？干了什么好玩的吗？
+w: long weekend | /ˌlɔːŋ ˈwiːkend/ | phr. | 三天连休的周末；小长假 | 周五或周一放假，连起来休三天。放假前常说 Have a great long weekend! | Monday's a public holiday in the UK, so it's a long weekend for them. | 英国周一是公共假期，所以他们那边是个三天周末。
+w: hang out | /ˌhæŋ ˈaʊt/ | phr. | 一起玩；待在一起 | hang out with friends。不一定做什么具体的事，就是一起待着。过去式 hung out。 | We usually hang out at a coffee shop near the office. | 我们一般在办公室附近的咖啡店待着。
+w: relax | /rɪˈlæks/ | v. | 放松 | 直接用，不说 relax myself。也可以说 unwind。 | I just stayed home and relaxed. | 我就在家里放松了一下。
+w: chill | /tʃɪl/ | adj. / v. | 悠闲的；放松 | 很口语。chill out 放松一下；a chill weekend 悠闲的周末。 | It was a pretty chill weekend. I mostly read and slept. | 周末挺悠闲的，主要就是看书睡觉。
+w: go out | /ˌɡoʊ ˈaʊt/ | phr. | 出去玩；出门 | 一般指出去吃饭、喝酒、娱乐：go out for dinner / drinks。 | We went out for dinner on Saturday. | 我们周六出去吃了顿饭。
+w: trip | /trɪp/ | n. | 旅行；出行 | 多指短途出行：take a trip / go on a trip。business trip 出差。 | I'm taking a short trip to Japan next month. | 我下个月要去日本玩几天。
+
+=GROUP 👋 | 自我介绍与社交 | 聊爱好，以及怎么转话题
+tip: by the way 用来引出一个新话题；anyway 用来把话题拉回正事。会前闲聊结束时说一句 Anyway, let's get started.
+tip: fun 和 funny 不一样：fun 是「好玩的」，funny 是「好笑的」。It was fun = 很好玩；It was funny = 很搞笑。
+w: hobby | /ˈhɑːbi/ | n. | 爱好 | 口语里更常问 What do you do for fun? 比 What's your hobby? 自然。 | My only hobby right now is building side projects. | 我现在唯一的爱好就是做业余项目。
+w: hiking | /ˈhaɪkɪŋ/ | n. | 徒步；爬山 | go hiking 去徒步，不说 go to hiking。中国人周末说的「爬山」，大多就是 hiking。 | We went hiking near Hangzhou on Sunday. | 我们周日在杭州附近爬山了。
+w: fun | /fʌn/ | adj. / n. | 好玩的；乐趣 | It was fun / Have fun! 作名词不可数，不说 a fun；但 a fun weekend 里的 fun 是形容词，可以。 | Have fun at the hackathon! | 黑客松玩得开心！
+w: by the way | /ˌbaɪ ðə ˈweɪ/ | phr. | 顺便说一下 | 引出新话题；聊天里常缩写成 BTW。 | By the way, did you see the new design? | 顺便问一下，你看到新设计了吗？
+w: anyway | /ˈeniweɪ/ | adv. | 好了，话说回来 | 结束闲聊、回到正题最常用。尽量别写成 anyways，太随意。 | Anyway, let's get back to the release plan. | 好了，我们回到发布计划吧。
+
+=DIALOGUE
+#9 周一会前的五分钟闲聊 | 周一早上站会还没开始，伦敦的产品经理 Tom 和成都的前端开发 Lily 先进了会，等其他人的时候聊了几句。
+@ Tom, Lily
+A: Morning, Lily! Well, afternoon for you. {How's it going}? | 早啊 Lily！哦，你那边是下午了。最近怎么样？
+B: Not bad, thanks! How about you? | 还不错，谢谢！你呢？
+A: Good, good. Just a bit sleepy. {Classic Monday}. | 挺好的，就是有点困。典型的周一。
+B: Ha, {I know the feeling}. How's the weather in London? | 哈，我懂。伦敦天气怎么样？
+A: Rainy, as usual. It's been grey for like two weeks. | 下雨，老样子。已经阴了快两周了。
+B: Oh no. It's really sunny here today. I'll send you some sunshine. | 哦不。我这边今天大太阳，给你寄点阳光过去。
+A: Please do! So, how was your weekend? | 求你了！那你周末过得怎么样？
+~ 周末干了什么
+B: It was a long weekend for me, actually. I took Friday off. | 其实我这周是三天周末，周五请了假。
+A: Nice! Did you go anywhere? | 不错！去哪儿玩了吗？
+B: Yeah, a short trip to the mountains with some friends. We went hiking. | 嗯，和几个朋友去山里玩了几天，我们去徒步了。
+A: {That sounds amazing}. Was it hard? | 听起来太棒了。累吗？
+B: Super hard! My legs still hurt. But it was really fun. | 超级累！我腿现在还疼。不过特别好玩。
+A: Ha, {I bet}. My weekend was more chill. I mostly stayed home and relaxed. | 哈，想得到。我的周末就悠闲多了，基本在家放松。
+B: That sounds nice too. Did you go out at all? | 那也不错。有出门吗？
+A: Just on Saturday. I met some old friends at a pub near my place. | 只有周六出去了一下，在家附近的酒吧见了几个老朋友。
+B: Fun! Do you hang out with them a lot? | 好玩！你们经常一起玩吗？
+A: Maybe once a month. Everyone's too busy with kids now. | 大概一个月一次吧。现在大家都忙着带孩子。
+~ 回到正题
+A: By the way, what other hobbies do you have? Besides hiking, I mean. | 对了，你还有什么别的爱好？我是说除了徒步。
+B: I play badminton, and I'm learning to cook Italian food. | 我打羽毛球，最近还在学做意大利菜。
+A: {No way}! You should post your pasta photos in the #random channel. | 真的假的！你应该把你做的意面照片发到 #random 频道。
+B: Ha, only if they look good! I'm still practicing my small talk in English, so thanks for chatting. | 哈，做得好看才发！我还在练英文闲聊，谢谢你陪我聊。
+A: You're doing great. Anyway, looks like everyone's here. {Let's get started}. | 你说得很好啊。好了，看来人都到齐了，我们开始吧。
+* How was your weekend? Do anything fun? | 周末过得怎么样？干了什么好玩的吗？ | Hey Priya, how was your weekend? Do anything fun? | 嗨 Priya，周末怎么样？干了啥好玩的吗？
+* It was ... I went ... with ... | 挺……的，我和……去了…… | It was great. I went to a food market with my family. | 挺好的，我和家人去逛了个美食市集。
+* That sounds ...! | 听起来……！ | That sounds relaxing! I need a weekend like that. | 听起来好放松！我也需要这样一个周末。
+* By the way, ...? | 对了，……？ | By the way, are you joining the team call on Friday? | 对了，你参加周五的团队会吗？
+* Anyway, let's ... | 好了，我们…… | Anyway, let's get back to the sprint board. | 好了，我们回到 sprint 看板吧。
+! 周一被问 How was your weekend? 的万能回答，「回答 + 一个细节 + 反问」：It was great, thanks! It was a long weekend, so I took a short trip and went hiking with some friends. It was really fun, but my legs still hurt. How about you? Did you do anything fun?
