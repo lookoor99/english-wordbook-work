@@ -1,0 +1,62 @@
+=UNIT 19 | 道歉、感谢和夸人
+
+=GROUP 💬 | 沟通与表达 | 道歉：从轻到重，以及回应别人的道歉
+tip: 道歉要分轻重：Oops（发错消息）→ My bad（小失误）→ That was my mistake / my fault（认错）→ I apologize for ...（对客户、正式场合）→ I take responsibility（大事故）。
+tip: 别人向你道歉，轻松回一句：No worries, it happens. 对方会松一口气。
+fam: apologize → apology；mistake → make a mistake；responsible → responsibility
+w: oops | /uːps/ | interj. | 哎呀（小失误） | 只用于小错：Oops, wrong channel!（发错群了）。严重的事别用，会显得不当回事。 | Oops, wrong channel. Please ignore! | 哎呀，发错频道了，请忽略！
+w: my bad | /ˌmaɪ ˈbæd/ | phr. | 我的错；怪我 | 非常口语，只用于同事之间的小错。对客户或严重问题要说 That's my mistake 或 I apologize。 | My bad, I forgot to push the latest commit. | 怪我，忘了推最新的提交。
+w: mistake | /mɪˈsteɪk/ | n. | 错误 | make a mistake，不说 do a mistake。认错：That was my mistake. 比 sorry 更有担当。 | I made a mistake in the migration script. Fixing it now. | 我的迁移脚本写错了，正在修。
+w: fault | /fɔːlt/ | n. | 过错；责任 | It's my fault. 主动认错；It's not your fault. 安慰同事。末尾的 l 和 t 都要发出来。 | It's not your fault. The docs were wrong. | 这不怪你，是文档写错了。
+w: apologize | /əˈpɑːlədʒaɪz/ | v. | 道歉 | 比 sorry 正式，用于客户和严重情况：apologize for sth / apologize to sb。英式拼写 apologise。 | I apologize for the delay. The fix will be live by tomorrow. | 抱歉耽误了，修复明天之前会上线。
+w: inconvenience | /ˌɪnkənˈviːniəns/ | n. | 不便；麻烦 | 客户邮件固定搭配：Sorry for the inconvenience. / We apologize for any inconvenience. 同事之间用会显得太客套。 | We apologize for any inconvenience during the maintenance window. | 维护期间给您带来的不便，我们深表歉意。
+w: take responsibility | /ˌteɪk rɪˌspɑːnsəˈbɪləti/ | phr. | 承担责任 | take responsibility for sth。事故复盘里加 full 更有分量：I take full responsibility. 显得成熟、有担当。 | I want to take responsibility for the outage. Here's what happened. | 这次故障我来承担责任。下面是经过。
+w: it happens | /ɪt ˈhæpənz/ | phr. | 常有的事；没关系 | 别人道歉时的安慰：No worries, it happens.（谁都会遇到）。语气轻松，同事之间很常用。 | No worries, it happens. Just revert it and we're good. | 没事，常有的事。回滚一下就好了。
+
+=GROUP 🙂 | 情绪与评价 | 感谢和夸奖，以及回应别人的感谢
+tip: 夸人要具体：Great job on the demo! 比单独一句 Great job! 真诚得多。在频道里公开夸人，是远程团队里很重要的文化。
+tip: 把功劳让给别人很加分：All the credit goes to Marco.
+w: grateful | /ˈɡreɪtfl/ | adj. | 感激的 | be grateful for sth / to sb。比 thankful 更常用于职场。拼写是 grate-，不是 great-。 | I'm really grateful for your patience while I was learning the codebase. | 我熟悉代码库的这段时间，真的很感谢你的耐心。
+w: shout-out | /ˈʃaʊt aʊt/ | n. | 公开点名表扬 | 团队会和 Slack 里很常见：Big shout-out to Priya for ...! 也说 give a shout-out to sb。 | Big shout-out to Priya for fixing the outage so fast! | 大大表扬一下 Priya，故障修得这么快！
+w: kudos | /ˈkuːdoʊz/ | n. | 赞扬；点赞 | 形式像复数，其实是单数名词。Kudos to the team! 比 congratulations 轻松，很多公司 Slack 有 #kudos 频道。 | Kudos to the QA team for catching that bug before the release. | 给 QA 团队点赞，发版前抓到了那个 bug。
+w: credit | /ˈkredɪt/ | n. | 功劳；认可 | give sb credit（承认某人的功劳）；All the credit goes to ...（功劳都是……的）。take credit for 是「揽功」，常带贬义。 | All the credit goes to Marco. He did the hard part. | 功劳都是 Marco 的，难的部分是他做的。
+w: great job | /ˌɡreɪt ˈdʒɑːb/ | phr. | 干得好 | 最通用的夸奖。加 on + 具体的事更真诚：Great job on the demo! | Great job on the demo yesterday. The client loved it. | 昨天的演示做得太好了，客户很喜欢。
+w: well done | /ˌwel ˈdʌn/ | phr. | 做得好 | 稍正式，多用于结果和全体：Well done, everyone. 英式英语里更常见。 | The launch went smoothly. Well done, everyone! | 上线很顺利。大家都辛苦了，干得好！
+w: nice work | /ˌnaɪs ˈwɜːrk/ | phr. | 干得不错 | 同事之间轻松的夸奖，PR 评论里很常见：Nice work! LGTM. | Nice work on the refactor. It's so much easier to read now. | 重构做得不错，现在读起来轻松多了。
+w: don't mention it | /ˌdoʊnt ˈmenʃən ɪt/ | phr. | 不客气；小事一桩 | 回应感谢，比 You're welcome 随意。同事之间也常说 No problem / Anytime / Happy to help。 | "Thanks for staying late." "Don't mention it." | 「谢谢你留到这么晚。」「小事一桩。」
+
+=DIALOGUE
+#19 闯祸之后 | 早上 Ravi 的一次部署让支付页挂了二十分钟。问题修好后，组长 Sam 和他开了个简短的电话会。
+@ Sam, Ravi
+A: Hey Ravi. So, {that was quite a morning}. | 嘿 Ravi。今天早上真够呛的。
+B: Yeah. I'm really sorry, Sam. It was my fault. I deployed without running the full tests. | 是啊。真的很抱歉，Sam。是我的错，我没跑完整测试就部署了。
+A: Hey, it happens. Everyone breaks production at least once. | 嘿，常有的事。每个人都至少搞挂过一次生产环境。
+B: Thanks. But I want to take responsibility for it. I'll write the postmortem. | 谢谢。但我想担起这个责任，复盘报告我来写。
+A: I appreciate that. So what exactly was the mistake? | 谢谢你。那具体是哪里出错了？
+B: I used the staging API key in production. {Rookie mistake}. | 我在生产环境用了 staging 的 API key。新手才犯的错。
+A: Ah, okay. {Easy to miss}. | 啊，好吧。这个很容易漏。
+B: "Oops" is not the word I used this morning, to be honest. | 说实话，我今天早上骂的可不是 "oops" 这么温和的词。
+A: Ha! {I bet}. | 哈！我猜也是。
+~ 给客户的道歉
+B: Should we email the clients? | 我们要给客户发邮件吗？
+A: Yes. Can you write something short? | 要。你能写个简短的吗？
+B: Sure. Something like "We apologize for the inconvenience. The issue is now fixed." | 好。大概就是 "We apologize for the inconvenience. The issue is now fixed."
+A: Perfect. {Keep it simple}. No technical details. | 完美。简单点，别放技术细节。
+B: Got it. And my bad on the late Slack update. I should have posted earlier. | 明白。还有 Slack 上通知晚了也怪我，我应该早点发的。
+~ 夸夸大家
+A: Okay, now the good part. Priya found the bug in ten minutes. That was amazing. | 好，说点好的。Priya 十分钟就找到了 bug，太厉害了。
+B: Yeah, she deserves a big shout-out. | 对，她值得被大大表扬一下。
+A: Agreed. I'll post kudos in the team channel. A big "well done" to everyone. | 同意。我会在团队频道里给她点赞，再跟大家说一声辛苦了、干得好。
+B: And Tom handled the rollback. Give him some credit too. | 还有 Tom 处理的回滚，也要提一下他的功劳。
+A: Of course. And honestly, you did a great job on the fix. | 当然。说实话，你的修复也做得很好。
+B: Really? Thanks. I'm grateful you're not mad. | 真的吗？谢谢。你没生气，我挺感激的。
+A: Don't mention it. {You owned it}. That matters more. | 小事一桩。你认了、扛了，这才更重要。
+B: Thanks. I'll post the postmortem by EOD. | 谢谢。我今天下班前把复盘发出来。
+A: Nice work. Oh, and next time? Run the tests. | 不错。哦对了，下次呢？记得跑测试。
+B: Ha. {Never again}. | 哈，再也不敢了。
+* Sorry, my bad. I ... | 抱歉，怪我，我…… | Sorry, my bad. I sent the wrong link. Here's the right one. | 抱歉，怪我，发错链接了，这个才是对的。
+* I apologize for ... | 对……深表歉意（正式） | I apologize for the late reply. I was traveling. | 抱歉回复晚了，我在出差。
+* Big shout-out to ... for ... | 大大表扬一下……，感谢他…… | Big shout-out to Yuki for writing the new docs. | 大大表扬一下 Yuki，新文档是她写的。
+* Great job on ...! | ……做得太棒了！ | Great job on the release notes! Super clear. | 发版说明写得太好了！特别清楚。
+* All the credit goes to ... | 功劳都是……的 | All the credit goes to the design team. I just built it. | 功劳都是设计团队的，我只是把它做出来。
+! 道歉分轻重：Oops（发错消息）→ My bad（小失误）→ It was my mistake / my fault（认错）→ We apologize for the inconvenience（对客户）→ I take responsibility（大事故）。别人道歉你回：No worries, it happens. 夸人要具体：Great job on ...! / Big shout-out to ... for ...! 别人谢你：Don't mention it.
