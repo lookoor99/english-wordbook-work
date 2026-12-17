@@ -1,0 +1,65 @@
+=UNIT 13 | 工作常用动词（二）：改东西
+
+=GROUP 🧑‍💻 | 编码与工具 | 从无到有：创建、开发、添加
+tip: 「做一个功能 / 产品」英语说 build，不说 make：We're building a payments app. 「建工单、建分支」用 create：create a ticket / create a branch。
+tip: use 作动词读 /juːz/（尾音像 z），作名词读 /juːs/。reuse 同理。
+fam: use → reuse → reusable；build → built → the build
+w: create | /kriˈeɪt/ | v. | 创建；新建 | create a branch / a ticket / a channel。注意「开 PR」更地道的说法是 open a PR。 | Can you create a ticket for this so we don't forget? | 你能为这个建个工单吗？免得忘了。
+w: build | /bɪld/ | v. / n. | 开发；构建 | 两个意思：「做出来」We're building a wallet app；「编译打包」The build failed。过去式 built。 | We built the first version in just three weeks. | 第一个版本我们只用了三周就做出来了。
+w: add | /æd/ | v. | 添加；加上 | add A to B。拉人进群也用它：Can you add me to the channel? | I added a loading spinner to the submit button. | 我给提交按钮加了一个加载动画。
+w: use | /juːz/ | v. | 使用 | 介绍技术栈最常用：We use Next.js for the frontend. 别说 We use Next.js to do the frontend，直接 for 就行。 | We use Foundry for testing our contracts. | 我们用 Foundry 测试合约。
+w: reuse | /ˌriːˈjuːz/ | v. | 复用 | reuse a component / code。形容词 reusable：a reusable hook。Code Review 常见：Can we reuse the existing modal? | Let's reuse the modal from the settings page instead of building a new one. | 直接复用设置页的弹窗吧，别再新做一个了。
+w: set | /set/ | v. | 设置；设定 | set A to B：set the timeout to 30 seconds。过去式还是 set。set up（两个词）是「搭建、配置」。 | I set the timeout to 30 seconds, but it still fails sometimes. | 我把超时设成了 30 秒，但有时候还是会失败。
+
+=GROUP 🧑‍💻 | 编码与工具 | 改一改：改进、删掉、替换、微调
+tip: 「做改动」说 make changes，不说 do changes。提交前常问：Can you push your changes?
+tip: replace A with B 是「用 B 换掉 A」，A 是旧的、B 是新的，顺序别搞反。
+fam: improve → improvement；compare → compared to → comparison
+w: change | /tʃeɪndʒ/ | n. / v. | 改动；修改 | 名词常用复数：I made a few changes. / push your changes。breaking change 是「不兼容的改动」。 | I made a few small changes to the API response. | 我对接口返回做了几处小改动。
+w: improve | /ɪmˈpruːv/ | v. | 改进；提升 | improve performance / the UX / the docs。名词 improvement：This is a big improvement. PR 描述常用。 | This PR improves the load time by about 40%. | 这个 PR 把加载时间提升了大约 40%。
+w: remove | /rɪˈmuːv/ | v. | 删除；去掉 | 删代码、删依赖、删功能开关都用 remove；delete 更多指删数据、删文件。remove unused imports 删掉没用的 import。 | I removed the old feature flag because nobody uses it anymore. | 我把旧的功能开关删了，已经没人用了。
+w: replace | /rɪˈpleɪs/ | v. | 替换 | replace A with B（用 B 换掉 A）。技术选型常说 We should replace X with Y. | We should replace Moment.js with date-fns to cut the bundle size. | 我们应该把 Moment.js 换成 date-fns，减小打包体积。
+w: adjust | /əˈdʒʌst/ | v. | 微调；调整 | 强调「小幅度」：adjust the padding / adjust the wording / adjust the timeline。改动大就用 change。 | Can you adjust the spacing a little? It looks tight on mobile. | 间距能稍微调一下吗？手机上看着有点挤。
+w: compare | /kəmˈper/ | v. | 比较；对比 | compare A with B 或 compare A to B，基本通用。GitHub 上的 Compare 就是看两个分支的差异。 | I compared the two libraries, and viem is a lot lighter. | 我对比了这两个库，viem 轻量很多。
+
+=GROUP 🐞 | 调试与测试 | 修好它，别搞坏别的
+tip: 开发者最常说的一句：Did I break something? 过去式 broke，过去分词 broken：The build is broken.
+tip: avoid 后接 -ing：avoid using any，不说 avoid to use（中式英语高发）。
+fam: fix → fixed → a quick fix；break → broke → broken
+w: fix | /fɪks/ | v. / n. | 修复 | fix a bug；名词 a quick fix（临时修一下）、a proper fix（彻底修好）。PR 标题常写 Fix wallet disconnect on refresh。 | I fixed the bug where the wallet disconnects on refresh. | 我修好了刷新页面钱包就断开的那个 bug。
+w: break | /breɪk/ | v. | 搞坏；弄崩 | 开发者口语：This change breaks the build. / Did I break something? 过去式 broke，过去分词 broken。 | Sorry, my last commit broke the build. I'm on it. | 抱歉，我上一个提交把构建搞挂了，我在修。
+w: keep | /kiːp/ | v. | 保留；继续 | keep + 名词：keep the old endpoint for now（先留着）；keep + -ing：It keeps failing.（老是失败）。 | Let's keep the old endpoint for now so the mobile app doesn't break. | 旧接口先留着吧，免得手机端出问题。
+w: avoid | /əˈvɔɪd/ | v. | 避免 | avoid + -ing。Code Review 里委婉地提要求：Try to avoid ... / We usually avoid ...。 | Try to avoid using "any" in TypeScript if you can. | TypeScript 里尽量别用 "any"。
+
+=DIALOGUE
+#13 一个小改动搞崩了结账页 | ChainPay 的前端 Yuki 早上改了表单组件，结果 staging 上的结账页白屏了。后端 Marco 拉她开了个 Slack huddle 一起看。
+@ Marco, Yuki
+A: Hey Yuki, {got a sec}? The checkout page is showing a blank screen on staging. | 嘿 Yuki，有空吗？staging 上的结账页白屏了。
+B: Oh no. Did I break it? I merged a form change this morning. | 啊不会吧，是我搞坏的吗？我早上合了一个表单的改动。
+A: Maybe. What did you change? | 有可能。你改了什么？
+B: I replaced the old input with our new TextField. And I removed a few props. | 我把旧的输入框换成了新的 TextField，还删了几个 prop。
+A: That's probably it. Checkout still uses the old onBlur prop. | 估计就是这个。结账页还在用旧的 onBlur。
+B: Ugh, {my bad}. I'll fix it right now. | 唉，我的锅，我马上修。
+A: {No rush}, it's only staging. Can you add it back for now? | 不急，只是 staging。能先把它加回来吗？
+B: Sure. I'll keep the old prop until we update every form. | 好。在所有表单改完之前，我先把旧的 prop 留着。
+~ 顺手改进一下
+A: While you're in there, can we improve the error messages too? | 你既然在改那块，能不能顺便把错误提示也改进一下？
+B: Yeah. I want to reuse the ones from the signup form. They're much clearer. | 行。我想复用注册表单的那些提示，清楚多了。
+A: Good idea. Just adjust the wording for payments. | 好主意。针对支付场景把措辞调一下就行。
+B: Got it. Should I create a separate PR for that? | 明白。要不要单独开一个 PR？
+A: Yes, please. Small PRs are easier to review. | 要的，小 PR 好 review。
+B: Also, the timeout is set to 5 seconds. Users on slow networks keep failing. | 还有，超时现在设的是 5 秒，网慢的用户老是失败。
+A: Hmm. Let's compare the numbers first. Check how long most requests take. | 嗯，先对比一下数据，看看大部分请求要多久。
+~ 下次怎么避免
+B: Okay. And how do I avoid this next time? | 好。那下次我怎么避免这种情况？
+A: Run the checkout tests before you merge. They would have caught it. | 合并之前跑一下结账的测试，本来是能抓到这个问题的。
+B: Right. {Lesson learned}. | 对，长记性了。
+A: Honestly, we should build a smoke test for checkout. It's our most important page. | 说实话，我们应该给结账页做个冒烟测试，这是我们最重要的页面。
+B: Agreed. I'll {put it on my list}. | 同意，我记到我的待办里。
+A: Cool. {Ping me} when the fix is up, and I'll review it. | 好。修复提上来了就戳我一下，我来 review。
+* I replaced A with B. | 我把 A 换成了 B | I replaced the old date picker with a native input. | 我把旧的日期选择器换成了原生输入框。
+* Did I break something? | 是我搞坏了什么吗？ | The tests are all red. Did I break something? | 测试全红了，是我搞坏了什么吗？
+* While you're in there, can you ...? | 你既然在改那块，能不能顺便……？ | While you're in there, can you rename that variable? | 你既然在改那里，能不能顺便把那个变量改个名？
+* Let's keep ... for now. | ……先留着吧 | Let's keep the old API for now and remove it next sprint. | 旧接口先留着，下个迭代再删。
+* Try to avoid + -ing | 尽量别…… | Try to avoid pushing straight to main. | 尽量别直接推到 main 分支。
+! 一个 PR 的一生：create a branch，change the code，add tests，fix what you break，improve and reuse what's there，compare before and after，keep it small，avoid surprises.
