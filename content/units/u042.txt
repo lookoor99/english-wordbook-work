@@ -1,0 +1,66 @@
+=UNIT 42 | CI/CD 和 DevOps
+
+=GROUP 🚀 | 部署与运维 | 流水线：从 push 到绿灯
+tip: 同事说 CI is red / CI is failing 就是流水线挂了；CI is green / the build is green 就是全部通过。合并前最常问的一句：Is CI green?
+tip: 测试偶尔失败、重跑又好了，叫 flaky test。这时候大家会说 Just retry it 或 Re-run the job。
+fam: trigger → triggered；retry → re-run；build → green build / red build / broken build
+w: CI/CD | /ˌsiː ˈaɪ ˌsiː ˈdiː/ | abbr. | 持续集成/持续交付 | 按字母读：C-I-C-D。CI = continuous integration，CD = continuous delivery 或 deployment。口语里 CI 常直接指「那条流水线」：CI is broken again. | We set up CI/CD in the first week, so every merge goes to staging automatically. | 我们第一周就搭好了 CI/CD，所以每次合并都会自动部署到预发布环境。
+w: pipeline | /ˈpaɪplaɪn/ | n. | 流水线 | the pipeline passed / failed / is running。在 GitHub Actions 里叫 workflow，在 GitLab 里就叫 pipeline。 | The pipeline failed on the lint step. Can you take a look? | 流水线在 lint 那一步挂了，你能看一下吗？
+w: job | /dʒɑːb/ | n. | 任务（流水线里的一个步骤） | 一条流水线由多个 job 组成：the test job、the build job。排查时先问 Which job failed? | The test job takes twelve minutes. We should split it. | 测试任务要跑十二分钟，我们应该把它拆开。
+w: trigger | /ˈtrɪɡər/ | v. / n. | 触发 | A triggers B：A push to main triggers a deploy。手动跑一次说 trigger a build manually。 | Merging to main triggers a deploy to staging. | 合并到 main 会触发部署到预发布环境。
+w: green build | /ˌɡriːn ˈbɪld/ | phr. | 构建通过（绿了） | 对应 red build / broken build（挂了）。团队规矩常说 Keep main green（保持主分支一直是绿的）。 | We finally have a green build after two days of failures. | 挂了两天之后，构建终于绿了。
+w: retry | /ˌriːˈtraɪ/ | v. / n. | 重试 | 重音在后：re-TRY。CI 里也常说 re-run。名词：It passed on the second retry。 | The test is flaky. Just retry the job and it should pass. | 这个测试时好时坏，重跑一下任务应该就过了。
+w: script | /skrɪpt/ | n. | 脚本 | a build script、a deploy script、run the script。前端常说 npm scripts。 | I wrote a small script to clean up old test data. | 我写了个小脚本来清理旧的测试数据。
+w: artifact | /ˈɑːrtɪfækt/ | n. | 构建产物 | build artifacts：流水线生成的文件（打包结果、测试报告、二进制）。upload / download artifacts。不是「艺术品」的意思。 | The test reports are saved as artifacts, so you can download them from the run page. | 测试报告保存成了构建产物，可以在运行页面下载。
+w: cache | /kæʃ/ | n. / v. | 缓存 | 发音和 cash 一样，不读「卡西」。cache hit / cache miss、clear the cache。排查怪问题的万能第一步：Have you tried clearing the cache? | We cache node_modules, so the install step only takes a few seconds. | 我们缓存了 node_modules，所以安装那一步只要几秒钟。
+
+=GROUP 🚀 | 部署与运维 | 容器、集群和基础设施
+tip: image 和 container 的关系：image 是打包好的模板（像类），container 是跑起来的实例（像对象）。build an image → run a container。
+tip: infrastructure 口语简称 infra：the infra team、an infra change。Infrastructure as code（IaC）指用代码（比如 Terraform）管理服务器和网络。
+w: container | /kənˈteɪnər/ | n. | 容器 | run in a container、a Docker container。重音在第二个音节：con-TAI-ner。 | Each service runs in its own container. | 每个服务都跑在自己的容器里。
+w: image | /ˈɪmɪdʒ/ | n. | 镜像 | build an image、push the image to the registry、pull the latest image。注意读 IM-ij，不是「一枚之」。 | The pipeline builds a new Docker image for every commit on main. | main 上的每次提交，流水线都会构建一个新的 Docker 镜像。
+w: cluster | /ˈklʌstər/ | n. | 集群 | 一般指 Kubernetes 集群：the staging cluster、the production cluster。 | We run staging and production on two separate clusters. | 预发布和生产环境跑在两个独立的集群上。
+w: infrastructure | /ˈɪnfrəstrʌktʃər/ | n. | 基础设施 | 不可数，口语叫 infra。说「搭基础设施」用 set up the infrastructure。 | Aisha manages most of our infrastructure with Terraform. | 我们大部分基础设施都是 Aisha 用 Terraform 管的。
+
+=GROUP 🔐 | 安全 | 配置和密钥
+tip: 「把密钥提交到仓库」是大忌，英文说 Never commit secrets to the repo。密钥泄露后要 rotate（轮换）。
+tip: config 是 configuration 的口语简称，开发者日常几乎只说 config：a config file、a config change、It's a config issue.
+w: config | /ˈkɑːnfɪɡ/ | n. | 配置 | 读 CON-fig。比 configuration 常用得多。出问题时常说 It's probably a config issue. | The bug was caused by a wrong value in the config file. | 这个 bug 是配置文件里的一个错误值导致的。
+w: environment variable | /ɪnˈvaɪrənmənt ˈveriəbl/ | phr. | 环境变量 | 口语说 env var：Did you set the env var in CI? 本地一般放在 .env 文件里，这个文件不进仓库。 | The API key is stored in an environment variable, not in the code. | API 密钥存在环境变量里，不在代码里。
+w: secret | /ˈsiːkrət/ | n. | 密钥；敏感配置 | 在 CI 里指加密保存的敏感值：add it as a secret、rotate a secret。GitHub 里叫 repository secrets。 | Only admins can add a secret to the repo settings. | 只有管理员能在仓库设置里添加密钥。
+
+=DIALOGUE
+#42 我的 PR 一直红 | Kevin 刚加入团队，第一个 PR 的流水线一直失败。他在 Slack 上找 DevOps 工程师 Aisha 帮忙，两人开了个短会。
+@ Aisha, Kevin
+B: Hey Aisha, {got a minute}? My PR is stuck. The {pipeline} keeps failing. | 嗨 Aisha，有空吗？我的 PR 卡住了，流水线一直失败。
+A: Sure. Which {job} failed? | 没问题。哪个任务挂了？
+B: The test job. It passed on my machine, {I swear}. | 测试任务。我本地明明是过的，真的。
+A: Ha, {classic}. Did you try to {retry} it? Some of our tests are flaky. | 哈，经典台词。你重跑过吗？我们有些测试时好时坏。
+B: I retried twice. Same error. Something about a missing {environment variable}. | 重跑了两次，一样的错，说少了一个环境变量。
+A: Which one? | 哪个？
+B: PAYMENT_API_KEY. I added it to my local .env file. | PAYMENT_API_KEY。我加到本地的 .env 文件里了。
+A: Right, but your .env file isn't in the repo, so CI can't see it. It needs to be a {secret} in GitHub. | 对，但你的 .env 文件不在仓库里，所以 CI 看不到。它要在 GitHub 里设成密钥。
+B: Oh, {that makes sense}. Can I add it myself? | 哦，明白了。我能自己加吗？
+A: No, only admins can. I'll add it now. Just never put it in a {config} file, okay? | 不行，只有管理员可以。我现在就加。记住千万别把它写进配置文件，好吗？
+B: {Noted}. | 记住了。
+~ 终于绿了
+B: It's running again. Wait, why is it so fast this time? | 又在跑了。等等，这次怎么这么快？
+A: The {cache}. Your dependencies are cached from the last run, so the install step only takes seconds. | 因为缓存。依赖在上一次运行时缓存了，所以安装那步只要几秒。
+B: Nice. And... it's a {green build}! | 不错。然后……绿了！
+A: {There you go}. Once you merge, it {triggers} a deploy to staging automatically. | 搞定。你一合并，就会自动触发部署到预发布环境。
+B: So that's the CD part of {CI/CD}? | 所以这就是 CI/CD 里 CD 的部分？
+A: Exactly. The pipeline builds a Docker {image}, then runs it as a {container} on our staging {cluster}. | 对。流水线先构建一个 Docker 镜像，然后在预发布集群上把它作为容器跑起来。
+B: And where do the test reports go? | 那测试报告放在哪？
+A: They're saved as build {artifacts}. You can download them from the run page. | 存成了构建产物，可以在运行页面下载。
+~ 想学基础设施
+B: Who manages the cluster? Is that you? | 集群是谁在管？是你吗？
+A: {Pretty much}. I handle most of our {infrastructure}. It's all in Terraform. | 基本上是。我们大部分基础设施都是我管，全用 Terraform 写的。
+B: Cool. I'd love to learn that {at some point}. | 酷。我以后挺想学学这个的。
+A: {Happy to show you}. Start with the deploy {script} in the repo. It's short. | 很乐意教你。先看仓库里那个部署脚本，挺短的。
+B: Will do. Thanks, you saved me hours. | 好的。谢谢，你帮我省了好几个小时。
+A: {Anytime}. | 随时找我。
+* Which ... failed? | 哪个……挂了？ | Which test failed? The unit tests or the e2e tests? | 哪个测试挂了？单元测试还是端到端测试？
+* It passed on my machine, but ... | 我本地是过的，但是…… | It passed on my machine, but it fails in CI every time. | 我本地是过的，但在 CI 里每次都失败。
+* Once you ..., it ... automatically. | 你一……，它就会自动…… | Once you push a tag, it creates a release automatically. | 你一推送标签，它就会自动创建一个版本。
+* Did you try ...-ing? | 你试过……吗？ | Did you try clearing the cache? | 你试过清缓存吗？
+! 背下这段 PR 评论，修好 CI 后可以直接发：CI is green now. The failing job was missing an environment variable, so Aisha added it as a secret in GitHub. No config changes in the code. The test reports are in the build artifacts. Ready for review!
