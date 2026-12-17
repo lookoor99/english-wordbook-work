@@ -1,0 +1,65 @@
+=UNIT 31 | 每日站会
+
+=GROUP 🤝 | 会议与协作 | 站会说什么：任务和工单
+tip: 站会（standup）一般 15 分钟，每人回答三件事：昨天做了什么、今天做什么、有没有卡点。英文模板：Yesterday I ... Today I'll ... No blockers. 说完就停，细节留到会后。
+tip: 远程团队很多是异步站会（async standup），在 Slack 里发一条文字更新。写法和口头一样，用 bullet point 列三行就行。
+fam: ticket → create a ticket → file a ticket；pick up → pick something up；on my plate → a lot on my plate
+w: standup | /ˈstændʌp/ | n. | 站会；每日站会 | 也写 stand-up 或 daily standup。口语里常不加 the：See you at standup. / Let's discuss after standup. 不要说 stand meeting。 | Let's talk about it after standup. | 这个站会后再聊。
+w: quick update | /ˌkwɪk ˈʌpdeɪt/ | phr. | 简短同步；快速汇报 | 站会和 Slack 开头最常用：Quick update from my side: ... / Just a quick update on the release. update 作名词时重音在前：UP-date；作动词时在后：up-DATE。 | Quick update on the login bug: it's fixed and on staging now. | 简单同步一下登录 bug：已经修好了，现在在 staging 上。
+w: ticket | /ˈtɪkɪt/ | n. | 工单；任务单 | Jira、Linear 里的一条任务都叫 ticket，也常叫 issue。常用：create a ticket、file a ticket、I'll open a ticket for that。说工单号时直接读：PAY-212 读作 pay two-twelve。 | Can you create a ticket for this so we don't forget? | 你能给这个建个工单吗？免得忘了。
+w: task | /tæsk/ | n. | 任务 | 比 ticket 更泛，指一件要做的事：work on a task、finish a task。注意 work 是不可数名词，不能说 a work 或 many works，要说 a task 或 a lot of work。 | The migration task is bigger than we thought. | 迁移这个任务比我们想的要大。
+w: pick up | /ˌpɪk ˈʌp/ | phr. | 认领；接手（任务） | 站会高频：I'll pick up the next ticket. 意思是主动拿一个任务开始做，比 take 更口语。找人接活：Can someone pick this up? 代词放中间：pick it up。 | I can pick up the search bug after lunch. | 午饭后我可以接那个搜索的 bug。
+w: on my plate | /ɑːn maɪ ˈpleɪt/ | phr. | 手上的活；我要负责的事 | 字面是「在我盘子里」，指手头的工作量。a lot on my plate = 事很多，是拒绝新任务的委婉说法。问别人：What's on your plate this week? | I have a lot on my plate this week, so I can't take the new feature. | 我这周手上事太多了，新功能接不了。
+
+=GROUP 🤝 | 会议与协作 | 进度：快好了、没顾上、没变化
+tip: 汇报进度别只说 same as yesterday 或 nothing new，后面一定补半句具体信息，比如 Same as yesterday, still on the payment page. 这样听起来是在做事，而不是在混。
+tip: 没做完不用说 I had no time（听起来像找借口），母语者会说 I didn't get to it yesterday（昨天没顾上），语气轻、很自然。
+w: almost done | /ˌɔːlmoʊst ˈdʌn/ | phr. | 快做完了 | 比 nearly finished 更口语。别连说三天 almost done，会让人起疑。最好加具体信息：Almost done, just need to add tests. | The dark mode PR is almost done. I just need to add tests. | 深色模式的 PR 快好了，就差补测试。
+w: carry over | /ˌkæri ˈoʊvər/ | phr. | （没做完的任务）顺延到下一轮 | 常用被动：This ticket was carried over from last sprint. 主动：Let's carry it over to the next sprint. 中文「遗留」「顺延」都可以用它。 | Two tickets were carried over from last sprint. | 有两个工单是上个 sprint 顺延过来的。
+w: get to | /ˈɡet tuː/ | phr. | 抽出时间做；顾得上 | 解释没做的事最自然的说法：I didn't get to it yesterday. 承诺：I'll get to it this afternoon.（我下午处理）后面接名词或 it，不接动词原形。 | I didn't get to the docs yesterday, but I'll finish them today. | 昨天没顾上写文档，今天会写完。
+w: nothing new | /ˌnʌθɪŋ ˈnuː/ | phr. | 没有新进展 | 回答 Any updates? 时用：Nothing new on my end. 后面最好补一句原因或下一步，比如 still waiting on the client。 | Nothing new on the audit. We're still waiting on their report. | 审计那边没有新进展，还在等他们的报告。
+w: same as yesterday | /ˌseɪm əz ˈjestərdeɪ/ | phr. | 和昨天一样 | 表示进度没变。注意是 same as，不是 same with。单独说这句显得敷衍，接着说你在做什么：Same as yesterday, still working on ... | Same as yesterday, I'm still working on the payment page. | 和昨天一样，我还在做支付页面。
+
+=GROUP 🤝 | 会议与协作 | 卡点和会后再聊
+tip: 站会的第三个问题永远是 Any blockers? 没有就说 No blockers. 有就说清楚卡在哪、需要谁：I'm blocked on X. I need Y from Z. 经理最常回一句 How can I unblock you?
+tip: 站会上有人展开讨论时，礼貌地打断：Good point. Can we take this offline? 或 Let's put it in the parking lot. 这两句是会议主持的必备句。
+fam: block → blocker → blocked → unblock
+w: blocker | /ˈblɑːkər/ | n. | 阻碍；卡点 | 固定问法：Any blockers? 回答：No blockers. / Nothing blocking me. / My only blocker is ... 注意别说 I have a block。 | My only blocker is access to the staging database. | 我唯一的卡点是没有 staging 数据库的权限。
+w: blocked | /blɑːkt/ | adj. | 被卡住的；没法往下做的 | be blocked on 某件事 / be blocked by 某人或某事：I'm blocked on the API. 也可以说 I'm stuck on ...，但不要说 stuck by。 | I'm blocked on the design. I need the final mockups first. | 我卡在设计上了，得先拿到最终设计稿。
+w: unblock | /ʌnˈblɑːk/ | v. | 帮（某人）解除卡点 | 宾语常常是人：Can you unblock me? / This PR unblocks the mobile team. 经理很爱问：What do you need to get unblocked? | Can you review my PR today? It will unblock Sarah. | 你今天能看下我的 PR 吗？合了 Sarah 才能往下做。
+w: take offline | /ˌteɪk ɔːfˈlaɪn/ | phr. | 会后单独聊 | 最常说 take this offline 或 take it offline。意思不是「下线」，而是「这个话题会后私下聊，别占大家时间」，是很礼貌的打断方式。 | Anything we need to take offline, let's add it to the doc. | 需要会后再聊的，都加到文档里。
+w: parking lot | /ˈpɑːrkɪŋ lɑːt/ | phr. | 待议清单；会后再讨论的话题 | 字面是「停车场」，把跑题的话题先「停」在这里。常说 Let's put that in the parking lot. 很多团队站会结束后专门过一遍 parking lot。 | Good point. Let's put it in the parking lot and talk after standup. | 好问题，先放进待议清单，站会后再聊。
+
+=DIALOGUE
+#31 支付小组的早间站会 | 支付小组只有 Lena（工程经理）和 Kevin 两个人，每天早上在 Zoom 上开 15 分钟站会。
+@ Lena, Kevin
+A: Morning, Kevin! Let's {kick things off}. Do you want to go first? | 早，Kevin！咱们开始吧。你先来？
+B: Sure. {Quick update} from my side. Yesterday I finished the refund API. | 好。我这边简单同步一下。昨天我把退款接口做完了。
+A: Nice. And today? | 不错。今天呢？
+B: Today I'll {pick up} the next {ticket}, the one about failed payments. | 今天我会接下一个工单，就是失败支付那个。
+A: PAY-212? I think that one was {carried over} from last sprint. | PAY-212 吗？我记得那个是上个 sprint 顺延过来的。
+B: Yeah, that's the one. Honestly, I have a lot {on my plate} this week. | 对，就是它。说实话，我这周手上事挺多的。
+A: Okay, {good to know}. Any {blockers}? | 好，知道了。有什么卡点吗？
+B: One. I'm {blocked} on the webhook {task}. I still don't have the API key for the test environment. | 有一个。webhook 那个任务我卡住了，测试环境的 API key 我还没拿到。
+A: Ah, {that's on me}. I'll ask DevOps right after this and {unblock} you. | 啊，这个怪我。会后我马上去找 DevOps，帮你解决。
+B: Thanks! That would really help. | 谢谢！那真帮大忙了。
+~ 轮到 Lena
+B: Your turn. How's the dashboard going? | 该你了。仪表盘做得怎么样？
+A: {Almost done}. I just need to fix the date filter. | 快好了。就差把日期筛选修一下。
+B: And the review for my PR? | 那我那个 PR 的 review 呢？
+A: Sorry, I didn't {get to} it yesterday. It's the first thing on my list today. | 抱歉，昨天没顾上。今天第一件事就是它。
+B: {No rush}. What about the security audit? | 不急。那安全审计呢？
+A: {Nothing new} there. It's {same as yesterday}. We're still waiting on the auditors. | 那边没新进展，跟昨天一样，还在等审计方。
+~ 会后再聊
+B: By the way, should we change how we store failed payments? I have a few ideas. | 对了，失败支付的存储方式要不要改一下？我有几个想法。
+A: Good question, but that could take a while. Let's put it in the {parking lot}. | 好问题，不过这个可能要聊很久。先放进待议清单吧。
+B: Sure. Anything we {take offline}, I'll add to the {standup} doc. | 好。需要会后聊的，我都加到站会文档里。
+A: Perfect. Can we {hop on a call} at two? | 完美。两点我们连个线？
+B: {Works for me}. | 我可以。
+A: Great. That's it for today. Thanks, Kevin! | 好，今天就到这儿。谢谢 Kevin！
+* Quick update from my side: ... | 我这边简单同步一下：…… | Quick update from my side: the login bug is fixed and deployed to staging. | 我这边简单同步一下：登录 bug 修好了，已经部署到 staging。
+* Yesterday I ..., and today I'll ... | 昨天我……，今天我会…… | Yesterday I reviewed two PRs, and today I'll start on the search page. | 昨天我看了两个 PR，今天开始做搜索页。
+* I'm blocked on ... I need ... from ... | 我卡在……上，需要……提供…… | I'm blocked on the deploy. I need access to AWS from someone on DevOps. | 我卡在部署上了，需要 DevOps 那边给我开 AWS 权限。
+* I didn't get to ... yet. I'll ... | ……我还没顾上，我会…… | I didn't get to the docs yet. I'll do them after lunch. | 文档我还没顾上写，午饭后写。
+* Good point. Can we take this offline? | 好问题，这个我们会后再聊？ | Good point. Can we take this offline? I'll ping you right after standup. | 好问题，这个会后再聊吧？站会一结束我就找你。
+! 背熟这段站会发言，明天就能用：Quick update from my side. Yesterday I finished the refund API. Today I'll pick up the next ticket. I have a lot on my plate, but the webhook task is almost done. One blocker: I'm blocked on the API key, so I need someone to unblock me. The rest is same as yesterday. Anything else, let's take offline.
