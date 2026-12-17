@@ -1,0 +1,71 @@
+=UNIT 18 | 工作邮件基础
+
+=GROUP 📝 | 邮件与写作 | 邮件的零件：主题、附件、抄送、转发
+tip: 主题要短而具体，让对方以后能搜到：Next steps for the dashboard / Invoice #12 for October。千万别写 Hello 或者空着。
+tip: email 作动词直接加人：I'll email you.（不说 email to you）。
+fam: attach → attachment；reply → reply all；forward → Fwd:
+w: email | /ˈiːmeɪl/ | n. / v. | 邮件；发邮件 | 名词可数：I sent you an email.；动词直接加人：I'll email you the details. | I'll email you the contract this afternoon. | 今天下午我把合同发邮件给你。
+w: subject line | /ˈsʌbdʒɪkt laɪn/ | phr. | 邮件主题 | 写具体的内容和动作：Question about the API deadline。紧急的可以加 [Action needed]。 | Please put the invoice number in the subject line. | 请在邮件主题里写上发票编号。
+w: attach | /əˈtætʃ/ | v. | 附上（附件） | 现代写法：I've attached the invoice. 老派正式写法：Please find attached the invoice. 两种都对，前者更自然。 | I've attached the updated proposal for your review. | 附件是更新后的方案，请查看。
+w: attachment | /əˈtætʃmənt/ | n. | 附件 | 发之前检查！忘了附件就马上补一封：Sorry, forgot the attachment! 很常见，不丢人。 | Sorry, I forgot the attachment. Here it is. | 抱歉，忘了加附件，补上。
+w: CC | /ˌsiː ˈsiː/ | abbr. / v. | 抄送 | 可以直接当动词：I'll CC Sarah. 过去式写 CC'd。BCC 是密送，群发时保护收件人邮箱。 | I'll CC my project manager on this thread. | 我会在这个邮件里抄送我的项目经理。
+w: forward | /ˈfɔːrwərd/ | v. | 转发 | forward sth to sb；口语：Can you forward me that email? 邮件主题会自动加 Fwd:。 | Can you forward me the email from the auditor? | 你能把审计方的那封邮件转发给我吗？
+w: inbox | /ˈɪnbɑːks/ | n. | 收件箱 | 迟回复时的常用理由：My inbox was crazy this week. 有人追求 inbox zero（清空收件箱）。 | Sorry for the late reply. My inbox was crazy this week. | 抱歉回复晚了，这周邮件太多了。
+w: reply all | /rɪˌplaɪ ˈɔːl/ | phr. | 回复全部 | 只需要回一个人时别 reply all，会打扰所有人。也可以当名词：That was an accidental reply all. | Please don't reply all. Just send it to me directly. | 请不要回复全部，直接发给我就行。
+
+=GROUP 📝 | 邮件与写作 | 正文常用语：如前所述、关于、见下文
+tip: 会后邮件的开头一句定调：As discussed on our call, ... 后面直接写结论，不用再客套。
+tip: regarding 和 per 是邮件用语，说话时用 about 和 like we said 更自然。
+w: as discussed | /æz dɪˈskʌst/ | phr. | 如之前所讨论的 | 会后邮件开头最常用：As discussed on our call, ... 注意 discuss 后面不加 about。 | As discussed on our call, I've moved the launch to May 3. | 按我们电话里说的，我已经把上线日期改到 5 月 3 日了。
+w: per | /pɜːr/ | prep. | 按照；每 | 两个用法：「按照」per our conversation（偏正式）；「每」$60 per hour、per month，报价时必用。 | Per our conversation, I'll send an invoice at the end of each month. | 按我们之前谈的，我每个月底发一次发票。
+w: regarding | /rɪˈɡɑːrdɪŋ/ | prep. | 关于 | 比 about 正式，常用在段落开头或主题里：Regarding the deadline, ... | Regarding the deadline, is next Friday still okay? | 关于截止时间，下周五还可以吗？
+w: below | /bɪˈloʊ/ | adv. / prep. | 在下面；下文 | see below / the link below / I've listed ... below。让正文开头简短，细节往下放。 | I've listed the open questions below. | 待定的问题我列在下面了。
+w: above | /əˈbʌv/ | adv. / prep. | 在上面；上文 | as mentioned above（如上所述）。Slack 里 see above 就是「看上面的消息」。 | As mentioned above, the API will be down for one hour on Sunday. | 如上所述，周日接口会停一个小时。
+w: draft | /dræft/ | n. / v. | 草稿；起草 | 名词 a first draft；动词 draft a reply。GitHub 上的 draft PR 表示「还没准备好 review」。 | I drafted a reply. Can you take a look before I send it? | 我写了个回复草稿，发之前你能帮我看一下吗？
+
+=GROUP 📝 | 邮件与写作 | 开头和结尾：联系、回复、署名
+tip: 结尾一句 Let me know if you have any questions. 几乎可以用在每一封工作邮件里。
+tip: 署名：对客户和陌生人用 Best regards，熟了用 Best, 或 Thanks,。别写 Best wishes to you 这种贺卡式结尾。
+w: reach out | /ˌriːtʃ ˈaʊt/ | phr. | 联系 | 第一次联系别人：I'm reaching out about ... 结尾邀请对方联系：Feel free to reach out anytime. 后面接人要加 to：reach out to Sarah。 | Hi Daniel, I'm reaching out about the frontend role on your team. | Daniel 你好，我联系你是想问一下你们团队前端岗位的事。
+w: get back to | /ˌɡet ˈbæk tuː/ | phr. | 回复（某人） | I'll get back to you by Friday. 是暂时答复不了时最稳的说法；对方回复后说 Thanks for getting back to me. | Thanks for getting back to me so quickly. | 谢谢你这么快回复我。
+w: let me know | /ˌlet mi ˈnoʊ/ | phr. | 告诉我；跟我说一声 | 邮件结尾万能句：Let me know if you have any questions. / Let me know what you think. | Let me know if you have any questions. | 有任何问题请告诉我。
+w: best regards | /ˌbest rɪˈɡɑːrdz/ | phr. | 此致；祝好 | 最安全的邮件署名，正式但不僵硬。熟悉以后可以换成 Best, 或 Thanks,。 | For a new client, "Best regards" is safer than "Cheers." | 对新客户来说，用 "Best regards" 比 "Cheers" 更稳妥。
+
+=DIALOGUE
+#18 帮我看看这封邮件 | 小外包公司 Pixelnorth 的开发 Leo 要给客户写会后邮件，心里没底，请加拿大同事 Hannah 在 Slack huddle 里帮他改。
+@ Leo, Hannah
+A: Hey Hannah, {do you have a minute}? I wrote a draft email to the client. Can you check my English? | 嘿 Hannah，有空吗？我给客户写了一封邮件草稿，能帮我看看英文吗？
+B: Sure, {send it over}. | 当然，发过来吧。
+A: Sent. It's about yesterday's call. | 发了。是关于昨天那个电话会的。
+B: Okay. First, your subject line just says "Hello." That's too vague. | 好。首先，你的主题只写了 "Hello"，太模糊了。
+A: Oh. What should I write? | 哦，那该写什么？
+B: Something like "Next steps for the dashboard." Then they can find it in their inbox later. | 比如 "Next steps for the dashboard"。这样他们以后在收件箱里也能找到。
+A: Got it. And the first line? I wrote "I want to tell you about the meeting." | 明白。那第一句呢？我写的是 "I want to tell you about the meeting."
+B: Try "As discussed on our call, here are the next steps." It sounds more natural. | 试试 "As discussed on our call, here are the next steps."，听起来更自然。
+~ 正文怎么写
+A: Nice. Then I list all the tasks. | 好。然后我把所有任务列出来。
+B: Good. Just say "I've listed the tasks below." And put your questions above the list. | 好。就写 "I've listed the tasks below."，把你的问题放在任务清单上面。
+A: Why above? | 为什么放上面？
+B: {To be honest}, most clients only read the top part. | 说实话，大部分客户只看最上面那部分。
+A: Ha, okay. The next part is about the budget. | 哈，好吧。下一部分是预算。
+B: Start with "Regarding the budget." And your line "$60 per hour" is clear. Keep it. | 用 "Regarding the budget" 开头。你写的 "$60 per hour" 很清楚，保留。
+A: Should I attach the estimate too? | 报价单也要附上吗？
+B: Yes. And check the attachment before you hit send. {Trust me}. | 要。点发送之前检查一下附件。相信我。
+~ 收件人和结尾
+A: Should I CC our boss? | 要抄送我们老板吗？
+B: Yes, CC Mark. He likes to {stay in the loop}. | 要，抄送 Mark。他喜欢了解进展。
+A: Okay. Last time, the client forwarded my email to ten people. And everyone hit reply all. | 好。上次客户把我的邮件转给了十个人，然后每个人都点了回复全部。
+B: Ha, {classic}. | 哈，经典。
+A: And the ending? I wrote "Waiting for your reply." | 那结尾呢？我写的是 "Waiting for your reply."
+B: That sounds a bit pushy. Try "Let me know if you have any questions." Then "Best regards." | 听起来有点催人。试试 "Let me know if you have any questions."，然后写 "Best regards"。
+A: Much better. Anything else? | 好多了。还有别的吗？
+B: Maybe add "Feel free to reach out anytime." Clients love that. | 可以加一句 "Feel free to reach out anytime."，客户很吃这一套。
+A: And if they don't reply? | 那要是他们不回呢？
+B: Don't worry. They usually get back to us in a day or two. | 别担心，他们一般一两天内会回复的。
+A: Thanks, Hannah. {You're a lifesaver}. | 谢谢 Hannah，你真是救了我。
+* As discussed on our call, ... | 按我们电话里说的…… | As discussed on our call, I'll start on Monday. | 按我们电话里说的，我周一开始。
+* I've attached ... for your review. | 附件是……，请查看 | I've attached the updated invoice for your review. | 附件是更新后的发票，请查看。
+* Regarding ..., ... | 关于……， | Regarding the timeline, I need one more week. | 关于时间线，我还需要一周。
+* Let me know if ... | 如果……请告诉我 | Let me know if you need anything else from me. | 如果还需要我做什么，请告诉我。
+* Feel free to reach out if ... | 如果……随时联系我 | Feel free to reach out if anything is unclear. | 有任何不清楚的地方，随时联系我。
+! 背下这封万能会后邮件：Subject line: Next steps for the dashboard. Hi Anna, As discussed on our call, I've listed the next steps below. Regarding the budget, my rate is $60 per hour. I've attached the estimate. Let me know if you have any questions, and feel free to reach out anytime. Best regards, Leo
