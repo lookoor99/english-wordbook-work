@@ -1,0 +1,67 @@
+=UNIT 23 | 问题和解决办法
+
+=GROUP 🐞 | 调试与测试 | 说问题：哪里不对劲
+tip: issue 比 problem 语气轻、更职业。跟客户或老板说 We have an issue with... 比 We have a big problem 听起来冷静得多。GitHub 上提 bug 也叫 open an issue。
+tip: No problem 在口语里还表示「不客气 / 没事」：Thanks for the help! — No problem!
+fam: problem → problematic；challenge → challenging
+w: problem | /ˈprɑːbləm/ | n. | 问题；麻烦 | 指不好的、需要解决的事，语气比 issue 重。注意「我有个问题想问」是 I have a question，不是 I have a problem。 | We have a problem with the login flow on Safari. | Safari 上的登录流程有问题。
+w: issue | /ˈɪʃuː/ | n. | 问题；（GitHub）issue | 职场最常用、最委婉的「问题」。open an issue 提 issue，a known issue 已知问题。复数 issues。 | I opened an issue on GitHub with the steps to reproduce. | 我在 GitHub 上提了个 issue，写了复现步骤。
+w: challenge | /ˈtʃælɪndʒ/ | n. | 挑战；难点 | 比 problem 积极，面试必考：What was the biggest challenge in that project? 回答：The biggest challenge was... | The biggest challenge was syncing data across three chains. | 最大的难点是在三条链之间同步数据。
+w: obvious | /ˈɑːbviəs/ | adj. | 明显的 | 注意对人说 It's obvious 可能显得你觉得对方笨。更友好的说法：It wasn't obvious at first.（一开始并不明显） | The bug wasn't obvious until we checked the network tab. | 直到我们看了 network 面板，这个 bug 才显出来。
+w: deal with | /ˈdiːl wɪð/ | phr. | 处理；应对 | 后接问题、任务或人：deal with a bug / deal with a difficult client。过去式 dealt with（读 /delt/）。 | I'll deal with the merge conflicts after lunch. | 午饭后我来处理合并冲突。
+
+=GROUP 🤝 | 会议与协作 | 想办法：几种方案、几个选项
+tip: 讨论方案的万能开头：What are our options? 列方案：Option one is... Option two is...。比中式的 We have two methods 地道得多。
+tip: approach 当动词时直接加宾语：approach the problem，不说 approach to the problem；当名词时才用 to：a new approach to testing。
+fam: possible → impossible → possibility；solve → solution
+w: solution | /səˈluːʃn/ | n. | 解决方案 | 常用 a solution to / for the problem。a long-term solution 长期方案，a proper solution 正经的方案。 | A proper solution would be to move the cron job to a queue. | 正经的解决方案是把定时任务挪到队列里。
+w: approach | /əˈproʊtʃ/ | n. / v. | 方法；思路 | 讨论技术方案时比 method 常用得多：I like this approach. / Let's try a different approach. | I like this approach because it doesn't need a contract upgrade. | 我喜欢这个思路，因为它不需要升级合约。
+w: option | /ˈɑːpʃn/ | n. | 选项；方案 | What are our options? / Another option is to... 是会议高频句。 | Another option is to cache the results for five minutes. | 另一个方案是把结果缓存五分钟。
+w: idea | /aɪˈdiːə/ | n. | 想法；主意 | Good idea! / Any ideas? / I have an idea.；注意 No idea 是「完全不知道」。重音在第二个音节：i-DE-a。 | Any ideas why the tests only fail on CI? | 有谁知道为什么测试只在 CI 上挂吗？
+w: come up with | /kʌm ˈʌp wɪð/ | phr. | 想出（主意、方案） | 后接 a plan / a solution / an idea。别说 think out a plan（中式）。过去式 came up with。 | Can you come up with a plan by Thursday? | 你能在周四前想出个方案吗？
+w: try out | /traɪ ˈaʊt/ | phr. | 试用；试一试 | try out a new library / a new tool。宾语是代词时放中间：try it out。 | I want to try out viem on a small branch first. | 我想先在一个小分支上试试 viem。
+w: possible | /ˈpɑːsəbl/ | adj. | 可能的；可行的 | Is it possible to...? 是礼貌提问的好句型；as soon as possible / if possible 也很常用。 | Is it possible to run this migration without downtime? | 这次迁移能不能做到不停机？
+w: impossible | /ɪmˈpɑːsəbl/ | adj. | 不可能的 | 职场里说得太绝对显得不配合，常软化成 That's pretty hard 或 I don't think that's realistic。但技术事实可以直说。 | It's impossible to edit a transaction once it's confirmed. | 交易一旦确认，就不可能再修改了。
+
+=GROUP 🐞 | 调试与测试 | 解决：先止血，再根治
+tip: 先用 workaround 或 quick fix 止血，再找真正的 solution，这是事故处理的标准思路。说清楚是哪种，大家才知道后面还有活：This is just a workaround.
+tip: resolve 比 solve 正式，常和 issue、ticket、conflict 搭配；GitHub 评论区的 Resolve conversation 就是这个词。
+fam: solve → solution；resolve → resolution；work around（v.）→ workaround（n.）
+w: solve | /sɑːlv/ | v. | 解决（难题） | solve a problem / solve a bug。比 fix 宽泛，fix 更偏「修好某个具体的东西」。 | Adding an index solved the slow query problem. | 加了个索引就解决了慢查询的问题。
+w: resolve | /rɪˈzɑːlv/ | v. | 解决（正式） | resolve an issue / a ticket / merge conflicts。工单状态 Resolved 就是「已解决」。 | Let me know once the issue is resolved. | 问题解决了告诉我一声。
+w: workaround | /ˈwɜːrkəraʊnd/ | n. | 临时绕过的办法 | 不是真正修好，而是「绕开问题先用着」。动词短语分开写：work around the bug。重音在前：WORK-around。 | There's a workaround: clear the cache and reconnect your wallet. | 有个临时办法：清掉缓存，再重新连接钱包。
+w: quick fix | /ˌkwɪk ˈfɪks/ | phr. | 快速修复；临时补丁 | 常带一点「治标不治本」的意味：It's just a quick fix. 也可以中性地用：I pushed a quick fix. | This is a quick fix. We still need a proper solution next sprint. | 这只是个快速修复，下个 sprint 还得做正经方案。
+
+=DIALOGUE
+#23 演示前一天，余额显示为零 | 明天上午要给投资人演示，技术负责人 Aisha 发现 staging 上钱包余额经常显示为零，找前端开发 Tom 商量办法。
+@ Aisha, Tom
+A: Tom, {quick question}. Are you seeing the balance {issue} on staging? | Tom，问一下。你在 staging 上有没有遇到余额的问题？
+B: Yeah, half the time the wallet balance shows zero. It's a real {problem}. | 有，一半的时候钱包余额显示零。这问题挺严重的。
+A: And the demo is tomorrow morning. {Not ideal}. | 而且明天上午就要演示了。不太妙。
+B: I know. The {obvious} suspect is the RPC. We're still on the free public endpoint. | 我知道。最明显的嫌疑是 RPC。我们还在用免费的公共节点。
+A: Right, so we're probably getting rate-limited. | 对，所以我们大概是被限流了。
+B: Exactly. We make way too many calls on page load. | 没错。页面加载的时候请求太多了。
+~ 想办法
+A: Okay, what are our {options}? | 好，我们有哪些办法？
+B: Option one: switch to a paid RPC provider. That would {solve} it {for good}. | 方案一：换成付费的 RPC 服务商。这样能彻底解决。
+A: How long would that take? | 那要多久？
+B: Signing up is fast. The {challenge} is getting the company card approved today. | 注册很快。难点是今天要把公司卡的审批拿下来。
+A: Ha, that's {impossible} with our finance team. What else? | 哈，我们财务那边，今天根本不可能。还有别的吗？
+B: I can {come up with} a {workaround}. Cache balances for 30 seconds and batch the calls. | 我可以想个临时办法。把余额缓存 30 秒，再把请求合并。
+A: I like that {approach}. Is it {possible} to {try out} the cache on staging tonight? | 我喜欢这个思路。今晚能在 staging 上试一下缓存吗？
+B: Sure. It's a {quick fix}, though. Not a real {solution}. | 可以。不过这只是个临时修复，不算真正的解决方案。
+A: {That's fine for now}. We just need to get through the demo. | 暂时没关系。我们只要把演示撑过去就行。
+~ 演示之后
+B: Good news. The cache worked. Zero errors since last night. | 好消息。缓存起作用了。从昨晚到现在零报错。
+A: Amazing. And the demo went really well, by the way. | 太棒了。顺便说一下，演示很顺利。
+B: Nice! So, should we still {deal with} the RPC thing properly? | 漂亮！那 RPC 的事我们还要正经处理一下吗？
+A: Definitely. I'll get the paid plan approved this week. Any other {ideas}? | 当然。我这周把付费套餐批下来。你还有别的想法吗？
+B: Maybe add a backup provider too, {just in case} one goes down. | 也许再加一个备用服务商，以防万一哪个挂了。
+A: {Good call}. Can you open a ticket? We'll close it once it's fully {resolved}. | 好主意。你能开个工单吗？等彻底解决了我们再关掉。
+B: {On it}. | 马上办。
+* What are our options? | 我们有哪些选择？ | Okay, the deploy failed again. What are our options? | 好吧，部署又挂了。我们有哪些选择？
+* Option one is ... Option two is ... | 方案一是……方案二是…… | Option one is to roll back. Option two is to patch it tonight. | 方案一是回滚，方案二是今晚打补丁。
+* For now, the workaround is to ... | 目前的临时办法是…… | For now, the workaround is to restart the worker every hour. | 目前的临时办法是每小时重启一次 worker。
+* This is just a quick fix. The real solution is ... | 这只是临时修复，真正的解决方案是…… | This is just a quick fix. The real solution is to add a proper queue. | 这只是临时修复，真正的解决办法是加一个正经的队列。
+* Is it possible to ...? | 能不能……？（礼貌提问） | Is it possible to get access to the staging database? | 能给我开一下 staging 数据库的权限吗？
+! 遇到问题时的 Slack 汇报模板：Heads-up: we have an issue with wallet balances on staging. The problem is the public RPC rate limit. For now, the workaround is a 30-second cache. It's a quick fix, not a real solution. Option one is a paid provider; option two is a backup provider. I'll try out option one today and let you know once it's resolved.
