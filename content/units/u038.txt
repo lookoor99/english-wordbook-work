@@ -1,0 +1,66 @@
+=UNIT 38 | 找 Bug：复现和定位
+
+=GROUP 🐞 | 调试与测试 | 写一份能复现的 bug 报告
+tip: 一份好的 bug 报告三段式：Steps to reproduce（复现步骤）→ Expected behavior（预期）→ Actual behavior（实际）。再加上环境（浏览器、钱包、链）和截图，开发就不用来回追问。
+tip: 开发拿到 bug 第一句话通常是 Can you reproduce it?（你能复现吗？）口语里常简写成 repro：I can't repro it on my side.
+fam: produce → reproduce → reproducible；expect → expected → expectation；behave → behavior
+w: bug | /bʌɡ/ | n. | 缺陷；程序错误 | find a bug、fix a bug、report a bug、file a bug。小 bug 可以说 a small glitch。开玩笑：It's not a bug, it's a feature. | We're getting a lot of reports about a bug on the swap page. | 我们收到很多关于兑换页面 bug 的反馈。
+w: reproduce | /ˌriːprəˈduːs/ | v. | 复现；重现 | Can you reproduce it? / I can't reproduce it locally. 口语简写 repro。能稳定复现说 It's reproducible every time. | I can reproduce it every time on Chrome, but not on Safari. | 在 Chrome 上每次都能复现，Safari 上不行。
+w: steps to reproduce | /ˌsteps tə ˌriːprəˈduːs/ | phr. | 复现步骤 | bug 报告的标准标题，常写成编号列表：1. Connect wallet 2. Select USDC 3. Click Swap。缩写 STR 或 repro steps。 | I added the steps to reproduce in the ticket. | 我在工单里写了复现步骤。
+w: expected | /ɪkˈspektɪd/ | adj. | 预期的 | expected behavior / expected result。bug 报告里常单独写一行 Expected: ... 口语里 That's expected 表示「这是正常的，符合预期」。 | Expected: you see a price quote within two seconds. | 预期：两秒内看到报价。
+w: actual | /ˈæktʃuəl/ | adj. | 实际的 | 和 expected 成对出现：Actual: the page goes blank. 注意 actual 是「实际的」，不是「现在的」（现在的是 current）。 | Actual: the page goes blank, and nothing happens. | 实际：页面变成空白，什么都没发生。
+w: behavior | /bɪˈheɪvjər/ | n. | 行为；表现 | 英式拼写 behaviour。程序的表现都用它：expected behavior、weird behavior、Is this intended behavior?（这是故意设计成这样的吗？）不可数，不加 s。 | Is this intended behavior, or is it a bug? | 这是故意这样设计的，还是 bug？
+
+=GROUP 🐞 | 调试与测试 | 线索：报错、日志和崩溃
+tip: 向别人求助时，贴完整的 error message 和 stack trace，不要只说 It doesn't work 或 It's broken。最好用代码块包起来，再说明你已经试过什么。
+tip: 「看日志」说 check the logs，「打日志」说 add some logging 或 log it。logs 一般用复数。
+w: error | /ˈerər/ | n. | 错误；报错 | get an error、throw an error、run into an error。读 AIR-er，两个音节。别说 make an error 来指程序报错，那是「犯错」。 | That's just our generic error. It doesn't tell us much. | 那只是我们的通用报错，说明不了什么。
+w: error message | /ˈerər ˌmesɪdʒ/ | phr. | 错误信息；报错提示 | 对用户显示的和控制台里的都叫 error message。常说 What's the exact error message? / The error message isn't very helpful. | What's the exact error message? Can you paste it here? | 具体的报错信息是什么？能贴在这里吗？
+w: stack trace | /ˈstæk treɪs/ | phr. | 堆栈跟踪 | 报错时显示的函数调用链。常说 paste the stack trace、The stack trace points to ... 也简称 trace。 | The stack trace points to the price formatting function. | 堆栈信息指向价格格式化那个函数。
+w: log | /lɔːɡ/ | n. / v. | 日志；记录 | check the logs、server logs、log it to the console。动词：We should log the request ID. | I checked the logs, and the error started right after the deploy. | 我看了日志，报错是部署之后马上开始的。
+w: crash | /kræʃ/ | v. / n. | 崩溃 | The app crashes when ... 前端页面挂了也常说 crash，或说 the page goes blank / white screen。名词：We had three crashes last night. | The app crashes when users try to swap USDC to ETH. | 用户想把 USDC 换成 ETH 的时候，App 就崩了。
+
+=GROUP 🐞 | 调试与测试 | 定位：缩小范围、找到根因
+tip: 调试的地道说法：narrow down（缩小范围）→ isolate（单独复现）→ find the root cause（找根因）→ fix it → add a test so it doesn't come back.
+tip: regression 是「以前好好的，现在坏了」，通常是新改动引起的。说出这个词会让同事马上去查最近的部署：This looks like a regression from yesterday's release.
+w: debug | /ˌdiːˈbʌɡ/ | v. | 调试 | debug the issue、debug in production（在生产环境调试）。过去式 debugged，进行时 debugging，g 要双写。 | Debugging this would have been much faster with better logs. | 要是日志好一点，调试会快得多。
+w: investigate | /ɪnˈvestɪɡeɪt/ | v. | 调查；排查 | 对外沟通最常用：We're investigating the issue. 比 We're checking 更正式、更让人安心。状态页和事故通报里几乎必用。 | We're investigating the issue and will update you within an hour. | 我们正在排查这个问题，一小时内给你更新。
+w: narrow down | /ˌnæroʊ ˈdaʊn/ | phr. | 缩小范围 | narrow down the cause、narrow it down to ... 常说 I narrowed it down to one function.（我把问题缩小到一个函数里了） | Let me narrow down which tokens are affected. | 我先缩小范围，看看是哪些代币受影响。
+w: root cause | /ˌruːt ˈkɔːz/ | phr. | 根本原因 | find the root cause、root cause analysis（RCA，根因分析）。区分表面原因和根因：The crash is the symptom. The root cause is ... | The root cause is a null logo field in the new token list. | 根本原因是新代币列表里有个 logo 字段是空的。
+w: regression | /rɪˈɡreʃn/ | n. | 回归问题（以前正常、新改动后坏了） | This is a regression. / a regression in v2.4。修复后常补 regression test（回归测试）防止再犯。 | It worked fine last week, so this looks like a regression. | 上周还好好的，所以看起来像是回归问题。
+w: flaky | /ˈfleɪki/ | adj. | 不稳定的；时好时坏的 | 最常说 flaky test（一会儿过一会儿不过的测试）。日常英语里形容人「不靠谱、老放鸽子」。 | That test is flaky. It fails about once a week for no reason. | 那个测试不稳定，大概每周莫名其妙挂一次。
+
+=DIALOGUE
+#38 兑换页面白屏了 | Swaply 是一个 DEX 聚合器。客服主管 Carlos 收到一堆用户投诉，在 Slack 上找后端开发 Emma 一起排查。
+@ Carlos, Emma
+A: Hi Emma, {sorry to bother you}. We're getting a lot of reports about a {bug} on the swap page. | 嗨 Emma，不好意思打扰一下。我们收到很多兑换页面有 bug 的反馈。
+B: No problem. What's happening exactly? | 没事。具体是什么情况？
+A: The page {crashes} when users try to swap USDC to ETH. | 用户想把 USDC 换成 ETH 的时候，页面就崩了。
+B: Hmm. Can you {reproduce} it yourself? | 嗯。你自己能复现吗？
+A: Yes, every time. I wrote the {steps to reproduce} in the ticket. | 能，每次都可以。复现步骤我写在工单里了。
+B: Great, thanks. What's the {expected} {behavior}, and what's the {actual} result? | 好，谢谢。预期是什么样，实际又是什么样？
+A: You should see a price quote. Instead, you get a white screen. | 本来应该看到报价，结果是白屏。
+B: Any {error message}? | 有报错信息吗？
+A: Just "Something went wrong." Not very helpful, ha. | 就一句「出错了」，没啥用，哈。
+B: Ha, {no kidding}. That's our generic {error}. Let me check the {logs}. | 哈，可不是嘛，那是我们的通用报错。我去看看日志。
+~ 缩小范围
+B: Okay, I found a {stack trace}. It fails in the price formatting function. | 好，我找到一段堆栈信息，挂在价格格式化函数里。
+A: Is it related to yesterday's release? | 跟昨天的发布有关吗？
+B: Maybe. It worked fine last week, so this looks like a {regression}. | 可能。上周还好好的，所以看起来像是回归问题。
+A: Is it every token, or just USDC? | 是所有代币都这样，还是只有 USDC？
+B: Good question. Let me {narrow down} which tokens are affected. | 问得好。我先缩小范围，看看是哪些代币受影响。
+A: {Take your time}. Should I tell users we're {investigating}? | 你慢慢来。我要不要先跟用户说我们在排查？
+B: Yes, please. Tell them {we're on it} and we'll update them within an hour. | 好的，麻烦了。跟他们说我们在处理，一小时内会更新。
+~ 找到根因
+B: Found it! The {root cause} is the new token list. USDC now has a null logo field, and our code doesn't handle it. | 找到了！根本原因是新的代币列表：USDC 的 logo 字段现在是空的，我们的代码没处理这种情况。
+A: {Nice work}! So it wasn't really about ETH at all. | 干得漂亮！所以其实跟 ETH 一点关系都没有。
+B: Right. And the funny thing is, the test for this was {flaky}, so everyone ignored it when it failed. | 对。好笑的是，这个场景的测试一直不稳定，所以它挂了大家也没当回事。
+A: Ouch. {Lesson learned}, I guess. | 哎哟，算是长教训了。
+B: Yeah. I'll fix that test too. {Debugging} this would have been faster with better logs. | 是啊。我顺便把那个测试也修了。日志要是好一点，调试会快很多。
+A: Thanks, Emma. I'll let users know a fix is coming. | 谢谢 Emma，我去告诉用户修复马上就来。
+* Can you reproduce it? | 你能复现吗？ | Can you reproduce it on staging, or only in production? | 你在 staging 上能复现吗，还是只有生产环境才有？
+* Expected: ... Actual: ... | 预期：…… 实际：…… | Expected: the balance updates. Actual: it still shows the old number. | 预期：余额更新。实际：还是显示旧的数字。
+* This looks like a regression from ... | 这看起来像是……引起的回归问题。 | This looks like a regression from Monday's deploy. | 这看起来像是周一那次部署引起的回归问题。
+* I narrowed it down to ... | 我把问题缩小到了…… | I narrowed it down to the date picker component. | 我把问题缩小到了日期选择组件。
+* We're investigating the issue and will update you by ... | 我们正在排查，……之前给你更新。 | We're investigating the issue and will update you by 3 p.m. UTC. | 我们正在排查，UTC 下午 3 点前给你更新。
+! 背下这份 bug 报告模板，提单和求助都能用：Bug: the swap page crashes for USDC. Steps to reproduce: 1. Connect wallet. 2. Select USDC to ETH. 3. Click Swap. Expected behavior: a price quote. Actual behavior: a white screen. Error message: "Something went wrong." Logs and stack trace attached. It worked last week, so it looks like a regression. Still investigating the root cause.
