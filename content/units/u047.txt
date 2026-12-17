@@ -1,0 +1,67 @@
+=UNIT 47 | 前端开发
+
+=GROUP 🧑‍💻 | 编码与工具 | 页面和样式：和设计师对稿
+tip: 和设计师沟通时，「还原度很高」说 pixel-perfect，「差不多」说 pretty close。不确定的地方直接问：Is this spacing intentional?（这个间距是故意的吗？）
+tip: responsive 是「响应式」，指同一套页面适配不同屏幕。问设计师要移动端稿：Do you have the mobile version?
+fam: style → styling → styled；respond → responsive；animate → animation
+w: layout | /ˈleɪaʊt/ | n. | 布局 | the page layout、a two-column layout、the layout breaks on mobile（移动端布局乱了）。 | The layout breaks when the window is smaller than 400 pixels. | 窗口小于 400 像素的时候布局就乱了。
+w: responsive | /rɪˈspɑːnsɪv/ | adj. | 响应式的 | responsive design、Is it responsive? 也可以形容人「回复及时」：She's very responsive on Slack。 | The new landing page is fully responsive, from phones to big monitors. | 新的落地页是完全响应式的，从手机到大显示器都适配。
+w: styling | /ˈstaɪlɪŋ/ | n. | 样式 | 不可数：the styling of the button。说「样式方案」：We use Tailwind for styling。 | The logic works. I just need to fix the styling. | 逻辑已经好了，我只需要再调调样式。
+w: pixel-perfect | /ˌpɪksl ˈpɜːrfɪkt/ | adj. | 像素级还原的 | 和设计稿一模一样。有时也带点「太较真」的意味：We don't need it pixel-perfect, just close。 | The designer asked for a pixel-perfect version of the pricing table. | 设计师要求价格表做到像素级还原。
+w: design system | /dɪˈzaɪn ˌsɪstəm/ | phr. | 设计系统 | 一套统一的组件、颜色、字体规范。It's not in our design system yet. = 设计系统里还没有这个组件。 | Please use the button from our design system, not a custom one. | 请用设计系统里的按钮，别自己写一个。
+w: animation | /ˌænɪˈmeɪʃən/ | n. | 动画 | a loading animation、a subtle animation（不显眼的小动画）。注意尊重系统设置 prefers-reduced-motion。 | Let's keep the animation short. Nobody wants to wait for it. | 动画短一点，没人想等它播完。
+w: dark mode | /ˈdɑːrk moʊd/ | phr. | 深色模式 | support dark mode、in dark mode。浅色叫 light mode。 | The chart labels are hard to read in dark mode. | 深色模式下图表的标签很难看清。
+w: cross-browser | /ˌkrɔːs ˈbraʊzər/ | adj. | 跨浏览器的 | cross-browser testing、cross-browser issues。现在最常出问题的往往是 Safari。 | We found a few cross-browser bugs, mostly in Safari. | 我们发现了几个跨浏览器的 bug，大部分在 Safari 上。
+
+=GROUP 🧑‍💻 | 编码与工具 | React 代码里的东西
+tip: prop 和 hook 单复数都常用：pass it as a prop、a custom hook。层层往下传 prop 很麻烦，叫 prop drilling。
+tip: hydration（水合）只出现在服务端渲染（SSR，比如 Next.js）里：服务端先给 HTML，客户端 React 再接管。两边不一致就会报 hydration error。
+w: state management | /ˈsteɪt ˌmænɪdʒmənt/ | phr. | 状态管理 | a state management library（Redux、Zustand）。讨论时常说 We don't need a state management library yet. | We moved the cart to a state management library because too many components needed it. | 太多组件要用购物车数据，所以我们把它挪到了状态管理库里。
+w: prop | /prɑːp/ | n. | 属性（组件参数） | properties 的简称，React 里几乎只说 props。pass a prop、a required prop。 | Just pass the user name as a prop to the header. | 把用户名作为 prop 传给头部组件就行。
+w: hook | /hʊk/ | n. | 钩子（Hook） | a custom hook、the useEffect hook。也泛指其他系统的回调点：a git hook、a pre-commit hook。 | I moved the fetching logic into a custom hook so we can reuse it. | 我把请求数据的逻辑挪到一个自定义 hook 里，方便复用。
+w: hydration | /haɪˈdreɪʃən/ | n. | 水合 | 常见报错 hydration mismatch / hydration error。原因多是服务端和客户端渲染结果不同，比如用了 Date.now()。 | The hydration error happens because the server and the client show different times. | 出现水合错误是因为服务端和客户端显示的时间不一样。
+w: loading state | /ˈloʊdɪŋ steɪt/ | phr. | 加载状态 | 数据还没回来时显示什么：a skeleton（骨架屏）、a spinner（转圈）。PR 评论常见：What about the loading state? | We need a loading state here. Right now the page is just blank. | 这里需要一个加载状态，现在页面直接是空白的。
+w: form validation | /ˈfɔːrm ˌvælɪˈdeɪʃən/ | phr. | 表单校验 | client-side / server-side form validation。前端校验是为了体验，后端一定也要校验。 | Form validation should show the error right next to the field. | 表单校验应该把错误显示在对应输入框旁边。
+
+=GROUP 🏗️ | 架构与设计 | 为用户着想：体验和无障碍
+tip: user experience 常缩写 UX（读 U-X），user interface 缩写 UI（读 U-I）。UX 是「用起来感觉怎么样」，UI 是「看起来长什么样」。
+tip: accessibility 常缩写成 a11y（a 和 y 中间有 11 个字母，读 A-eleven-Y）。海外很多公司是法律要求，不是加分项。
+w: accessibility | /əkˌsesəˈbɪləti/ | n. | 无障碍；可访问性 | 主要包括键盘操作、屏幕阅读器、颜色对比度。常说 run an accessibility check、accessibility issues。 | We fixed twenty accessibility issues before the launch, mostly missing labels. | 上线前我们修了二十个无障碍问题，大部分是缺少标签。
+w: user experience | /ˈjuːzər ɪkˌspɪriəns/ | phr. | 用户体验 | 口语多说 UX：a smooth user experience、hurt the user experience。 | A fast page is the best thing we can do for the user experience. | 页面快就是我们能给用户体验做的最好的事。
+w: user interface | /ˈjuːzər ˌɪntərfeɪs/ | phr. | 用户界面 | 口语多说 UI：a clean UI、the UI looks great。 | The user interface looks great, but some buttons are too small on mobile. | 界面很好看，但有些按钮在手机上太小了。
+
+=DIALOGUE
+#47 和设计师对新的兑换页面 | 钱包 App 要上线新的代币兑换页。设计师 Nadia 和前端开发 Tom 在 Zoom 上一起过 Figma 设计稿，把开发前该问的都问清楚。
+@ Nadia, Tom
+A: Hey Tom, {did you get a chance to} look at the new swap page in Figma? | 嗨 Tom，你看过 Figma 里新的兑换页了吗？
+B: Yeah, {I love it}. The {layout} is much cleaner than before. | 看了，我很喜欢。布局比以前清爽多了。
+A: Thanks! Do you think you can make it {pixel-perfect}? | 谢谢！你觉得能做到像素级还原吗？
+B: {Pretty close}. But the {styling} for the token picker is new. It's not in our {design system} yet. | 差不多吧。不过代币选择器的样式是新的，我们的设计系统里还没有。
+A: Ah, {good catch}. I'll add it as a new component this week. | 啊，眼尖。我这周把它加成一个新组件。
+B: Also, is it {responsive}? I only see the desktop version. | 还有，它是响应式的吗？我只看到了桌面版。
+A: Oops. The mobile frames are on page two. And there's a {dark mode} version too. | 哎呀，移动端的画板在第二页。还有一版深色模式。
+B: Nice. What about the {animation} when the swap is done? | 好。兑换完成时的动画呢？
+A: Just a small fade. Nothing heavy. Users shouldn't have to wait for it. | 就一个小小的淡出，不要太重，别让用户等它。
+~ 交互细节
+B: What should we show while the price is updating? We need a {loading state}. | 价格更新的时候显示什么？我们需要一个加载状态。
+A: A skeleton for the price row. Not a big spinner. | 价格那一行用骨架屏，别用大转圈。
+B: Got it. And {form validation}? Like when the amount is bigger than the balance. | 明白。那表单校验呢？比如输入金额超过余额的时候。
+A: Show the error {right under} the input, in red, as soon as they type. | 在输入框正下方用红字显示错误，一输入就显示。
+B: Easy. The amount is already in a {hook}, so I can check it on every change. | 简单。金额已经放在一个 hook 里了，每次变化我都能检查。
+A: How do you share the balance between components? Is it passed as a {prop}? | 余额在组件之间怎么共享？是作为 prop 传吗？
+B: Right now, yes. But it's {getting messy}. We'll probably add proper {state management} with Zustand. | 现在是的，但越来越乱了。我们可能会用 Zustand 正经做一下状态管理。
+~ 上线前的检查
+A: One more thing. Can we make sure it's good for {accessibility}? Keyboard and screen readers. | 还有一件事。能确保无障碍做好吗？键盘操作和屏幕阅读器。
+B: {Definitely}. I'll add labels and check the color contrast, especially in dark mode. | 当然。我会加上标签，检查颜色对比度，尤其是深色模式下。
+A: And {cross-browser}? Last time Safari broke the gradients. | 那跨浏览器呢？上次 Safari 把渐变搞坏了。
+B: {Don't remind me}. I'll test on Safari, Chrome and Firefox this time. | 别提了。这次我会在 Safari、Chrome 和 Firefox 上都测一遍。
+A: Ha. Oh, and the page sometimes flashes on first load. What is that? | 哈。哦对了，页面第一次加载时有时会闪一下，那是什么？
+B: That's a {hydration} issue. The server HTML doesn't match what React renders in the browser. I'll fix it. | 那是水合的问题。服务端的 HTML 和 React 在浏览器里渲染的不一致。我来修。
+A: Thanks. {At the end of the day}, I care most about the {user experience}. | 谢谢。说到底，我最在意的还是用户体验。
+B: Same. A pretty {user interface} doesn't help if the swap feels slow. | 我也是。兑换要是感觉很慢，界面再好看也没用。
+A: {Couldn't agree more}. Let's sync again on Thursday. | 完全同意。我们周四再对一下。
+* Did you get a chance to ...? | 你有空……了吗？（委婉催进度） | Did you get a chance to review my PR? | 你有空看我的 PR 了吗？
+* Is it ...? I only see ... | 它是……吗？我只看到了…… | Is it final? I only see the draft version. | 这是定稿吗？我只看到了草稿版。
+* What should we show while ...? | ……的时候我们该显示什么？ | What should we show while the transaction is pending? | 交易还在处理中的时候，我们该显示什么？
+* ... doesn't help if ... | 如果……，……也没用 | A nice design doesn't help if users can't find the button. | 如果用户找不到按钮，设计再好看也没用。
+! 背下这段前端 PR 描述，每次提交页面类改动都能套用：This PR builds the new swap page. The layout is responsive and supports dark mode. I added a loading state for the price, form validation for the amount, and keyboard support for accessibility. Tested cross-browser on Chrome, Safari and Firefox. Also fixed the hydration warning on first load.
