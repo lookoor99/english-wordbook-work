@@ -1,0 +1,65 @@
+=UNIT 29 | 讲清楚一个流程
+
+=GROUP 🔗 | 逻辑与连接 | 流程、阶段、顺序
+tip: 讲流程最简单的骨架：First, ... Then, ... After that, ... Finally, ...。英语不好时，用这四个词把句子切短，对方反而听得更清楚。
+tip: phase 和 stage 都是「阶段」：phase 偏「计划好的、分批进行的阶段」（phase one, phase two），stage 偏「进展到哪一步了」（at this stage, early stage）。
+fam: process → processing；flow → workflow；step → step by step → step-by-step guide
+w: process | /ˈprɑːses/ | n. / v. | 流程；处理 | release process / hiring process。美式读 PRAH-sess。当动词：process a payment 处理一笔付款。 | Can you walk me through the release process? | 你能带我过一遍发布流程吗？
+w: workflow | /ˈwɜːrkfloʊ/ | n. | 工作流 | Git workflow 指团队的分支和合并方式；GitHub Actions 的配置文件也叫 workflow。 | Our Git workflow is simple: every change goes through a PR. | 我们的 Git 工作流很简单：每个改动都要走 PR。
+w: step by step | /ˌstep baɪ ˈstep/ | phr. | 一步一步地 | walk someone through something step by step。放名词前要加连字符：a step-by-step guide。 | Let me show you step by step how to deploy to testnet. | 我一步一步给你演示怎么部署到测试网。
+w: stage | /steɪdʒ/ | n. | 阶段 | at this stage 在现阶段，early-stage startup 早期创业公司。注意 staging 是「预发布环境」。 | At this stage, we're only testing on Sepolia. | 现阶段我们只在 Sepolia 上测试。
+w: phase | /feɪz/ | n. | 阶段；期 | phase one / phase two；in phases 分阶段进行。 | We'll roll out the new UI in two phases. | 新界面我们分两期上线。
+w: order | /ˈɔːrdər/ | n. | 顺序 | in the right order 按正确的顺序；in this order 按这个顺序。注意 out of order 还表示「坏了」。 | Run the migrations in this order, or the script will fail. | 按这个顺序跑迁移，不然脚本会失败。
+
+=GROUP 🔗 | 逻辑与连接 | 先后：之前、之后、一……就
+tip: before / after / once / as soon as 引导的从句里，用一般现在时表示将来：Once the PR is approved, ...，不说 Once the PR will be approved。
+tip: 中国人常说 After, we deploy it.（✗）。after 后面要接东西：After that, ... 或者直接用 Afterwards, ... / Then, ...。
+fam: before → beforehand；after → afterwards（美式也说 afterward）；soon → as soon as → ASAP
+w: before | /bɪˈfɔːr/ | prep. / conj. | 在……之前 | before + 名词 / -ing / 从句。从句用现在时：before you deploy，不说 before you will deploy。 | Always run the tests before you push. | 推代码之前一定要跑一遍测试。
+w: after | /ˈæftər/ | prep. / conj. | 在……之后 | 后面要接名词、-ing 或从句：after the audit / after testing。不能单独放句首当「然后」用，那要说 After that 或 Afterwards。 | After the audit, we fix any high-severity issues. | 审计之后，我们修复所有高危问题。
+w: beforehand | /bɪˈfɔːrhænd/ | adv. | 事先；提前 | 一般放句尾：Let me know beforehand. 比 in advance 更口语一点。 | If you need to skip the call, just let me know beforehand. | 如果你要缺席电话会，提前告诉我一声就行。
+w: afterwards | /ˈæftərwərdz/ | adv. | 之后；后来 | 美式也常说 afterward（不带 s）。放句首或句尾：Let's grab lunch afterwards. | Let's do the demo first and take questions afterwards. | 我们先演示，之后再回答问题。
+w: once | /wʌns/ | conj. | 一旦……就 | 当连词时和 when 很像，但强调「前一件事完成以后」：Once it's merged, ...。注意 once 也有「一次」的意思。 | Once the PR is approved, you can merge it yourself. | PR 一批准，你就可以自己合并。
+w: as soon as | /æz ˈsuːn æz/ | phr. | 一……就 | 比 once 更强调「马上」。Slack 高频：I'll ping you as soon as it's done. as soon as possible = ASAP。 | I'll ping you as soon as the deploy is done. | 部署一完成我就通知你。
+
+=GROUP 🔗 | 逻辑与连接 | 同时：在……期间、并行
+tip: during 后面接名词（during the meeting），while 后面接一句话（while you're in the meeting）。during you're in the meeting ✗。
+fam: parallel → in parallel → parallelize；same → at the same time
+w: during | /ˈdʊrɪŋ/ | prep. | 在……期间 | 只能接名词：during the release / during the call。接句子要用 while。 | Please don't merge anything during the release. | 发布期间请不要合并任何东西。
+w: while | /waɪl/ | conj. | 在……的同时；当……时 | 后接从句或 -ing：while the tests are running / while testing。 | While the tests are running, you can update the changelog. | 测试跑着的时候，你可以去更新变更日志。
+w: at the same time | /æt ðə ˌseɪm ˈtaɪm/ | phr. | 同时 | 也可以用来转折，表示「但同时」：It's fast. At the same time, it's expensive. | We can't deploy the contract and the frontend at the same time. | 我们不能同时部署合约和前端。
+w: in parallel | /ɪn ˈpærəlel/ | phr. | 并行地 | run tests in parallel 并行跑测试；work in parallel 分头同时做。 | The two audits can run in parallel to save time. | 两个审计可以并行做，节省时间。
+
+=DIALOGUE
+#29 第一次发版前，先把流程搞清楚 | Ravi 刚加入 Nova Labs，下周要负责他的第一次合约升级发布。DevOps 负责人 Sofia 带他把发布流程从头走一遍。
+@ Sofia, Ravi
+B: Hey Sofia, can you {walk me through} our release {process}? I'm doing my first one next week. | 嘿 Sofia，能带我过一遍我们的发布流程吗？下周我要第一次发版。
+A: Sure! Let's go {step by step}. There are three {phases}: testnet, audit, and mainnet. | 当然！我们一步一步来。分三个阶段：测试网、审计、主网。
+B: Okay. What happens {before} testnet? | 好。上测试网之前要做什么？
+A: Your PR needs two approvals. {Once} it's approved, CI deploys it to Sepolia automatically. | 你的 PR 需要两个人批准。一旦批准，CI 会自动部署到 Sepolia。
+B: Oh, nice. So the whole {workflow} lives in GitHub Actions? | 哦，不错。所以整个工作流都在 GitHub Actions 里？
+A: {Pretty much}. Then QA tests it on testnet for two or three days. | 差不多。然后 QA 在测试网上测两三天。
+B: And what do I do {while} QA is testing? | 那 QA 测的时候我做什么？
+A: Write the release notes. And fix bugs {as soon as} they report them. | 写发布说明。他们一报 bug 你就马上修。
+~ 审计和主网
+B: Got it. When does the audit start? | 明白。审计什么时候开始？
+A: {After} QA signs off. But we book the auditors {beforehand}, like a month early. | QA 签字确认之后。不过审计方要提前约，大概提前一个月。
+B: A month? Wow. | 一个月？哇。
+A: Yeah, good auditors are busy. {During} the audit, we freeze the contract code. | 对，好的审计方都很忙。审计期间，合约代码要冻结。
+B: Can I work on the frontend {at the same time}? | 那我能同时做前端吗？
+A: Sure. Frontend and docs can move {in parallel}. Just no contract changes. | 可以。前端和文档可以并行推进。就是合约不能动。
+B: {Makes sense}. And what's the last {stage}? | 有道理。那最后一个阶段呢？
+A: Mainnet. First, a script deploys the new implementation contract. | 主网。首先，脚本部署新的实现合约。
+B: And then we upgrade the proxy? | 然后再升级代理合约？
+A: Right, but only after three of our five multisig signers approve it. The {order} matters. | 对，但必须等五个多签签名人里有三个批准之后。顺序很重要。
+~ 发布之后
+B: What do we do {afterwards}? | 那之后做什么？
+A: We watch the dashboards for an hour and post in the announcements channel. Then we celebrate. | 我们盯一个小时监控面板，然后在公告频道发通知。再然后就庆祝。
+B: Ha, {I like that part}. Can I {shadow} you on the next release first? | 哈，我喜欢这一步。下次发版我能先跟着你看一遍吗？
+A: Of course. {Better safe than sorry}. | 当然。小心驶得万年船。
+* Can you walk me through ...? | 你能带我过一遍……吗？ | Can you walk me through the deploy script? | 你能带我过一遍部署脚本吗？
+* First, ... Then, ... After that, ... Finally, ... | 首先……然后……之后……最后…… | First, open a PR. Then, wait for CI. After that, ask for a review. Finally, merge it. | 先开 PR，然后等 CI，之后找人 review，最后合并。
+* Once ..., ... | 一旦……就…… | Once the tests pass, the PR merges automatically. | 测试一通过，PR 就会自动合并。
+* While ..., you can ... | 在……的时候，你可以…… | While the build is running, you can update the docs. | 构建跑着的时候，你可以去更新文档。
+* A and B can run in parallel. | A 和 B 可以并行 | The frontend work and the audit can run in parallel. | 前端开发和审计可以并行。
+! 用「先后词」讲一遍发布流程，背下来就能在会上用：Before you deploy, run the tests. Once the PR is approved, CI deploys to testnet. While QA is testing, write the release notes. After QA signs off, the audit starts. During the audit, don't touch the contracts, but the frontend can move in parallel. Then we deploy to mainnet, and afterwards we watch the dashboards.
