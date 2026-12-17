@@ -1,0 +1,68 @@
+=UNIT 66 | 代币（Token）
+
+=GROUP 💸 | 代币与 DeFi | ERC-20 基本功：余额、转账和授权
+tip: ERC-20 的核心就几个函数：balanceOf、transfer、approve、allowance、transferFrom。合约不能直接拿你的代币，必须你先 approve，它再 transferFrom。这就是为什么用 DEX 时会先弹一次授权。
+tip: 读法：ERC-20 读作 E-R-C twenty。token 在 Web3 口语里非常常用，coin 一般指有自己链的币（如 BTC、ETH），但很多人混着说。
+fam: approve → approval；allow → allowance；fungible ↔ non-fungible
+w: token | /ˈtoʊkən/ | n. | 代币；通证 | 部署在已有链上的资产（如 USDC、UNI）。常见搭配：launch a token、token contract、token price、governance token。 | We're launching a token for the game economy. | 我们要为游戏经济发一个代币。
+w: ERC-20 | /ˌiː ɑːr siː ˈtwenti/ | n. | ERC-20 标准 | 以太坊同质化代币的标准接口。通常直接基于 OpenZeppelin 的实现写，不要从头自己写。常说 an ERC-20 token、ERC-20 compatible。 | It's a standard ERC-20, so it works with every wallet out of the box. | 这是标准的 ERC-20，所以所有钱包都能直接支持。
+w: fungible | /ˈfʌndʒəbl/ | adj. | 同质化的；可互换的 | 每一个单位都一样、可以互换，比如钱。反义是 non-fungible（NFT 的 N）。这个词母语者日常也不常用，第一次听不懂很正常。 | Tokens are fungible. My 10 USDC is exactly the same as yours. | 代币是同质化的，我的 10 USDC 和你的完全一样。
+w: decimals | /ˈdesɪmlz/ | n. | 小数位数 | ERC-20 的 decimals 字段，大部分代币是 18，但 USDC 和 USDT 是 6。前端金额算错十万八千倍，往往就是 decimals 搞错了。 | USDC uses 6 decimals, not 18, so the UI showed a crazy number. | USDC 用的是 6 位小数，不是 18，所以界面显示了一个离谱的数字。
+w: balance | /ˈbæləns/ | n. | 余额 | check your balance、an insufficient balance（余额不足）。合约里是 balanceOf(address)。 | The transfer failed because of an insufficient balance. | 转账失败了，因为余额不足。
+w: transfer | /trænsˈfɜːr/ | v. / n. | 转账 | 动词重音在后 trans-FER，名词重音在前 TRANS-fer。ERC-20 里 transfer 是自己转出，transferFrom 是被授权的人帮你转。 | I'll transfer the tokens to the new multisig tomorrow. | 我明天把代币转到新的多签钱包。
+w: allowance | /əˈlaʊəns/ | n. | 授权额度 | 你允许某个合约最多花你多少代币。很多应用默认要 unlimited allowance（无限授权），有安全风险，被攻击时可能被一次性转走。 | The allowance is too low, so the swap reverts. | 授权额度太低，所以兑换回滚了。
+w: approval | /əˈpruːvl/ | n. | 授权（交易） | 用户点 Approve 发出的那笔交易叫 an approval。常说 revoke an approval（撤销授权），可以用 revoke.cash 之类的工具。 | Users need one approval before their first swap. | 用户第一次兑换之前需要先做一次授权。
+
+=GROUP 💸 | 代币与 DeFi | 发行和销毁：供应量和持有人
+tip: total supply 是总量；circulating supply 是现在市场上能流通的量（扣掉锁仓、未解锁的部分）。投资人看估值时更关心后者，以及「将来会解锁多少」。
+tip: mint 和 burn 一对反义词：mint 铸造（凭空生成新币），burn 销毁（永久移除）。burn 的过去式 burned 和 burnt 都可以，美式多用 burned。
+w: mint | /mɪnt/ | v. / n. | 铸造（新币） | mint new tokens、a mint function。谁有权 mint 是投资人最先问的问题之一：Who can mint? 也用于 NFT：mint an NFT。 | Only the staking contract can mint new tokens. | 只有质押合约能铸造新代币。
+w: burn | /bɜːrn/ | v. | 销毁 | 把代币发送到无法动用的地址或直接减少供应。常见搭配：burn tokens、a burn mechanism、buy back and burn（回购销毁）。 | We burn 2% of every fee to reduce supply. | 每笔手续费的 2% 我们都会销毁，用来减少供应。
+w: total supply | /ˌtoʊtl səˈplaɪ/ | phr. | 总供应量 | ERC-20 的 totalSupply()。项目方常说 a fixed total supply of one billion。 | The total supply is fixed at one billion tokens. | 总供应量固定为十亿枚。
+w: circulating supply | /ˌsɜːrkjəleɪtɪŋ səˈplaɪ/ | phr. | 流通量 | 市值（market cap）= 价格 × 流通量。流通量远小于总量的项目，后面解锁时抛压会很大。 | Only 15% of the tokens are in the circulating supply right now. | 目前只有 15% 的代币处于流通中。
+w: holder | /ˈhoʊldər/ | n. | 持有人 | token holders、NFT holders、top holders（大户）。项目常说 We now have 50,000 holders。 | We have about 8,000 holders, but the top ten own most of the supply. | 我们有大约 8000 个持有人，但前十名拥有大部分供应量。
+
+=GROUP 💸 | 代币与 DeFi | 代币经济：分配、解锁和稳定币
+tip: 聊 tokenomics 时最常见的四个问题：What's the total supply? How is it allocated? What's the vesting schedule? Why would anyone hold it?
+tip: vesting 常和 cliff 一起出现：a one-year cliff 指第一年一个都不解锁，之后按月线性解锁。这个词也用在股权激励里（stock vesting）。
+w: tokenomics | /ˌtoʊkəˈnɑːmɪks/ | n. | 代币经济学 | token + economics。指供应量、分配、解锁、用途、激励等整体设计。作单数用：Our tokenomics is simple，但口语里用复数动词 are 也很常见。 | Investors will ask about the tokenomics before anything else. | 投资人首先会问代币经济模型。
+w: vesting | /ˈvestɪŋ/ | n. | 归属；（代币）逐步解锁 | 团队和投资人的代币按时间表逐步释放：a vesting schedule、a vesting contract。没有 vesting 的团队代币是很大的危险信号。 | Team tokens have a four-year vesting schedule with a one-year cliff. | 团队代币按四年解锁，第一年锁定不解锁。
+w: airdrop | /ˈerdrɑːp/ | n. / v. | 空投 | 免费给符合条件的地址发代币。也作动词：airdrop tokens to early users。专门刷空投的人叫 airdrop farmers，防女巫攻击叫 sybil filtering。 | We're planning an airdrop for our first thousand users. | 我们计划给最早的一千个用户空投。
+w: stablecoin | /ˈsteɪblkɔɪn/ | n. | 稳定币 | 价格锚定法币（通常是美元）的代币，如 USDC、USDT、DAI。跨境收款和付款最常用，接海外单子时可以说 I can get paid in stablecoins。 | Most of our clients pay in stablecoins like USDC. | 我们的大多数客户用 USDC 这类稳定币付款。
+
+=DIALOGUE
+#66 客户想发一个游戏代币 | 自由开发者 Mei 和游戏项目 Orbit 的创始人 Lucas 开第一次需求会。Lucas 想为游戏发一个代币，但对代币设计懂得不多，Mei 帮他把需求理清楚。
+@ Lucas, Mei
+A: So, {long story short}, we want our own token for the game. | 长话短说，我们想为游戏发一个自己的代币。
+B: Cool. A standard ERC-20? | 好啊。标准的 ERC-20 吗？
+A: I think so. Players earn it and spend it. Every coin is the same. | 我觉得是。玩家赚它、花它，每个币都一样。
+B: Then ERC-20 is right. It's fungible, so one token is always worth the same as another. | 那 ERC-20 就对了。它是同质化的，所以每一枚代币价值都一样。
+A: Great. How many should we make? | 好。我们应该发多少？
+B: That's {your call}. What total supply do you have in mind? | 这个你来定。你心里想的总量是多少？
+A: One billion. Can we mint more later? | 十亿。以后还能再增发吗？
+B: We can, but holders usually hate that. It dilutes them. | 可以，但持有人通常很反感，这会稀释他们的份额。
+A: Hmm. What about burning? | 嗯。那销毁呢？
+B: Sure. We can burn tokens when players buy items. They're gone forever. | 可以。玩家买道具的时候我们就销毁代币，永久消失。
+~ 代币经济和分配
+A: Okay. Our advisor keeps saying "tokenomics". {Honestly, I'm a bit lost}. | 好。我们的顾问一直在说 tokenomics。说实话我有点懵。
+B: It's just the plan for your token. Who gets it, when they get it, and why they'd want it. | 其实就是代币的整体计划：谁拿到、什么时候拿到、为什么会想要它。
+A: Twenty percent goes to the team. | 百分之二十给团队。
+B: Then I'd add vesting. Say, a one-year cliff, then monthly unlocks for three years. | 那我建议加上解锁期。比如锁一年，之后三年按月解锁。
+A: Why? | 为什么？
+B: Investors look at circulating supply, not just the total. If the team can dump on day one, {that's a red flag}. | 投资人看的是流通量，不只是总量。如果团队第一天就能砸盘，那就是危险信号。
+A: Fair. We also want an airdrop for our early players. | 有道理。我们还想给早期玩家空投。
+B: Nice. We'll need some bot filtering, though. Airdrops attract a lot of farmers. | 不错。不过得过滤一下机器人，空投会招来很多撸毛的人。
+~ 支付和技术细节
+A: One more thing. Can players pay with USDC? | 还有一件事。玩家能用 USDC 付款吗？
+B: Yes. USDC is a stablecoin, but {watch out}. It uses 6 decimals, not 18 like most tokens. | 可以。USDC 是稳定币，不过要注意，它是 6 位小数，不像大多数代币是 18 位。
+A: Good to know. Anything else on the payment side? | 了解。支付这块还有别的吗？
+B: Players will see an approval pop-up first. It sets an allowance, so our contract can pull the USDC. | 玩家会先看到一个授权弹窗。它设置一个授权额度，这样我们的合约才能扣 USDC。
+A: Why not just a normal transfer? | 为什么不直接普通转账？
+B: A contract can't take tokens from your balance by itself. You have to approve it first. | 合约没法自己从你的余额里拿代币，你得先授权给它。
+A: Got it. Can you send me a quote by Friday? | 明白了。你周五之前能给我个报价吗？
+B: {Sure thing}. I'll include a one-page tokenomics draft too. | 没问题。我顺便附一页代币经济的草案。
+* That's your call. | 这个你来决定 | Six decimals or eighteen? That's your call. | 6 位小数还是 18 位？你来定。
+* What ... do you have in mind? | 你心里想的……是什么？ | What timeline do you have in mind? | 你心里想的时间线是怎样的？
+* If ..., that's a red flag. | 如果……，那就是危险信号 | If the team can mint unlimited tokens, that's a red flag. | 如果团队可以无限增发，那就是危险信号。
+* I'd add ... | 我建议加上…… | I'd add a pause function, just in case. | 我建议加个暂停功能，以防万一。
+! 给客户讲代币设计的提纲：An ERC-20 token is fungible. Decide the total supply, who can mint, and when you burn. Plan the tokenomics: team tokens need vesting, so the circulating supply grows slowly and holders feel safe. An airdrop rewards early users. For payments, use a stablecoin, check the decimals, and remember: approval sets an allowance before any transfer from the user's balance.
