@@ -1,0 +1,67 @@
+=UNIT 73 | Web3 行业和市场
+
+=GROUP 🌐 | Web3 社区与行业 | 行业里的主角
+tip: 说「我在币圈工作」最自然的说法是 I work in crypto。crypto 既可以指币，也可以指整个行业。
+tip: 以太坊的币叫 ether（ETH），不要说 Ethereum coin。Ethereum 重音在第二音节：ee-THEER-ee-um。
+fam: CEX（centralized exchange）↔ DEX（decentralized exchange）；alt = altcoin
+w: crypto | /ˈkrɪptoʊ/ | n. | 加密货币；加密行业 | work in crypto（在币圈工作）、crypto payments。注意：在安全和密码学语境里，crypto 也可能指 cryptography（密码学），要看上下文。 | I've been working in crypto since 2021, mostly on the frontend. | 我从 2021 年开始在币圈工作，主要做前端。
+w: Bitcoin | /ˈbɪtkɔɪn/ | n. | 比特币 | 大写 Bitcoin 多指网络和项目，小写 bitcoin 常指币本身；简称 BTC。家人朋友问起加密，十有八九是问 Bitcoin。 | A lot of our users only hold Bitcoin and stablecoins. | 我们很多用户只持有比特币和稳定币。
+w: Ethereum | /iˈθiːriəm/ | n. | 以太坊 | 2022 年合并（the Merge）之后已经是 PoS。开发者岗位最多的就是 Ethereum 和各个 L2。 | We deploy on Ethereum mainnet first, then on a few L2s. | 我们先部署在以太坊主网上，再部署到几个 L2。
+w: altcoin | /ˈæltkɔɪn/ | n. | 山寨币；其他币 | 比特币以外的币的统称，口语简称 alts，牛市后期常说 alt season。带一点贬义，正式场合说 other tokens。 | Most altcoins dropped 60 percent in that crash. | 那次暴跌里，大部分山寨币都跌了 60%。
+w: ecosystem | /ˈiːkoʊsɪstəm/ | n. | 生态 | the Solana ecosystem、ecosystem fund（生态基金）、ecosystem partners。读 EE-ko-sis-tem。 | Base has one of the fastest-growing ecosystems right now. | Base 现在是增长最快的生态之一。
+w: centralized exchange | /ˌsentrəlaɪzd ɪksˈtʃeɪndʒ/ | phr. | 中心化交易所 | 简称 CEX，例如 Coinbase、Binance、Kraken；和 DEX（去中心化交易所）相对。用户「出入金」（on-ramp / off-ramp）大多还靠它。 | Most new users still buy their first crypto on a centralized exchange. | 大部分新用户还是在中心化交易所买的第一笔加密货币。
+
+=GROUP 📈 | 数字与趋势 | 牛熊、热点和情绪
+tip: 圈内名言：Bear markets are for building.（熊市是用来做产品的）面试时说你在熊市也一直在做项目，是很好的加分点。
+tip: 形容词：bullish（看涨的、很看好）、bearish（看跌的、不看好）。日常也能用：I'm bullish on account abstraction.（我很看好账户抽象）
+w: bull market | /ˈbʊl ˌmɑːrkɪt/ | phr. | 牛市 | 也说 bull run。招聘也跟着周期走：牛市里大家抢人，熊市里裁员。 | Hiring was crazy in the last bull market. Everyone wanted Solidity devs. | 上一轮牛市招人招疯了，所有人都在抢 Solidity 开发。
+w: bear market | /ˈber ˌmɑːrkɪt/ | phr. | 熊市 | 搭配 survive a bear market（熬过熊市）、build through the bear market。 | The best teams keep building in a bear market. | 最好的团队在熊市里也一直在做产品。
+w: volatile | /ˈvɑːlətl/ | adj. | 波动大的 | 美音 VAH-luh-tl，结尾不读 tile。名词 volatility。和客户谈钱时常用：Crypto prices are volatile, so let's price it in USDC. | Crypto prices are too volatile, so we invoice our clients in USDC. | 加密货币价格波动太大，所以我们给客户开 USDC 的账单。
+w: hype | /haɪp/ | n. / v. | 炒作；热度 | a lot of hype、the hype cycle、overhyped（被过度炒作的）、It's just hype。口语 I'm so hyped 意思是「我超兴奋」。 | There's a lot of hype around AI agents, but not many real products. | AI agent 的炒作很多，但真正的产品没几个。
+w: narrative | /ˈnærətɪv/ | n. | 叙事；市场热点主题 | 圈内指市场正在追捧的主题，比如 the AI narrative、the RWA narrative。每个周期都有新 narrative。 | Every cycle has a new narrative. Right now it's stablecoins and RWAs. | 每个周期都有新的叙事，现在是稳定币和 RWA。
+w: early stage | /ˌɜːrli ˈsteɪdʒ/ | phr. | 早期阶段 | 作表语：We're still early stage。放在名词前要加连字符：an early-stage startup。面试时可以问：What stage is the company at? | The company is still early stage, so expect to wear many hats. | 公司还在早期，所以要准备好身兼多职。
+
+=GROUP 🌐 | Web3 社区与行业 | 落地、监管和合规
+tip: 2025 年以后，美国通过了稳定币法案（GENIUS Act），欧盟的 MiCA 也全面生效，监管越来越清晰，支付、稳定币、RWA 方向的公司招人最多，也最看重 compliance。
+tip: KYC 常和 AML（Anti-Money Laundering，反洗钱）一起出现：KYC/AML checks。
+w: adoption | /əˈdɑːpʃn/ | n. | 采用；普及 | mass adoption（大规模普及）、user adoption、drive adoption。Web3 里一句老话：UX is the biggest blocker for mass adoption。 | Bad UX is still the biggest blocker for mass adoption. | 糟糕的用户体验仍然是大规模普及的最大障碍。
+w: real-world assets | /ˌriːəl ˈwɜːrld ˈæsets/ | phr. | 现实世界资产（RWA） | 把国债、房地产、私募信贷等代币化后放到链上；简称 RWAs。目前最大的一类是 tokenized treasuries（代币化国债）。 | Tokenized treasuries are the biggest category of real-world assets on-chain. | 代币化国债是链上现实世界资产里最大的一类。
+w: regulation | /ˌreɡjuˈleɪʃn/ | n. | 监管；法规 | 常说 regulatory clarity（监管明确）、new regulations。动词 regulate，形容词 regulatory。 | With clearer regulation in the US and the EU, more banks are getting into stablecoins. | 美国和欧盟的监管更清晰之后，越来越多的银行开始做稳定币。
+w: compliance | /kəmˈplaɪəns/ | n. | 合规 | 动词 comply with（遵守）；for compliance reasons（出于合规原因）在产品里非常常用；compliance team 合规团队。 | We can't support users from that country for compliance reasons. | 出于合规原因，我们不能支持那个国家的用户。
+w: KYC | /ˌkeɪ waɪ ˈsiː/ | abbr. | 实名认证（了解你的客户） | Know Your Customer。常说 pass KYC、KYC flow、KYC provider。很多 DeFi 产品没有 KYC，但交易所和支付公司一定有。 | Users have to pass KYC before they can withdraw more than 1,000 dollars. | 用户必须先通过实名认证，才能提现超过 1000 美元。
+
+=DIALOGUE
+#73 要不要去一家加密创业公司 | Kevin 拿到一家 Web3 支付创业公司的 offer，有点犹豫，约在币圈工作多年的 Priya 视频聊聊。
+@ Kevin, Priya
+A: So Priya, I got an offer from a crypto startup. Honestly, I'm a bit nervous. | 那个 Priya，我拿到一家加密创业公司的 offer。说实话，我有点紧张。
+B: {Congrats}! What are you nervous about? | 恭喜！你紧张什么？
+A: The market. Prices are so volatile. What if the company runs out of money? | 市场。价格波动这么大。万一公司没钱了怎么办？
+B: {Fair enough}. Ask them how much runway they have, and if it's in stablecoins. | 有道理。问问他们的钱还能撑多久，是不是放在稳定币里。
+A: Good tip. They raised money in the last bull market. | 好建议。他们是在上一轮牛市融的资。
+B: Then check if they survived a bear market. Those teams are usually solid. | 那就看看他们有没有熬过熊市。熬过来的团队一般都很靠谱。
+A: They did. They kept building the whole time. | 熬过来了。他们一直在做产品。
+B: What are they building? | 他们在做什么？
+A: Payments for online shops. Shops get paid in stablecoins on Ethereum and Base. | 给网店做支付。商家在以太坊和 Base 上收稳定币。
+B: Okay, that's not hype. That's real adoption. Stablecoins {actually work}. | 好，这可不是炒作，这是真实的落地。稳定币是真的有用。
+~ 热点和山寨币
+A: But my friend says I should join an altcoin project. {More upside}. | 但我朋友说我应该去一个山寨币项目，上涨空间更大。
+B: Hmm, {I'd be careful}. A lot of those just chase the narrative of the month. | 嗯，我会谨慎一点。很多那种项目只是追当月的热点。
+A: Like AI agents last year? | 比如去年的 AI agent？
+B: Exactly. Real-world assets are different. Big banks are actually putting treasuries on-chain. | 没错。现实世界资产就不一样，大银行是真的在把国债搬上链。
+A: And Bitcoin? My whole family only asks me about Bitcoin. | 那比特币呢？我全家人只会问我比特币。
+B: Ha, {same here}. But for developers, Ethereum and its ecosystem have way more jobs. | 哈，我家也一样。不过对开发者来说，以太坊和它的生态工作机会多得多。
+~ 监管、合规和团队
+A: What about regulation? That part worries me. | 那监管呢？这部分我挺担心的。
+B: It's much clearer now in the US and Europe. Payment companies take compliance very seriously. | 现在美国和欧洲都清楚多了。支付公司都非常重视合规。
+A: Right. They want me to build the KYC flow first. | 对。他们想让我先做 KYC 流程。
+B: That's great experience. Will you integrate with a centralized exchange too? | 这经验很好。你们也要对接中心化交易所吗？
+A: Yes, for cash-out. Users can move funds to Coinbase in one click. | 要，用来提现。用户一键就能把钱转到 Coinbase。
+B: Sounds like a solid team. How big are they? | 听起来是个靠谱的团队。他们多少人？
+A: Twelve people. Still early stage. | 十二个人，还在早期。
+B: Then you'll {get to} own a lot. My advice: ask about the runway, then {go for it}. | 那你能负责很多东西。我的建议是：问清楚资金能撑多久，然后就去吧。
+A: Thanks, Priya. That really helps. I work in crypto now, I guess! | 谢谢 Priya，真的很有帮助。看来我现在要在币圈工作了！
+* Ask them how much ... they have | 问问他们有多少…… | Ask them how much budget they have before you send a quote. | 报价之前先问问他们有多少预算。
+* That's not hype. That's ... | 这不是炒作，这是…… | That's not hype. That's real revenue from real users. | 这不是炒作，这是真实用户带来的真实收入。
+* I'd be careful. A lot of ... | 我会谨慎一点，很多…… | I'd be careful. A lot of those clients don't pay on time. | 我会谨慎一点，那种客户很多都不按时付款。
+* For developers, ... has way more ... | 对开发者来说，……的……多得多 | For developers, TypeScript has way more jobs than Rust. | 对开发者来说，TypeScript 的工作机会比 Rust 多得多。
+! 加入一家 Web3 公司之前，背下这四个问题去问对方：How much runway do you have? Is the treasury in stablecoins or your own token? Did you survive a bear market? Is the product real adoption, or just hype around a new narrative?
