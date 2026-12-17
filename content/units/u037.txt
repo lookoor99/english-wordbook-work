@@ -1,0 +1,66 @@
+=UNIT 37 | 写 PR 描述和 commit message
+
+=GROUP 📝 | 邮件与写作 | PR 描述的骨架
+tip: 一份好的 PR 描述只要四块：Summary（做了什么）→ Context / Motivation（为什么做）→ Test plan（怎么测的）→ Notes（已知问题、注意事项）。每块两三个 bullet point，不用写长句。
+tip: commit message 用祈使句开头，首字母大写，不加句号，50 个字符以内：Add retry logic to withdrawals。不要写 fixed bug 或 update code 这种看不出内容的信息。
+fam: describe → description；summarize → summary；motivate → motivation；refer → reference
+w: description | /dɪˈskrɪpʃn/ | n. | 描述；说明 | PR description、ticket description。常说 Can you add more detail to the description? 动词是 describe，不说 describe about。 | The PR description just says "fix stuff." Can you add more detail? | PR 描述就写了「修了点东西」，能多写点细节吗？
+w: summary | /ˈsʌməri/ | n. | 摘要；概述 | PR 描述的第一段，一两句说清做了什么。常说 in summary、a quick summary、Here's a summary of the changes. | Start with a one-line summary of what the PR does. | 开头先用一句话概括这个 PR 做了什么。
+w: TL;DR | /ˌtiː el diː ˈɑːr/ | abbr. | 太长不看版；一句话总结 | Too Long; Didn't Read 的缩写。放在长文开头或结尾给结论：TL;DR: we need two more days. 口语里也会直接说 T-L-D-R。 | TL;DR: this PR adds retries to failed withdrawals. | 一句话总结：这个 PR 给失败的提现加了重试。
+w: context | /ˈkɑːntekst/ | n. | 背景；来龙去脉 | 写 PR 和 Slack 时都要给 context：Some context: ... / For context, ... 重音在前：CON-text。 | For context, users saw failed withdrawals when the RPC timed out. | 背景是这样的：RPC 超时的时候，用户会看到提现失败。
+w: motivation | /ˌmoʊtɪˈveɪʃn/ | n. | 动机；（做这个改动的）原因 | 很多开源项目的 PR 模板里都有 Motivation 一栏，回答 Why is this change needed? 也可以写 Why。 | The motivation for this change is to reduce support tickets. | 这个改动的目的是减少客服工单。
+w: bullet point | /ˈbʊlɪt pɔɪnt/ | phr. | 要点；项目符号列表 | Markdown 里用 - 开头。非母语者写英文时用 bullet points 最省力：句子短、结构清楚。常说 in bullet points、a few bullet points。 | Just write two or three bullet points. Nobody reads long paragraphs. | 写两三条要点就行，没人看长段落。
+w: reference | /ˈrefrəns/ | v. / n. | 引用；关联（工单、文档） | reference the ticket、for reference（供参考）。GitHub 和 Linear 里写 Closes #123 或 Fixes PAY-88，合并时会自动关联并关闭工单。 | Please reference the ticket number in the PR title. | 请在 PR 标题里写上关联的工单号。
+
+=GROUP 🧑‍💻 | 编码与工具 | 证明它能用，以及还没做完的 PR
+tip: 前端改动一定贴截图或录屏，后端改动贴请求和返回。评审人看图 10 秒就懂，不用把代码拉下来跑。
+tip: PR 还没写完就想让人先看方向时，开 draft PR，或在标题前加 [WIP]，并说明你想要什么样的反馈：Early feedback on the approach is welcome.
+w: screenshot | /ˈskriːnʃɑːt/ | n. / v. | 截图 | take a screenshot、attach a screenshot。前后对比常写 Before / After 两张图。录屏说 screen recording。 | I added before and after screenshots of the error state. | 我加了错误状态的前后对比截图。
+w: test plan | /ˈtest plæn/ | phr. | 测试方案；测试说明 | PR 描述里写「我是怎么测的」：哪些场景、手动还是自动。评审人常问 What's the test plan? | Test plan: I tested with a fake RPC that always times out. | 测试说明：我用一个总是超时的假 RPC 测过了。
+w: known issue | /ˌnoʊn ˈɪʃuː/ | phr. | 已知问题 | 写在 PR 或 release notes 里，主动说出还没解决的问题。母语者很看重这种坦诚：Known issue: retries don't work for the v1 API yet. | There's one known issue: retries don't work for the old v1 API. | 有一个已知问题：旧的 v1 接口还不支持重试。
+w: WIP | /wɪp/ | abbr. | 进行中；未完成（Work In Progress） | 常写在 PR 标题前：[WIP] Add retry logic。口语里可以读 whip，也可以说全称 work in progress。 | Please don't merge it yet. It's still WIP. | 先别合，还没做完。
+w: draft PR | /ˌdræft piː ˈɑːr/ | phr. | 草稿 PR | GitHub 的功能，草稿状态不能合并，也不会自动通知评审人。适合提早要反馈：I opened a draft PR to get early feedback. | I opened a draft PR so you can check the approach early. | 我开了个草稿 PR，方便你提早看看思路。
+
+=GROUP 🏗️ | 架构与设计 | 改动会影响谁
+tip: 改了别人在用的接口、字段或合约函数，一定在 PR 描述最显眼的地方写 Breaking change，并说明谁会受影响、怎么迁移。
+tip: backward compatible（向后兼容）是解决 breaking change 的常用办法：新旧字段先并存，下个版本再删旧的。英式写法是 backwards compatible，两个都对。
+w: breaking change | /ˌbreɪkɪŋ ˈtʃeɪndʒ/ | phr. | 破坏性变更；不兼容的改动 | 会让现有调用方出错的改动，比如改名、删字段、改返回格式。常说 This is a breaking change for the mobile app. 版本号上通常要升 major version。 | Renaming this field is a breaking change for the mobile app. | 改这个字段名对手机 App 来说是破坏性变更。
+w: backward compatible | /ˌbækwərd kəmˈpætəbl/ | phr. | 向后兼容的 | 新版本还能支持旧的用法。常说 keep it backward compatible、This change is fully backward compatible. | Let's keep the old field for now so it stays backward compatible. | 旧字段先保留，这样能保持向后兼容。
+w: migration | /maɪˈɡreɪʃn/ | n. | 迁移（数据库迁移、版本迁移） | database migration（改表结构的脚本）、run the migration、migration guide（升级指南）。重音：my-GRAY-shun。 | This PR includes a database migration, so please run it before deploying. | 这个 PR 带了数据库迁移，部署前请先跑一下。
+w: changelog | /ˈtʃeɪndʒlɔːɡ/ | n. | 更新日志；变更记录 | 记录每个版本改了什么的文件，通常叫 CHANGELOG.md。常说 add a line to the changelog、update the changelog。 | Don't forget to add a line to the changelog. | 别忘了在更新日志里加一行。
+
+=DIALOGUE
+#37 "fix stuff" 可不是 PR 描述 | Orbit Labs 做跨链桥，Kevin 提了一个给提现加重试的 PR，描述只写了「fix stuff」。技术负责人 Nadia 在 Zoom 上教他怎么写。
+@ Nadia, Kevin
+A: Hey Kevin, I'm looking at your PR now. {Quick question}: the {description} just says "fix stuff." | 嗨 Kevin，我在看你的 PR。问一下：描述只写了「fix stuff」。
+B: Ha, yeah. {Sorry about that}. I wasn't sure what to write. Writing in English takes me forever. | 哈，是的，不好意思。我不知道写什么。用英文写东西我要写半天。
+A: {Totally get it}. Let me share a simple template. It'll make it way easier. | 完全理解。我给你分享个简单的模板，会轻松很多。
+B: That would be great. | 那太好了。
+A: Start with a one-line {summary}. Some people write {TL;DR} at the top. | 开头先写一句话总结。有些人会在最上面写 TL;DR。
+B: Like, "Adds retries to failed withdrawals"? | 比如「给失败的提现加上重试」？
+A: Perfect. Then add some {context}. What's the {motivation}? Why do we need this? | 完美。然后补点背景。动机是什么？为什么需要这个改动？
+B: Users saw failed withdrawals when the RPC timed out. So I added retries. | 用户在 RPC 超时的时候会看到提现失败，所以我加了重试。
+A: Exactly. Write that in two or three {bullet points}. And {reference} the ticket, like "Fixes BRG-88." | 对。用两三条要点写出来，再关联一下工单，比如「Fixes BRG-88」。
+~ 测试和截图
+B: Got it. What else? | 明白。还有呢？
+A: A {test plan}. How did you test it? Which cases? | 测试说明。你是怎么测的？测了哪些情况？
+B: I used a fake RPC that always times out. And I added unit tests. | 我用了一个总是超时的假 RPC，还加了单元测试。
+A: Nice. Also add a {screenshot} of the new error message. Reviewers love visuals. | 不错。再加一张新错误提示的截图，评审的人最喜欢看图了。
+B: Okay. There's one thing I didn't fix. Retries don't work for the old v1 API. | 好。有一个地方我没修：旧的 v1 接口还不支持重试。
+A: That's fine. Just list it under "{Known issues}." {Being upfront} builds trust. | 没关系，写到「已知问题」下面就行。主动说出来能建立信任。
+~ 改动的影响
+B: Also, I renamed a field in the API response. Is that a problem? | 还有，我改了接口返回里的一个字段名，有问题吗？
+A: Hmm, that's a {breaking change}. The mobile app still reads the old field. | 嗯，那是破坏性变更，手机 App 还在读旧字段。
+B: Oh. So should I keep both fields? | 哦，那我两个字段都保留？
+A: Yes. Keep it {backward compatible} for now. We'll remove the old one later. | 对，先保持向后兼容，旧的以后再删。
+B: And I added a database {migration} for the new retry table. | 另外我给新的重试表加了一个数据库迁移。
+A: Then {call that out} clearly, and add a line to the {changelog}. | 那就在描述里显眼地写出来，再在更新日志里加一行。
+B: Okay. I'll turn it back into a {draft PR} while I fix all this. | 好。我先把它改回草稿 PR，把这些都弄好。
+A: Good idea. Or just put {WIP} in the title. Ping me when it's ready. | 好主意，或者在标题里加 WIP 也行。好了叫我。
+B: Will do. Thanks, this is super helpful! | 好的，谢谢，这太有用了！
+* TL;DR: this PR ... | 一句话总结：这个 PR…… | TL;DR: this PR adds dark mode to the settings page. | 一句话总结：这个 PR 给设置页面加了深色模式。
+* For context, ... | 背景是这样的：…… | For context, the old API will be shut down next month. | 背景是这样的：旧接口下个月就要下线了。
+* Test plan: I tested ... with ... | 测试说明：我用……测了…… | Test plan: I tested the checkout flow with MetaMask and Rabby. | 测试说明：我用 MetaMask 和 Rabby 测了结账流程。
+* Heads-up: this is a breaking change for ... | 注意：这对……来说是破坏性变更。 | Heads-up: this is a breaking change for anyone using the v1 SDK. | 注意：这对所有在用 v1 SDK 的人都是破坏性变更。
+* I opened a draft PR to get early feedback on ... | 我开了个草稿 PR，想早点听听大家对……的意见。 | I opened a draft PR to get early feedback on the folder structure. | 我开了个草稿 PR，想早点听听大家对目录结构的意见。
+! PR 描述模板（每次复制改改就能用）：TL;DR: Adds retries to failed withdrawals. Fixes BRG-88. ／ Context: users saw failed withdrawals when the RPC timed out. ／ Motivation: fewer support tickets. ／ Changes (bullet points): retry up to 3 times; new database migration; field renamed but still backward compatible. ／ Test plan: fake RPC that always times out, plus unit tests. Screenshot attached. ／ Known issue: v1 API not supported yet. ／ No breaking change. Changelog updated.
