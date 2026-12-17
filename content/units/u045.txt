@@ -1,0 +1,66 @@
+=UNIT 45 | 架构讨论
+
+=GROUP 🏗️ | 架构与设计 | 系统长什么样：整体结构
+tip: 讨论架构时，先说现状再说问题：Right now we have a monolith. The problem is... 比一上来就说「我们应该用微服务」更容易让人接受。
+tip: module 和 component 的区别：module 多指代码组织上的一块（billing module），component 多指前端组件或系统里的一个部件（a React component）。
+fam: architect → architecture；module → modular → modular monolith
+w: architecture | /ˈɑːrkɪtektʃər/ | n. | 架构 | ch 读 /k/：AR-ki-tek-cher。常说 the overall architecture、an architecture diagram。 | Can you draw the current architecture before we discuss changes? | 讨论改动之前，你能先把现在的架构画出来吗？
+w: component | /kəmˈpoʊnənt/ | n. | 组件；部件 | React component、a reusable component。系统层面也说 the main components of the system。 | Each component on this page is small and easy to test. | 这个页面上的每个组件都很小，很好测试。
+w: module | /ˈmɑːdʒuːl/ | n. | 模块 | 读 MAH-jool，不读「模丢」。billing module、split the code into modules。 | The billing module shouldn't know anything about user profiles. | 账单模块不应该知道任何关于用户资料的东西。
+w: microservice | /ˈmaɪkroʊˌsɜːrvɪs/ | n. | 微服务 | 一般用复数：move to microservices。说架构风格时也说 a microservices architecture。 | Splitting into microservices would mean ten deploys instead of one. | 拆成微服务就意味着要部署十次，而不是一次。
+w: monolith | /ˈmɑːnəlɪθ/ | n. | 单体应用 | 中性词，不一定是坏事。现在很流行 modular monolith（模块化单体）。重音在前：MON-o-lith。 | Our monolith is ten years old, but it still works well. | 我们的单体应用已经十年了，但还是很好用。
+w: layer | /ˈleɪər/ | n. | 层 | the data access layer、the API layer、add a caching layer。读 LAY-er。 | Controllers shouldn't run SQL directly. That belongs in the data layer. | 控制器不应该直接跑 SQL，那是数据层的事。
+
+=GROUP 🏗️ | 架构与设计 | 耦合与解耦
+tip: tightly coupled 是批评：改一个地方，别处跟着坏。反义是 loosely coupled。解耦的动作是 decouple A from B。
+tip: interface 不只指 TypeScript 的 interface，也指模块之间约定好的「对外接口」：Billing should only talk to users through a clear interface.
+w: tightly coupled | /ˌtaɪtli ˈkʌpld/ | phr. | 紧耦合的 | 常说 These two modules are tightly coupled. 反义 loosely coupled。 | The checkout code is tightly coupled to the payment provider. | 结账代码和支付服务商紧紧耦合在一起。
+w: decouple | /diːˈkʌpl/ | v. | 解耦 | decouple A from B。名词 decoupling。 | We should decouple the email service from the order logic. | 我们应该把邮件服务和订单逻辑解耦。
+w: dependency | /dɪˈpendənsi/ | n. | 依赖 | 既指 npm 包这种第三方依赖，也指模块之间的依赖：a circular dependency（循环依赖）、remove a dependency。 | This module has a dependency on the old user service, so we can't delete it yet. | 这个模块依赖旧的用户服务，所以我们还不能删掉它。
+w: interface | /ˈɪntərfeɪs/ | n. | 接口 | 重音在前：IN-ter-face。a clean interface、program to an interface。 | As long as the interface stays the same, we can change the code behind it. | 只要接口不变，背后的代码我们随便改。
+w: abstraction | /æbˈstrækʃən/ | n. | 抽象；抽象层 | a good abstraction、a leaky abstraction（漏了细节的抽象）。也常批评 too many abstractions（抽象太多）。 | This abstraction hides the database, so the tests don't need a real one. | 这层抽象把数据库藏起来了，所以测试不需要真的数据库。
+w: separation of concerns | /ˌsepəˈreɪʃən əv kənˈsɜːrnz/ | phr. | 关注点分离 | 设计原则：每块代码只管一件事。code review 里常见：This breaks separation of concerns. | Keeping SQL out of the UI code is basic separation of concerns. | 不在 UI 代码里写 SQL，这是最基本的关注点分离。
+
+=GROUP 🙂 | 情绪与评价 | 评价一个设计：好不好维护
+tip: 批评别人设计时委婉一点：This feels like over-engineering for our size. 比 This is over-engineering. 更客气。
+tip: boilerplate 是「样板代码」，每次都要写一遍的重复代码。抱怨时说 too much boilerplate。
+w: design pattern | /dɪˈzaɪn ˌpætərn/ | phr. | 设计模式 | 常见：the repository pattern、the observer pattern。use a design pattern / apply a pattern。 | We use the repository design pattern for all data access. | 所有数据访问我们都用仓储模式。
+w: maintainable | /meɪnˈteɪnəbl/ | adj. | 好维护的 | 评价代码的高频词：clean and maintainable。名词 maintainability。 | The new version is longer, but it's much more maintainable. | 新版本代码更长，但好维护多了。
+w: over-engineering | /ˌoʊvər ˌendʒɪˈnɪrɪŋ/ | n. | 过度设计 | 形容词 over-engineered：This is a bit over-engineered。为三个用户做十个服务，就是典型的 over-engineering。 | Adding Kafka for fifty messages a day is over-engineering. | 一天五十条消息还上 Kafka，这是过度设计。
+w: single source of truth | /ˈsɪŋɡl ˈsɔːrs əv ˈtruːθ/ | phr. | 唯一数据源 | 某个数据只在一个地方存、一个地方改。前端状态管理和文档管理都常说：Notion is our single source of truth。 | The database should be the single source of truth for user balances. | 用户余额应该以数据库为唯一数据源。
+w: boilerplate | /ˈbɔɪlərpleɪt/ | n. | 样板代码 | 不可数：a lot of boilerplate。也指项目模板：a Next.js boilerplate。 | The new framework removes most of the boilerplate. | 新框架把大部分样板代码都去掉了。
+
+=DIALOGUE
+#45 要不要上微服务？ | Web3 创业公司 Ledgerly 的 CTO Hannah 想听听 Kevin 对后端负责人 Marco 微服务提案的看法。Kevin 认为问题不在单体，而在耦合。
+@ Hannah, Kevin
+A: Okay Kevin, {let's talk about} the {architecture}. Marco thinks we should move to {microservices}. | 好，Kevin，我们聊聊架构。Marco 觉得我们应该改成微服务。
+B: I read his proposal. {To be honest}, I'm not sure we need that yet. | 我看了他的提案。说实话，我觉得我们现在还不一定需要。
+A: Why not? Our {monolith} is getting hard to work with. | 为什么？我们的单体越来越难改了。
+B: True, but the problem isn't the monolith itself. The code is {tightly coupled}. | 是，但问题不在单体本身，而是代码耦合太紧。
+A: What do you mean? | 什么意思？
+B: For example, the billing {module} reads the user tables directly. If we change one table, three features break. | 比如账单模块直接读用户表。我们改一张表，三个功能就坏了。
+A: Yeah, {that's happened twice this month}. | 对，这个月已经发生两次了。
+B: Right. So first, we {decouple} billing from users. Billing should only talk to users through a clear {interface}. | 对。所以第一步，把账单和用户解耦。账单只能通过一个清晰的接口和用户模块交流。
+A: So, like, a small internal API? | 所以就是一个内部的小 API？
+B: Exactly. And we keep a clean data {layer}. Controllers shouldn't run SQL. {Separation of concerns}. | 没错。再保持一个干净的数据层，控制器不应该直接跑 SQL。关注点分离。
+~ 微服务的代价
+A: But wouldn't microservices force us to do that anyway? | 但上了微服务，不也会逼我们这样做吗？
+B: They would, but they also bring new problems. Network errors, more deploys, more monitoring. | 会，但也会带来新问题。网络错误、更多的部署、更多的监控。
+A: Fair. We're only six engineers. | 有道理，我们才六个工程师。
+B: {Exactly my point}. Ten services for six people feels like {over-engineering}. | 我就是这个意思。六个人维护十个服务，感觉是过度设计。
+A: Ha, {fair enough}. What about the frontend? Is it in better shape? | 哈，有道理。那前端呢？情况好一点吗？
+B: Better. Each {component} is small. But user data lives in three different stores. We need a {single source of truth}. | 好一些，每个组件都很小。但用户数据存在三个不同的 store 里，我们需要一个唯一数据源。
+~ 定方案
+A: Okay, so what's the plan? | 好，那计划是什么？
+B: Step one: split the monolith into clear modules. Step two: remove every {dependency} that crosses module boundaries. | 第一步：把单体拆成清晰的模块。第二步：去掉所有跨模块边界的依赖。
+A: Should we follow a specific {design pattern}? | 要用什么特定的设计模式吗？
+B: Maybe the repository pattern for data access. It's a simple {abstraction}, and it makes testing easier. | 数据访问可以用仓储模式。这是个简单的抽象，还能让测试更容易。
+A: Won't that add a lot of {boilerplate}? | 那不会多出很多样板代码吗？
+B: A little. But the code will be much more {maintainable}. New people can {find their way around}. | 会多一点。但代码会好维护得多，新人也能很快摸清楚。
+A: Okay, {I'm sold}. Can you write it up so Marco can review it? | 好，你说服我了。你能写成文档让 Marco 看看吗？
+B: Sure. I'll {loop him in} and share a draft by Thursday. | 好的。我会拉上他，周四前发个草稿。
+* The problem isn't ..., it's ... | 问题不在……，而在…… | The problem isn't React, it's how we manage state. | 问题不在 React，而在我们怎么管理状态。
+* ... feels like over-engineering for ... | 对……来说，……感觉是过度设计 | A message queue feels like over-engineering for a team of three. | 对一个三人团队来说，上消息队列感觉是过度设计。
+* Step one: ... Step two: ... | 第一步……第二步…… | Step one: add tests. Step two: refactor the payment module. | 第一步：加测试。第二步：重构支付模块。
+* It makes ... easier. | 它让……更容易 | A clear interface makes testing much easier. | 清晰的接口让测试容易很多。
+! 背下这段架构观点，开会讨论「要不要重构」时直接用：My take: we don't need microservices yet. Our monolith is fine. The real problem is that it's tightly coupled. Let's decouple the modules, give each one a clear interface, and keep a single source of truth for user data. That's simple, maintainable, and not over-engineering.
