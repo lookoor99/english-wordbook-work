@@ -1,0 +1,63 @@
+=UNIT 14 | 评价一件事：好、坏、难、易
+
+=GROUP 🙂 | 情绪与评价 | 好与坏：给出反馈
+tip: 夸人的温度从高到低：awesome / perfect → great → solid → decent。great 本身已经很强，不要说 very great。
+tip: 单独一个词就能回复：Perfect. / Awesome, thanks! 这里的 perfect 意思是「好的，就这么办」，不一定真的完美。
+w: great | /ɡreɪt/ | adj. | 很好的 | 最万能的正面回应：Great! / Sounds great. / That looks great. 已经是强调词，不说 very great，想加强说 really great。 | The new onboarding flow looks great. | 新的引导流程看起来很棒。
+w: awesome | /ˈɔːsəm/ | adj. | 太棒了 | 美式口语非常常用，Slack 里 Awesome, thanks! 很自然；写给客户的正式邮件里换成 great 更稳。 | Awesome, thanks for the quick fix! | 太好了，谢谢你修得这么快！
+w: perfect | /ˈpɜːrfɪkt/ | adj. | 完美的；正合适 | 口语里单独说 Perfect. 表示「太好了 / 就这么定」，约时间时特别常用。 | Thursday at 3 p.m.? Perfect, see you then. | 周四下午三点？好的，到时候见。
+w: solid | /ˈsɑːlɪd/ | adj. | 扎实的；靠谱的 | 母语者夸人很爱用：a solid PR / solid work / a solid plan，不夸张但很真诚的认可。 | This is a solid PR. Just a couple of small comments. | 这个 PR 写得很扎实，只有几个小意见。
+w: decent | /ˈdiːsnt/ | adj. | 还不错的；像样的 | 比 good 弱一点，意思是「过得去、挺像样」。重音在前 DEE-cent，别和 descent（下降）搞混。 | The performance is decent, but we can make it faster. | 性能还算可以，不过还能更快。
+w: terrible | /ˈterəbl/ | adj. | 很糟糕的 | 说天气、网络、体验可以；说同事的代码会很伤人，换成 not ideal 或 could be better。 | The Wi-Fi at this coworking space is terrible today. | 这个共享办公室今天的网太烂了。
+
+=GROUP 🙂 | 情绪与评价 | 难与易：评估一件事好不好做
+tip: 开发者最常用的一句：The tricky part is ... tricky 是「看着简单、其实有坑」，比 difficult 更口语。
+tip: simple 说「结构不复杂」，easy 说「做起来不费劲」。Keep it simple. 是工程师的口头禅。
+fam: simple → simplify；complex → complexity；difficult → difficulty
+w: simple | /ˈsɪmpl/ | adj. | 简单的 | 强调结构简单：a simple solution / Keep it simple。给客户估时少说 simple，对方容易当成「很快、很便宜」。 | Let's keep the first version simple. | 第一个版本我们就做简单点。
+w: easy | /ˈiːzi/ | adj. | 容易的 | That should be easy. 是常见的估时说法，但对客户要谨慎。比较级 easier：It's easier to test this way. | Adding dark mode should be pretty easy with our design system. | 有我们的设计系统在，加个深色模式应该挺容易的。
+w: tricky | /ˈtrɪki/ | adj. | 棘手的；有坑的 | 比 difficult 更口语，常用句型 The tricky part is ...。说人 tricky 有「狡猾」的意思，说事情就只是「麻烦」。 | The tricky part is handling users who switch networks halfway. | 麻烦的地方在于处理那些中途切换网络的用户。
+w: difficult | /ˈdɪfɪkəlt/ | adj. | 困难的 | 比 hard 稍正式。It's difficult to + 动词。a difficult client 是「难搞的客户」。 | It's difficult to estimate this without seeing the old code. | 没看到老代码，这个很难估时。
+w: complex | /kəmˈpleks/ | adj. | 复杂的 | 中性的「复杂、环节多」；complicated 带一点「乱、麻烦」的感觉。美式常读 com-PLEX，也有人读 COM-plex。 | The vesting logic is more complex than we thought. | 代币解锁的逻辑比我们想的复杂。
+
+=GROUP 🧑‍💻 | 编码与工具 | 评价代码和方案
+tip: 批评代码时加 a bit 把话说软：The code is a bit messy. 比 The code is messy. 礼貌得多。
+tip: important 想更强，说 critical；想表达「最重要的是」，说 The most important thing is ...
+w: clear | /klɪr/ | adj. | 清楚的；明确的 | clear naming / clear docs。会上问 Is that clear? 听起来像老师在训话，改问 Does that make sense? 更礼貌。 | The error messages should be clear enough for non-technical users. | 错误提示要清楚到不懂技术的用户也能看懂。
+w: messy | /ˈmesi/ | adj. | 乱的；乱糟糟的 | 说代码、数据、流程都可以：messy code / a messy merge。加 a bit 更委婉。 | This file is a bit messy. Let's split it up. | 这个文件有点乱，我们拆一下吧。
+w: clean | /kliːn/ | adj. | 干净的；整洁的 | clean code / a clean solution。动词 clean up 是「整理、清理代码」。比较级 cleaner 很常用。 | I like this approach. It's much cleaner. | 我喜欢这个思路，干净多了。
+w: important | /ɪmˈpɔːrtnt/ | adj. | 重要的 | 别每句都说 very important。最常用的句型：The most important thing is ... | The most important thing is that users never lose funds. | 最重要的是用户的资金永远不能丢。
+w: useful | /ˈjuːsfl/ | adj. | 有用的 | 夸资料、工具：This is really useful, thanks! 反义词 useless 很重，基本别用在同事身上。 | Thanks for the doc. It's really useful. | 谢谢你的文档，真的很有用。
+w: reliable | /rɪˈlaɪəbl/ | adj. | 可靠的；稳定的 | 说服务、工具、人都行：a reliable RPC provider / She's very reliable. 名词 reliability。 | We need a more reliable RPC provider. This one goes down every week. | 我们需要一个更靠谱的 RPC 服务商，这个每周都挂。
+w: risky | /ˈrɪski/ | adj. | 有风险的 | 比 dangerous 常用得多。It feels risky. / It's risky to + 动词。 | Deploying a contract upgrade on Friday night feels risky. | 周五晚上部署合约升级，感觉风险很大。
+
+=DIALOGUE
+#14 Review 一个大 PR | Arcadia Labs 的技术负责人 Priya 看完了 Kevin 的重构 PR，两人开视频聊她的反馈，还有下一步要不要动支付模块。
+@ Priya, Kevin
+A: Hey Kevin. So, I {went through} your PR last night. | 嘿 Kevin，我昨晚把你的 PR 过了一遍。
+B: Great. Be honest. Is it terrible? | 好。你直说，是不是很烂？
+A: Ha, no! It's solid. The new structure is much cleaner. | 哈，没有！很扎实，新结构干净多了。
+B: Oh, {that's a relief}. The old code was so messy. | 哦，那我就放心了。老代码太乱了。
+A: Yeah. And the names are really clear now. I could follow everything. | 是啊，而且现在命名很清楚，我全都看得懂。
+B: Awesome. Any problems? | 太好了。有什么问题吗？
+A: Just one. The swap function is still a bit complex. Can you split it up? | 就一个。swap 那个函数还是有点复杂，能拆一下吗？
+B: Sure, that should be easy. | 行，这个应该不难。
+~ 难的部分
+A: Now, the tricky part. Do you want to refactor the payments module next? | 接下来是麻烦的部分。你下一步想重构支付模块吗？
+B: I'd like to. But it's difficult to test. There are almost no tests. | 想是想。但它很难测，几乎没有测试。
+A: Right. And payments is the most important part of the app. | 对，而且支付是整个应用最重要的部分。
+B: So changing it now feels risky. | 所以现在动它感觉风险很大。
+A: Exactly. What if you write tests first? Even simple ones. | 没错。要不你先写测试？简单的也行。
+B: {Makes sense}. Once the tests are reliable, I can refactor safely. | 有道理。等测试靠得住了，我再放心重构。
+~ 收尾
+A: Perfect. Oh, and your PR description was really useful. | 完美。对了，你的 PR 描述写得很有用。
+B: Thanks! I used a template. My English isn't great, so it helps. | 谢谢！我用了个模板。我英语不太好，有模板方便很多。
+A: Honestly, your English is more than decent. {Don't sell yourself short}. | 说实话，你的英语远不止「还行」。别小看自己。
+B: Ha, thanks. I'll push the changes {in a bit}. | 哈，谢谢。我一会儿就把改动推上去。
+A: {No rush}. Nice job on this one. | 不急。这次做得不错。
+* The tricky part is ... | 麻烦的地方在于…… | The tricky part is keeping the two databases in sync. | 麻烦的地方在于让两个数据库保持同步。
+* It's a bit + adj. | 有点……（把批评说软） | The layout is a bit messy on small screens. | 小屏幕上布局有点乱。
+* ... feels risky. | ……感觉风险很大 | Changing the database schema right before the demo feels risky. | 演示前改数据库结构，感觉风险很大。
+* That should be pretty easy / simple. | 那个应该挺容易的 | Adding a copy button should be pretty simple. | 加一个复制按钮应该挺简单的。
+* ... is much cleaner / clearer now. | ……现在干净 / 清楚多了 | The README is much clearer now. Thanks! | README 现在清楚多了，谢谢！
+! 评价的温度计，夸人：awesome / perfect > great > solid > decent；说问题：a bit messy > risky > terrible（最后一个别用在同事身上）。评估任务：easy / simple → tricky → difficult / complex。万能句：It's solid. The tricky part is ...
