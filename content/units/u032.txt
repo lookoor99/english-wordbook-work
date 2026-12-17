@@ -1,0 +1,64 @@
+=UNIT 32 | Sprint 计划会
+
+=GROUP 🤝 | 会议与协作 | Sprint 的节奏：计划、目标、待办
+tip: 一个 sprint 通常两周。开头是 sprint planning（定这两周做什么），中间每天站会，结尾是 sprint review 和 retro。说「这个 sprint」用 this sprint，「下个」用 next sprint，前面不加 the。
+tip: backlog 是「所有还没做的需求清单」，refinement 是提前把 backlog 里的需求讲清楚、拆小、估好，这样 planning 才不会开三个小时。
+fam: plan → planning → sprint planning；refine → refinement；backlog → product backlog → sprint backlog
+w: sprint | /sprɪnt/ | n. | 迭代；冲刺（通常一到两周） | 敏捷开发的一个周期。常说 in this sprint、at the end of the sprint、a two-week sprint。注意 two-week 中间有连字符，week 不加 s。 | We work in two-week sprints. | 我们两周一个迭代。
+w: sprint planning | /ˌsprɪnt ˈplænɪŋ/ | phr. | Sprint 计划会 | 每个 sprint 开头的会，决定这一轮做哪些 story。口语常省略成 planning：See you at planning tomorrow. | Sprint planning is every other Monday at 10 a.m. Berlin time. | Sprint 计划会是隔周周一柏林时间上午 10 点。
+w: sprint goal | /ˌsprɪnt ˈɡoʊl/ | phr. | Sprint 目标 | 用一句话说清这轮要交付的价值，不是工单列表。好的写法从用户角度出发：Users can export their transactions. | Our sprint goal is simple: users can pay with USDC. | 我们这轮的目标很简单：用户能用 USDC 付款。
+w: backlog | /ˈbæklɔːɡ/ | n. | 待办需求池 | 所有还没排进 sprint 的需求。常用：add it to the backlog（先放进需求池，委婉地表示「不是现在做」）、the top of the backlog（最优先的）。 | Good idea. Let's add it to the backlog for now. | 好主意，先放进需求池吧。
+w: refinement | /rɪˈfaɪnmənt/ | n. | 需求梳理会（backlog refinement） | 以前叫 grooming，现在多数团队说 refinement。会上一起讲清需求、拆小、估点。常说 This ticket isn't refined yet. | This story isn't ready. Let's bring it to refinement on Thursday. | 这个 story 还没准备好，周四拿到需求梳理会上过一下。
+
+=GROUP 🤝 | 会议与协作 | 拆需求：epic、story 和验收标准
+tip: 三层结构：epic（大功能，几周到几个月）→ user story（一个 sprint 内能做完的用户价值）→ task / subtask（开发自己拆的技术任务）。
+tip: user story 的固定写法：As a [user], I want to [do something], so that [benefit]. 面试和写工单都用得上。
+w: epic | /ˈepɪk/ | n. | 史诗级需求；大功能 | Jira 里装很多 story 的大需求。常说 the onboarding epic、This is too big for a story. It's an epic. 重音在前：EP-ic。 | The wallet onboarding epic will take about three sprints. | 钱包新手引导这个大需求大概要三个 sprint。
+w: user story | /ˈjuːzər ˌstɔːri/ | phr. | 用户故事 | 从用户角度描述一个需求。口语常简称 story：How many stories do we have? 复数是 stories。 | As a user, I want to see my gas fees before I confirm. That's the user story. | 作为用户，我想在确认前看到 gas 费。这就是用户故事。
+w: acceptance criteria | /əkˈseptəns kraɪˌtɪriə/ | phr. | 验收标准 | criteria 是复数，单数是 criterion，但口语里大家都说 criteria。常简写 AC。开发前一定问一句：What are the acceptance criteria? | The acceptance criteria say the chart must work on mobile. | 验收标准里写了，图表必须在手机上能用。
+w: scope | /skoʊp/ | n. | 范围 | 常用搭配：cut the scope（砍范围）、reduce scope、scope creep（需求不断膨胀）。也可作动词：Let's scope it down.（缩小范围） | If we want to ship on Friday, we need to cut the scope. | 要想周五上线，就得砍范围。
+
+=GROUP 📈 | 数字与趋势 | 估点、速度和产能
+tip: 估点用的是 story points（相对大小，常用斐波那契数 1, 2, 3, 5, 8, 13），不是小时。说 I'd say it's a five 比 I think it needs five points 更地道。
+tip: 承诺要留余地：能做的 commit to，可能做到的放 stretch goal。母语者常说 under-promise and over-deliver（少承诺，多交付）。
+fam: estimate (n.) /ˈestɪmət/ → estimate (v.) /ˈestɪmeɪt/；size → sizing
+w: estimate | /ˈestɪmət/ | n. / v. | 估算；估计 | 名词读 ES-ti-mit，动词读 ES-ti-mate。常说 a rough estimate（粗略估计）、What's your estimate? 估得太乐观会说 That estimate was way off. | My rough estimate is eight points, mainly because of mobile. | 我粗估是 8 个点，主要是因为手机端。
+w: story point | /ˈstɔːri pɔɪnt/ | phr. | 故事点 | 衡量工作量和复杂度的相对单位，不等于小时。口语常省略成 points：That's a three-pointer. / I'd give it a five. | We usually finish around thirty story points per sprint. | 我们每个 sprint 一般能完成 30 个故事点左右。
+w: sizing | /ˈsaɪzɪŋ/ | n. | 估大小；估点 | 来自 size 作动词「估量大小」。常说 Let's do a quick sizing. / T-shirt sizing（用 S、M、L、XL 粗估）。 | We don't need exact numbers yet. T-shirt sizing is enough. | 现在不需要精确数字，用 S、M、L 粗估就够了。
+w: velocity | /vəˈlɑːsəti/ | n. | 团队速度（每个 sprint 完成的点数） | 用来预测下一轮能做多少，不是用来比较两个团队的。重音在第二个音节：ve-LOC-i-ty。 | Our velocity dropped this sprint because two people were sick. | 这个 sprint 有两个人病了，所以团队速度下降了。
+w: capacity | /kəˈpæsəti/ | n. | 产能；可用的人力 | 考虑请假、节假日后团队实际能投入的时间。常说 We're at reduced capacity.（人手不足）个人也可以用：I don't have capacity for that this week. | Marco is on vacation, so we're at reduced capacity next week. | Marco 休假，所以下周我们人手不足。
+w: commit to | /kəˈmɪt tuː/ | phr. | 承诺（完成） | to 是介词，后接名词或 -ing：commit to five stories、commit to shipping on Friday。不确定时说 I can't commit to that yet. | I can't commit to the whole epic, but I can do the first two stories. | 整个大需求我没法承诺，但前两个 story 可以。
+w: stretch goal | /ˈstretʃ ɡoʊl/ | phr. | 弹性目标；有余力再做的目标 | 「伸一伸手才够得着」的目标，做不完也不算失败。常说 Let's make it a stretch goal. | Email alerts are a stretch goal. We'll do them if we finish early. | 邮件提醒是弹性目标，提前做完了再做。
+
+=DIALOGUE
+#32 少了一个人的 Sprint 计划会 | Driftwood 做 DeFi 资产看板，产品负责人 Aisha 和技术负责人 Tom 在周一的计划会上决定接下来两周做什么。
+@ Aisha, Tom
+A: Okay, welcome to {sprint planning}. It's a two-week {sprint}, starting today. | 好，欢迎来到 Sprint 计划会。这轮两周，今天开始。
+B: Before we start, {a heads-up} on {capacity}. Marco is out next week, so we're one person short. | 开始前先提个醒，关于人手：Marco 下周休假，所以我们少一个人。
+A: Got it. What's our {velocity} been lately? | 明白。我们最近的速度是多少？
+B: Around thirty {story points}. Without Marco, I'd say twenty-two, maybe twenty-four. | 大概 30 个点。少了 Marco，我估计 22，最多 24。
+A: Okay. Let's agree on the {sprint goal} first. I'd like it to be: users can see their staking rewards. | 好。我们先定 Sprint 目标。我希望是：用户能看到自己的质押收益。
+B: {Makes sense}. That's part of the rewards {epic}, right? | 合理。这是收益那个大需求的一部分，对吧？
+A: Exactly. I moved every {user story} for it to the top of the {backlog}. | 对。相关的每个用户故事我都挪到需求池最上面了。
+~ 估点
+B: Did these all go through {refinement}? Some of them look new. | 这些都过过需求梳理会吗？有几个看着是新的。
+A: Most did. The rewards chart story is new, though. | 大部分过了。不过收益图表那个是新的。
+B: Then let's do a quick {sizing}. What are the {acceptance criteria}? | 那我们快速估一下。验收标准是什么？
+A: Daily rewards for the last 30 days, and the chart has to work on mobile. | 显示最近 30 天每天的收益，而且图表要能在手机上用。
+B: Hmm, mobile adds a lot. My {estimate} is eight points. | 嗯，手机端工作量不小。我估 8 个点。
+A: Eight? That's {more than I expected}. Can we cut the {scope}? | 8 个？比我想的多。能砍点范围吗？
+B: Sure. If we skip mobile for now, it's more like a five. | 可以。手机端先不做的话，大概 5 个点。
+~ 敲定承诺
+A: Let's do that. So what can we realistically {commit to}? | 那就这样。那我们实际上能承诺做完哪些？
+B: The rewards API, the chart, and the CSV export. That's about twenty-two points. | 收益接口、图表和 CSV 导出，大概 22 个点。
+A: And the email alerts? | 那邮件提醒呢？
+B: Let's make that a {stretch goal}. If we finish early, we'll {pull it in}. | 那个做弹性目标吧。如果提前做完，再把它拉进来。
+A: {Fair enough}. I'd rather we {under-promise and over-deliver}. | 有道理。我宁愿少承诺、多交付。
+B: Agreed. I'll update the board right after the call. | 同意。会后我马上更新看板。
+A: Perfect. Thanks, Tom. Let's {have a good sprint}! | 完美。谢谢 Tom，这轮顺顺利利！
+* Before we start, a heads-up on ... | 开始前先提醒一下…… | Before we start, a heads-up on the release: it moved to Thursday. | 开始前先提醒一下发布的事：改到周四了。
+* My (rough) estimate is ..., mainly because ... | 我（粗）估是……，主要因为…… | My rough estimate is five points, mainly because of the new API. | 我粗估 5 个点，主要是因为新接口。
+* If we skip / cut ..., it's more like ... | 如果先不做……，大概就是…… | If we skip the animations, it's more like a three. | 如果先不做动画，大概 3 个点。
+* What can we realistically commit to? | 我们实际上能承诺做完什么？ | Given the holidays, what can we realistically commit to this sprint? | 考虑到放假，这个 sprint 我们实际能承诺做完什么？
+* Let's make ... a stretch goal. | 把……当作弹性目标吧。 | Let's make dark mode a stretch goal. | 深色模式就当弹性目标吧。
+! 计划会发言模板：Our sprint goal is: users can see their rewards. Our velocity is about thirty story points, but we're at reduced capacity, so let's commit to twenty-two. This story is part of the rewards epic. It went through refinement, and the acceptance criteria are clear. My estimate is a five. If it's too big, let's cut the scope. Anything extra from the backlog is a stretch goal.
