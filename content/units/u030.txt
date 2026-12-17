@@ -1,0 +1,68 @@
+=UNIT 30 | 视频会议的开场和收尾
+
+=GROUP 🤝 | 会议与协作 | 开场：上线、说明时间、开始
+tip: 主持人的开场三句：Thanks for hopping on. / I have a hard stop at 10, so I'll keep it short. / Okay, let's get started. 背下来，第一次主持会就不慌。
+tip: hop 是「跳一下」，hop on / hop off 让开会听起来轻松、快速。比 attend a meeting 口语得多。
+fam: hop on a call ↔ hop off；last-minute（adj.）↔ at the last minute
+w: hop on a call | /ˌhɑːp ɑːn ə ˈkɔːl/ | phr. | 上线开个会；打个电话 | 很口语，指临时、快速的通话：Can you hop on a call real quick? 也可以只说 hop on：Thanks for hopping on. | Can you hop on a call for five minutes? It's easier to explain. | 你能上线开五分钟的会吗？当面讲比较容易说清楚。
+w: let's get started | /lets ɡet ˈstɑːrtɪd/ | phr. | 我们开始吧 | 主持人最标准的开场句。更随意的说法：Let's kick things off. / Let's dive in. | Okay, it's 9:02. Let's get started. | 好，9 点 02 了。我们开始吧。
+w: keep it short | /ˌkiːp ɪt ˈʃɔːrt/ | phr. | 长话短说 | I'll keep it short. 体贴别人时间的好用句，尤其是对方那边已经很晚的时候。 | I know it's late for you, so I'll keep it short. | 我知道你那边很晚了，我长话短说。
+w: last-minute | /ˌlæst ˈmɪnɪt/ | adj. | 最后一刻的；临时的 | 放名词前带连字符：a last-minute change / a last-minute invite。作状语不带连字符：at the last minute。 | Sorry for the last-minute invite. Something urgent came up. | 抱歉这么临时才发邀请，突然有急事。
+
+=GROUP 💬 | 沟通与表达 | 网络和声音出问题时
+tip: 跨国视频会议，网络问题天天有。这几句要张口就来：You're on mute. / Can you hear me? / You're cutting out. / Your video is frozen. 说完对方不会觉得你英语不好，只会觉得你网不好。
+tip: bandwidth 在职场里有个超常用的引申义：精力、余力。I don't have the bandwidth this week. = 我这周忙不过来了，比 I'm too busy 委婉专业。
+fam: freeze → froze → frozen；cut out ↔ cutting out；drop → drop off → dropped off
+w: you're on mute | /jʊr ɑːn ˈmjuːt/ | phr. | 你静音了 | 视频会议第一高频句。自己忘了开麦就说：Sorry, I was on mute. 开麦叫 unmute。 | Kevin, I think you're on mute. | Kevin，你好像静音了。
+w: can you hear me | /kən juː ˈhɪr mi/ | phr. | 能听到我说话吗 | 回答：Yep, loud and clear.（很清楚）或 You're a bit quiet.（有点小声）。 | Can you hear me okay? My headset is new. | 能听清我吗？我的耳机是新的。
+w: frozen | /ˈfroʊzn/ | adj. | （画面）卡住了 | You're frozen. / Your video is frozen. 也可以说 Your video froze.（过去式 froze）或 You're lagging。 | Your screen is frozen. Can you share it again? | 你的屏幕卡住了，能重新共享一下吗？
+w: cut out | /ˌkʌt ˈaʊt/ | phr. | （声音）断断续续 | 几乎总用进行时：You're cutting out. 后面常跟 Can you say that again? | You're cutting out a little. Maybe turn off your video? | 你的声音有点断断续续，要不要把视频关掉试试？
+w: bandwidth | /ˈbændwɪdθ/ | n. | 带宽；（引申）精力、余力 | 技术义是网络带宽；职场引申义更常用：I don't have the bandwidth to... 我没精力再接…… | I don't have the bandwidth to take on another project this month. | 我这个月没精力再接一个项目了。
+w: drop off | /ˌdrɑːp ˈɔːf/ | phr. | 掉线；先下线 | 掉线：Sorry, I dropped off.；主动提前离开：I have to drop off at 10. | I have to drop off in five minutes for another meeting. | 我五分钟后得下了，还有另一个会。
+
+=GROUP 🤝 | 会议与协作 | 会中互动和收尾
+tip: 收尾三步：Let's wrap up. → 说 action items → Thanks, everyone! I'll let you go.（我不耽误大家了）。I'll let you go 是母语者礼貌结束对话的高频说法。
+tip: hard stop 要在会议一开始就说，不要等到最后突然离开。这在海外团队里是非常职业的做法。
+fam: wrap up → wrap-up（n.）；run over → run late
+w: raise your hand | /ˌreɪz jʊr ˈhænd/ | phr. | 举手 | 指 Zoom / Teams 里的举手按钮，大会上用来排队发言。也可以说 use the raise hand button。 | If you have a question, just raise your hand. | 有问题的话举个手就行。
+w: chat | /tʃæt/ | n. / v. | 聊天框；聊天 | 会议里的「聊天框」：drop a link in the chat / put it in the chat。a quick chat 简单聊几句。 | I'll drop the link in the chat. | 我把链接发到聊天框里。
+w: wrap up | /ˌræp ˈʌp/ | phr. | 收尾；结束 | Let's wrap up. / To wrap up, ... 名词 wrap-up。比 end the meeting 自然得多。 | We're almost out of time, so let's wrap up. | 时间快到了，我们收个尾吧。
+w: run over | /ˌrʌn ˈoʊvər/ | phr. | （会议）超时 | Sorry, my last meeting ran over.（上一个会拖堂了）是迟到时最常用的理由。 | Sorry I'm late. My last meeting ran over. | 抱歉迟到了，我上一个会拖堂了。
+w: hard stop | /ˌhɑːrd ˈstɑːp/ | phr. | 必须准时结束 | I have a hard stop at 11. 意思是「11 点我必须走，不能拖」。开会前先说。 | Just so you know, I have a hard stop at 4. | 先说一下，我四点必须结束。
+w: hop off | /ˌhɑːp ˈɔːf/ | phr. | 下线；退出会议 | I need to hop off. / I'll let you hop off. 和 hop on 对应，轻松口语。 | I need to hop off now. Talk tomorrow! | 我得下线了，明天聊！
+
+=DIALOGUE
+#30 一场网很差的客户会议 | 美国客户的产品负责人 Olivia 临时拉了一个会，她的团队都在线；外包开发 Kevin 在中国，晚上十点上线，网络偏偏不给力。
+@ Olivia, Kevin
+A: Hi Kevin! Thanks for {hopping on a call} on such short notice. | 嗨 Kevin！谢谢你这么临时还上线开会。
+B: Of course. Hi everyone! | 应该的。大家好！
+A: Kevin? I think {you're on mute}. | Kevin？你好像静音了。
+B: Oops, sorry! {Can you hear me} now? | 哎呀，抱歉！现在能听到吗？
+A: Yep, {loud and clear}. Sorry the invite was so {last-minute}. | 能，很清楚。抱歉邀请发得这么临时。
+B: {No worries}. Things move fast before a launch. | 没事。上线前事情就是变得快。
+A: True. Heads-up, I have a {hard stop} at 10, so let's {keep it short}. | 是啊。先说一下，我十点必须结束，所以长话短说。
+B: Sounds good. | 好的。
+A: Great. {Let's get started}. | 好，我们开始吧。
+~ 网不好，人也忙
+A: So, our CEO wants a new pricing page before the launch. Can you {fit it in} this week? | 是这样，我们 CEO 想在上线前加一个新的价格页。你这周能塞进去吗？
+B: Hmm, I'm a bit worried. I'm still on the wallet flow, and... | 嗯，我有点担心。我手上还有钱包流程，而且……
+A: Sorry, you're {cutting out}. Can you say that again? | 抱歉，你的声音断断续续的。能再说一遍吗？
+B: Sorry! My Wi-Fi is bad today. I said I don't have much {bandwidth} this week. | 抱歉！我今天网很差。我是说我这周没什么余力了。
+A: Ha. Bad Wi-Fi and no bandwidth. {Rough day}! | 哈，网没带宽，人也没带宽。今天真不顺！
+B: Ha, exactly. Wait, is my video {frozen}? | 哈，没错。等一下，我的画面卡住了吗？
+A: Yeah, a little. Maybe turn off your camera? | 嗯，有一点。要不把摄像头关了？
+B: Done. Okay, what if I start the pricing page on Monday and push the wallet flow by two days? | 关了。那这样，我周一开始做价格页，钱包流程往后推两天，行吗？
+A: That works for us. Can you put the new dates in the {chat}? | 我们这边可以。你能把新的日期发到聊天框里吗？
+B: Sure, typing it now. | 好，我现在就打。
+~ 收尾
+A: Okay, it's 9:55. Let's {wrap up}. Any questions from the team? Just {raise your hand}. | 好，9 点 55 了。我们收个尾。团队还有问题吗？举个手就行。
+B: I see Mark's hand. Oh, he just {dropped off}. | 我看到 Mark 举手了。哦，他刚掉线了。
+A: Ha! His Wi-Fi is worse than yours. I'll message him later. At least we won't {run over} today. | 哈！他的网比你的还差。我回头给他发消息。至少今天不会超时了。
+B: Great. I'll {hop off} and start on the pricing page. | 太好了。那我先下线，开始做价格页。
+A: Thanks, Kevin. {Talk soon}! | 谢谢 Kevin。回头聊！
+* Sorry, you're cutting out. Can you say that again? | 抱歉，你声音断断续续的，能再说一遍吗？ | Sorry, you're cutting out. Can you say the last part again? | 抱歉，你声音断了，能把最后那部分再说一遍吗？
+* I have a hard stop at ..., so ... | 我……点必须结束，所以…… | I have a hard stop at 11, so let's start with the most important item. | 我 11 点必须结束，所以我们先从最重要的事说起。
+* Can you hop on a call (for ... minutes)? | 你能上线开个（……分钟的）会吗？ | Can you hop on a call for ten minutes? I want to show you the bug. | 你能上线开十分钟的会吗？我想给你看看这个 bug。
+* I don't have the bandwidth to ... | 我没精力／余力再…… | I don't have the bandwidth to review three PRs today. | 我今天没精力看三个 PR 了。
+* Let's wrap up. / To wrap up, ... | 我们收尾吧。／总结一下…… | To wrap up, Kevin owns the pricing page, and Olivia will update the timeline. | 总结一下，价格页 Kevin 负责，Olivia 来更新时间表。
+! 视频会议救命句，一整套背下来：开场 Thanks for hopping on. I have a hard stop at 10, so I'll keep it short. Let's get started. 出问题 Sorry, I was on mute. Can you hear me now? / Sorry, you're cutting out. / I think my video is frozen. 收尾 Let's wrap up. I'll put the notes in the chat. I need to hop off now. Thanks, everyone!
