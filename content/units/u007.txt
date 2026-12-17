@@ -1,0 +1,64 @@
+=UNIT 7 | 礼貌地同意和反对
+
+=GROUP 💬 | 沟通与表达 | 表示同意：不只会说 Yes
+tip: 同意的程度由弱到强：That makes sense.（有道理）< Fair point.（说得对）< I agree.（我同意）< Exactly! / Totally!（完全同意）
+tip: 中式英语提醒：agree 是动词，不说 I am agree，要说 I agree / I don't agree。
+w: agree | /əˈɡriː/ | v. | 同意 | agree with someone（同意某人）/ agree on something（在某事上达成一致）/ agree to do（答应做）。 | I agree with Ravi. Let's keep it simple for now. | 我同意 Ravi 的看法，现在先保持简单。
+w: exactly | /ɪɡˈzæktli/ | adv. | 完全正确；正是 | 单独一个词就能当回答：Exactly! 意思是「对，我就是这个意思」。 | Exactly. That's why we need better logs. | 没错，所以我们才需要更好的日志。
+w: fair point | /ˌfer ˈpɔɪnt/ | phr. | 说得有道理 | 承认对方说得对，后面常接 but：Fair point, but ... 开会时用来缓和气氛特别好。 | Fair point. I didn't think about mobile users. | 说得对，我没考虑到移动端用户。
+w: make sense | /ˌmeɪk ˈsens/ | phr. | 有道理；说得通 | That makes sense 回应别人的解释；Does that make sense? 讲完之后确认对方听懂。不说 It's make sense。 | That makes sense. Let's go with your approach. | 有道理，就按你的方案来。
+w: valid | /ˈvælɪd/ | adj. | 合理的；站得住脚的 | That's a valid concern / point. 承认对方的顾虑合理，比 You're right 更专业。 | That's a valid concern. Let's add it to the risks section. | 这个顾虑很合理，把它加到风险那一节吧。
+w: I see what you mean | /aɪ ˌsiː wɑːt juː ˈmiːn/ | phr. | 我明白你的意思 | 表示理解对方，但不一定完全同意，后面常接 but：I see what you mean, but ... | I see what you mean, but the deadline is really tight. | 我明白你的意思，但截止时间真的很紧。
+w: on the same page | /ɑːn ðə ˌseɪm ˈpeɪdʒ/ | phr. | 想法一致；达成共识 | 会议结尾复述结论：Just to make sure we're on the same page, ... | Before we end, let's make sure we're on the same page. | 结束之前，我们确认一下大家想法一致。
+
+=GROUP 💬 | 沟通与表达 | 委婉地反对
+tip: 英文里直接说 You're wrong 很冲。先肯定再转折：I see your point, but ... / I'm not sure I agree. / I have a slightly different opinion.
+tip: actually 不只是「实际上」，它最常见的用法是温和地纠正或补充：Actually, the API is already live.
+w: disagree | /ˌdɪsəˈɡriː/ | v. | 不同意 | 加软化词更礼貌：I have to disagree a little / I respectfully disagree。disagree with someone on something。 | I disagree a little on the timeline. Two weeks feels too short. | 时间线这块我有点不同意，两周感觉太短了。
+w: opinion | /əˈpɪnjən/ | n. | 意见；看法 | In my opinion 别用太频繁；口语更常说 I think ... / To me, ... 问别人：What's your opinion on ...? | What's your opinion on using TypeScript for the scripts? | 你觉得脚本用 TypeScript 写怎么样？
+w: concern | /kənˈsɜːrn/ | n. | 顾虑；担心 | My main concern is ... 比 I'm worried 更职业。raise a concern 提出顾虑。 | My main concern is security. We're handling user funds. | 我最担心的是安全，我们管着用户的钱。
+w: however | /haʊˈevər/ | adv. | 但是；然而 | 比 but 正式，常放句首加逗号：However, ... 它不能像 but 一样用逗号直接连接两个句子。 | The design looks great. However, it might be hard to build in one sprint. | 设计很漂亮。不过一个 sprint 可能做不完。
+w: actually | /ˈæktʃuəli/ | adv. | 其实；事实上 | 常用来礼貌地纠正：Actually, I think ... 但别每句都加，听起来像总在反驳。 | Actually, that bug was fixed last week. | 其实那个 bug 上周就修好了。
+w: prefer | /prɪˈfɜːr/ | v. | 更喜欢；更倾向 | I'd prefer to ... / prefer A to B。重音在后：pre-FER。I'd prefer not to 是很礼貌的拒绝。 | I'd prefer to ship a smaller version first. | 我更倾向于先发一个小一点的版本。
+
+=GROUP 🤝 | 会议与协作 | 给出替代方案，找到折中
+tip: 反对时最好带着方案：What if we ...? / One alternative is ... 只说「不行」不给方案，会被认为不配合。
+tip: suggest 后面不接 to do：I suggest using ... / I suggest (that) we use ...，不说 I suggest you to use。
+w: suggest | /səɡˈdʒest/ | v. | 建议 | I suggest + -ing 或 that 从句；What do you suggest? 问对方意见。 | I suggest we start with a hosted solution. | 我建议先用托管的方案。
+w: suggestion | /səɡˈdʒestʃən/ | n. | 建议 | make a suggestion 提建议；Any suggestions? 征求意见。可数名词。 | Thanks for the suggestion. I'll try it this afternoon. | 谢谢你的建议，我今天下午试试。
+w: alternative | /ɔːlˈtɜːrnətɪv/ | n. / adj. | 替代方案；另一种选择 | One alternative is ... / an alternative approach。重音 al-TER-na-tive。 | One alternative is to cache the results on the server. | 另一个办法是把结果缓存在服务器上。
+w: compromise | /ˈkɑːmprəmaɪz/ | n. / v. | 折中；妥协 | 在英文里通常是正面词：a good compromise 双方都能接受的方案。重音 COM-pro-mise。 | Releasing on Monday is a good compromise for both teams. | 周一发布对两个团队来说是个不错的折中。
+
+=DIALOGUE
+#7 自己写 indexer，还是用现成的？ | 技术负责人 Lena 想自己写一个 indexer，后端开发 Ravi 有不同意见，两人在周会上讨论。
+@ Lena, Ravi
+A: So my plan is to build our own indexer. We'd have full control over the data. | 我的计划是自己写一个 indexer，这样数据完全在我们手里。
+B: I agree that control is important. Actually, can I share a different opinion? | 我同意掌控很重要。不过，我能说说不同的看法吗？
+A: Of course, {go for it}. | 当然，你说。
+B: My main concern is time. Building a solid indexer could take two months. | 我最担心的是时间。写一个靠谱的 indexer 可能要两个月。
+A: That's a {fair point}. But hosted services can get expensive at scale. | 说得有道理。但托管服务规模一大就会很贵。
+B: True. However, we only have about five thousand users right now. | 没错。不过我们现在只有大约五千个用户。
+A: Hmm, {I see what you mean}. We might be solving a problem we don't have yet. | 嗯，我明白你的意思了。我们可能在解决一个还不存在的问题。
+B: Exactly. I'd prefer to start with a hosted subgraph and switch later if we need to. | 没错。我更倾向于先用托管的 subgraph，以后需要了再换。
+~ 不同意的地方
+A: Hmm, {I have to disagree a little} on "switch later," though. Migrations are always painful. | 嗯，不过「以后再换」这一点我有点不同意。迁移从来都很痛苦。
+B: That's valid. It would be really hard if our data model gets messy. | 这个顾虑很合理。如果数据模型变乱了，确实会很难换。
+A: Right. So what do you suggest? | 对。那你有什么建议？
+B: One alternative is to keep our own database as the source of truth. The subgraph just feeds data into it. | 一个办法是把我们自己的数据库作为唯一数据源，subgraph 只负责往里面喂数据。
+A: Interesting. So switching providers later would be easier. | 有意思。这样以后换服务商就容易多了。
+B: Yes. Only one small service would need to change. | 对，只需要改一个小服务。
+~ 达成折中
+A: Okay, that makes sense. Here's my suggestion: we use the hosted service for now, but we {plan for an exit}. | 好，有道理。我的建议是：现在先用托管服务，但提前留好退路。
+B: Sounds like a good compromise. | 听起来是个不错的折中。
+A: And we review the costs again when we hit fifty thousand users. | 等用户到了五万，我们再重新评估一次成本。
+B: Deal. So, just to make sure we're {on the same page}: hosted subgraph now, our own database, and a cost review at fifty thousand. | 成交。那确认一下我们想法一致：现在用托管 subgraph，用我们自己的数据库，用户到五万时评估成本。
+A: {You got it}. Can you write that up in the design doc? | 完全正确。你能把这些写进设计文档吗？
+B: Sure. I'll have it ready by Thursday. | 好的，周四前写好。
+A: Thanks, Ravi. And I really like that you pushed back on this. | 谢谢 Ravi。我很欣赏你在这件事上提出了反对意见。
+B: Thanks for being {open to it}. | 也谢谢你愿意听。
+* That's a fair point, but ... | 你说得有道理，不过…… | That's a fair point, but our users are mostly on mobile. | 你说得有道理，不过我们的用户大多用手机。
+* I see what you mean. However, ... | 我明白你的意思。不过…… | I see what you mean. However, the audit has to come first. | 我明白你的意思。不过审计必须放在前面。
+* My main concern is ... | 我最担心的是…… | My main concern is the gas cost on mainnet. | 我最担心的是主网上的 gas 成本。
+* One alternative is to ... | 另一个办法是…… | One alternative is to move the heavy logic off-chain. | 另一个办法是把重的逻辑放到链下。
+* Just to make sure we're on the same page: ... | 确认一下我们想法一致：…… | Just to make sure we're on the same page: we ship on Monday, and the dark mode waits. | 确认一下我们想法一致：周一上线，暗黑模式往后放。
+! 开会反对别人的「三明治」说法：先肯定，再说顾虑，最后给方案。That's a fair point, and I agree that control is important. My main concern is time. One alternative is to start with a hosted service and switch later. Does that make sense?
