@@ -1,0 +1,68 @@
+=UNIT 65 | 合约开发流程和工具
+
+=GROUP 🧑‍💻 | 编码与工具 | 连上链：网络、节点和测试币
+tip: RPC、provider、chain ID 是前端和脚本连链的三件套。报错时先问这三个：Which RPC are you using? Is the provider connected? Is the chain ID right?
+tip: 单位换算：1 ether = 10^18 wei，1 gwei = 10^9 wei。合约和脚本里的金额一律用 wei，前端显示时才换成 ETH。说的时候常说 ten to the eighteen。
+fam: provide → provider；deploy → deployment → deploy script
+w: RPC | /ˌɑːr piː ˈsiː/ | abbr. | RPC 节点地址 | 全称 Remote Procedure Call，在 Web3 里通常指 RPC endpoint / RPC URL，也就是你连链用的节点地址（Alchemy、Infura、QuickNode 或自建节点）。公共 RPC 免费但不稳定。 | The public RPC keeps timing out. Let's switch to our Alchemy endpoint. | 公共 RPC 老是超时，换成我们的 Alchemy 节点吧。
+w: provider | /prəˈvaɪdər/ | n. | Provider（连链对象）；服务商 | 两个意思：代码里 ethers/viem 的 provider 是「连接到链的对象」；也指 RPC 服务商，比如 an RPC provider。看上下文区分。 | The provider isn't connected, so all the reads return undefined. | Provider 没连上，所以所有读取都返回 undefined。
+w: chain ID | /ˈtʃeɪn ˌaɪ ˈdiː/ | phr. | 链 ID | 每条链的唯一编号：以太坊主网是 1，Sepolia 是 11155111，Base 是 8453，Arbitrum One 是 42161。签名里带 chain ID，防止交易在别的链上被重放。 | Double-check the chain ID in your config. You're pointing at mainnet. | 检查一下配置里的链 ID，你现在连的是主网。
+w: local network | /ˌloʊkl ˈnetwɜːrk/ | phr. | 本地链；本地网络 | 在自己电脑上跑的测试链，比如 Foundry 的 Anvil、Hardhat Network。秒出块、无限测试币。也叫 local node、local chain。 | All the tests pass on my local network. | 所有测试在我的本地链上都能过。
+w: faucet | /ˈfɔːsɪt/ | n. | 水龙头（领测试币的网站） | 原意是水龙头。Web3 里指免费发测试网币的网站，通常每天限量。常说 get some ETH from the faucet。 | The Sepolia faucet only gives out 0.05 ETH a day. | Sepolia 水龙头每天只给 0.05 个 ETH。
+w: wei | /weɪ/ | n. | Wei（ETH 的最小单位） | 1 ETH = 10^18 wei。合约里所有金额都是 wei，前端最常见的 bug 就是忘了换算单位。读音和 way 一样。 | The amount is in wei, so divide by 10 to the 18th before you display it. | 这个金额是 wei 单位，显示之前要除以 10 的 18 次方。
+w: ether | /ˈiːθər/ | n. | 以太币 | ETH 的正式名称，读 EE-ther。日常口语里大家更常直接说 ETH（读 E-T-H 或 /eθ/）。Solidity 里 1 ether 是单位关键字。 | The deploy cost about 0.02 ether on mainnet. | 在主网上部署大概花了 0.02 个以太币。
+
+=GROUP 🐞 | 调试与测试 | 测试：fuzz、不变量和主网分叉
+tip: Foundry 让 fuzz 测试变得很简单：测试函数带参数，它就自动随机生成成千上万组输入。面试时说 I always write fuzz tests and invariant tests for core logic，很加分。
+tip: fork 既可以当动词（fork mainnet），也可以当名词（a mainnet fork）。在 Foundry 里是 forge test --fork-url。
+w: fuzzing | /ˈfʌzɪŋ/ | n. | 模糊测试 | 用大量随机输入去打函数，找边界 bug。也说 fuzz testing、fuzz tests、a fuzzer。 | Fuzzing found a bug when the amount was exactly zero. | 模糊测试在金额刚好为 0 时找到了一个 bug。
+w: invariant | /ɪnˈveriənt/ | n. | 不变量 | 无论怎么操作都必须成立的规则，比如「所有用户余额之和 = 合约总余额」。invariant testing 会随机调用一串函数去检查它。 | Our main invariant is that total deposits always equal the vault balance. | 我们最重要的不变量是：总存款永远等于金库余额。
+w: mainnet fork | /ˌmeɪnnet ˈfɔːrk/ | phr. | 主网分叉（测试环境） | 把主网某个区块的状态复制到本地来测试，可以直接和真实的 USDC、Uniswap 合约交互，又不花真钱。 | Let's run the integration tests on a mainnet fork. | 我们在主网分叉上跑集成测试吧。
+w: gas optimization | /ˈɡæs ˌɑːptəməˌzeɪʃn/ | phr. | Gas 优化 | 让合约更省 gas：减少存储写入、打包变量、用 custom errors 等。常说 premature gas optimization（过早优化）。英式拼写 optimisation。 | Let's leave gas optimization until after the audit. | Gas 优化等审计之后再做吧。
+w: storage slot | /ˈstɔːrɪdʒ slɑːt/ | phr. | 存储槽 | 合约存储按 32 字节一个槽排列。可升级合约改变量顺序会导致 storage collision（存储冲突），这是升级出事故的常见原因。 | Don't reorder the variables, or the storage slots will shift. | 别调整变量顺序，不然存储槽会错位。
+
+=GROUP 🚀 | 部署与运维 | 部署、验证和升级
+tip: 可升级合约 = proxy contract（存数据、地址不变）+ implementation contract（存逻辑、可以换）。升级就是让代理指向新的实现合约。
+tip: verified contract 指在 Etherscan 上公开并验证了源码的合约。Web3 用户和审计方都会先看这个：Is the contract verified?
+w: deploy script | /dɪˈplɔɪ skrɪpt/ | phr. | 部署脚本 | Foundry 里是 forge script，Hardhat 里有 Ignition 或自写脚本。好的部署脚本可以重复执行、自动验证合约。 | The deploy script failed halfway, so only two contracts went out. | 部署脚本执行到一半失败了，所以只部署了两个合约。
+w: verified contract | /ˌverɪfaɪd ˈkɑːntrækt/ | phr. | 已验证源码的合约 | 在区块浏览器上上传源码并证明和链上 bytecode 一致。没验证的合约会让用户和合作方起疑。 | It's a verified contract, so anyone can read the source on Etherscan. | 这是已验证源码的合约，任何人都能在 Etherscan 上看源代码。
+w: upgradeable | /ʌpˈɡreɪdəbl/ | adj. | 可升级的 | 注意拼写，中间有 e：upgradeable。可升级方便修 bug，但也意味着管理员有权力改逻辑，所以常配 multisig 和 timelock。 | The contract is upgradeable, so we can fix bugs without migrating users. | 合约是可升级的，所以修 bug 不用迁移用户。
+w: proxy contract | /ˈprɑːksi ˌkɑːntrækt/ | phr. | 代理合约 | 用户实际交互的地址，内部用 delegatecall 把调用转给实现合约。常见模式：UUPS、Transparent Proxy。 | Users always talk to the proxy contract. Its address never changes. | 用户一直和代理合约交互，它的地址永远不变。
+w: implementation contract | /ˌɪmplɪmenˈteɪʃn ˌkɑːntrækt/ | phr. | 实现合约；逻辑合约 | 真正放业务逻辑的合约，升级时换掉它。也叫 logic contract。实现合约本身要调用 _disableInitializers()，防止被别人初始化。 | We deployed a new implementation contract and pointed the proxy to it. | 我们部署了一个新的实现合约，并让代理指向它。
+
+=DIALOGUE
+#65 上测试网之前的部署检查 | Tidal 团队周五要把质押合约部署到测试网。合约负责人 Omar 和刚入职的 Hannah 在 Zoom 上结对，逐项过部署前的检查清单。
+@ Omar, Hannah
+A: Okay, {let's go through the checklist}. Tests first. Where are we? | 好，我们把检查清单过一遍。先说测试，进展如何？
+B: All unit tests pass on my local network. I'm using Anvil. | 单元测试在我的本地链上全部通过了，我用的是 Anvil。
+A: Nice. Did you run the fuzzing tests too? | 不错。模糊测试也跑了吗？
+B: Yes, ten thousand runs. Foundry throws random inputs at every function. | 跑了，一万轮。Foundry 会往每个函数里塞随机输入。
+A: And the invariants? | 不变量呢？
+B: Total staked always equals the sum of user balances. It held every time. | 质押总量永远等于用户余额之和，每一轮都成立。
+A: {Love to see it}. What about the mainnet fork test? | 太棒了。主网分叉测试呢？
+B: That's next. I want to test against the real USDC contract. | 下一步就做。我想用真实的 USDC 合约来测。
+~ 连接网络和测试币
+A: Which RPC are you using for Sepolia? | 你 Sepolia 用的是哪个 RPC？
+B: A free public one. It keeps timing out, though. | 一个免费的公共节点。不过老是超时。
+A: Yeah, {don't rely on} public endpoints. Use our Alchemy key. Same for the provider in the frontend. | 嗯，别指望公共节点。用我们的 Alchemy key，前端的 provider 也一样。
+B: Got it. Oh, and my deploy script failed last night. Something about the chain ID. | 好的。对了，我的部署脚本昨晚失败了，好像跟链 ID 有关。
+A: Ha, classic. Sepolia is 11155111. You probably had 1, which is mainnet. | 哈，经典错误。Sepolia 是 11155111。你大概填了 1，那是主网。
+B: Oops. {Good thing it failed}. | 哎呀。还好它失败了。
+A: Do you have enough test ETH? | 你测试用的 ETH 够吗？
+B: Not really. The faucet only gives me 0.05 ether a day. | 不太够。水龙头一天只给 0.05 个以太币。
+A: I'll send you some. And remember, the script takes amounts in wei, not ether. | 我转一些给你。还有记住，脚本里的金额单位是 wei，不是 ether。
+B: Right. Ten to the eighteen. I {learned that the hard way}. | 对，10 的 18 次方。我是吃过亏才记住的。
+~ 升级和验证
+A: Last thing. The contract is upgradeable, right? | 最后一项。合约是可升级的，对吧？
+B: Yes. Users talk to the proxy contract, and it forwards calls to the implementation contract. | 对。用户和代理合约交互，代理再把调用转给实现合约。
+A: Did you check the storage layout? | 存储布局检查了吗？
+B: Yep, every storage slot. New variables only go at the end. | 检查了，每个存储槽都看了。新变量只加在最后面。
+A: Perfect. And make sure it shows up as a verified contract on Etherscan. | 完美。还要确保它在 Etherscan 上是已验证源码的合约。
+B: Will do. What about gas optimization? Should I do it now? | 好的。那 gas 优化呢？现在就做吗？
+A: Not yet. {Make it work first}, then make it cheap. | 先不急。先让它跑起来，再让它省钱。
+B: {Sounds like a plan}. I'll deploy Friday morning and post the addresses in the channel. | 就这么办。我周五上午部署，然后把地址发到频道里。
+* Where are we on ...? | ……进展到哪了？ | Where are we on the mainnet fork tests? | 主网分叉测试进展到哪了？
+* Don't rely on ... | 别依赖 / 别指望…… | Don't rely on the public RPC for production. | 生产环境别依赖公共 RPC。
+* Make sure it ... | 确保它…… | Make sure it's verified before we announce the address. | 公布地址之前确保合约已经验证。
+* I learned that the hard way. | 我是吃过亏才学会的 | Always check the chain ID. I learned that the hard way. | 一定要检查链 ID，我是吃过亏才学会的。
+! 部署前检查清单（可以直接贴到 PR 里）：Tests pass on a local network. Fuzzing and invariant tests are green. Integration tests run on a mainnet fork. RPC, provider and chain ID are correct. Amounts are in wei, not ether. Test ETH from the faucet. The deploy script is repeatable. Upgradeable setup: proxy contract plus implementation contract, no storage slot changes. Every address is a verified contract. Gas optimization comes last.
