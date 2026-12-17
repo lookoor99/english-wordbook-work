@@ -1,0 +1,66 @@
+=UNIT 28 | 确认和跟进
+
+=GROUP 📝 | 邮件与写作 | 跟进：别让事情掉在地上
+tip: 催人最常用、最不冒犯的开头：Just following up on... / Friendly reminder: ...。海外同事不会觉得被冒犯，反而觉得你靠谱。
+tip: follow up 是动词（两个词），follow-up 是名词或形容词（带连字符）：I'll follow up tomorrow. / a follow-up email。
+fam: follow up（v.）→ follow-up（n.）；remind → reminder；circle back ≈ come back to
+w: follow up | /ˌfɑːloʊ ˈʌp/ | phr. | 跟进 | follow up on something / follow up with someone。邮件开头最常用：Just following up on... | Just following up on my email from Tuesday. | 跟进一下我周二发的邮件。
+w: remind | /rɪˈmaɪnd/ | v. | 提醒 | remind someone to do / remind someone about something。别说 remind someone do。 | Can you remind me to update the docs after the release? | 发布之后你能提醒我更新文档吗？
+w: reminder | /rɪˈmaɪndər/ | n. | 提醒 | Friendly reminder: ... 是邮件和 Slack 里最常见的「友情提醒」，语气礼貌但其实是在催。set a reminder 设个提醒。 | Friendly reminder: the code freeze starts tomorrow at noon. | 友情提醒：代码冻结明天中午开始。
+w: nudge | /nʌdʒ/ | v. / n. | 轻轻催一下 | give someone a nudge 催一下某人。Feel free to nudge me. 是很友好的说法：「我忘了就催我」。 | If I don't reply by Friday, feel free to nudge me. | 如果我周五前没回，尽管催我。
+w: circle back | /ˌsɜːrkl ˈbæk/ | phr. | 回头再说；稍后再讨论 | 会上把话题先放一放：Let's circle back to this later. 有人觉得是职场黑话，但用得非常多。 | Let's circle back to pricing after the demo. | 价格的事我们演示之后再说。
+w: touch base | /ˌtʌtʃ ˈbeɪs/ | phr. | 碰一下；简单联系 | touch base with someone。比 have a meeting 轻松，可以是一个电话或几条消息。 | Let's touch base next week when the designs are ready. | 下周设计稿好了我们再碰一下。
+
+=GROUP 🤝 | 会议与协作 | 同步状态：做到哪儿了
+tip: still 用在肯定句（I'm still waiting），yet 用在否定句和疑问句的句尾（Not yet. / Is it done yet?），already 表示「已经，比预期早」。三个词搞清楚，同步进度就不会说错。
+tip: progress 不可数：make progress，不说 a progress 或 progresses。
+fam: progress → in progress → make progress；pending → pending review
+w: progress | /ˈprɑːɡres/ | n. | 进展 | 不可数。make good progress 进展不错；progress update 进度同步。名词重音在前：PROG-ress。 | We made good progress on the mint page this week. | 这周铸造页面进展不错。
+w: in progress | /ɪn ˈprɑːɡres/ | phr. | 进行中 | Jira 看板上的 In Progress 列。work in progress（WIP）表示还没做完的东西。 | The smart contract part is in progress. I'll share a draft tomorrow. | 智能合约部分还在做，明天发个草稿给你。
+w: pending | /ˈpendɪŋ/ | adj. | 待定的；待处理的 | pending review 待审核，pending approval 待批准；GitHub 上 CI 检查没跑完也显示 pending。 | The PR is pending review from the security team. | 这个 PR 正在等安全团队审核。
+w: already | /ɔːlˈredi/ | adv. | 已经 | 美式口语常和一般过去时一起用：I already sent it.；放在动词前或句尾。 | I already pushed the fix, so you can pull it now. | 我已经推了修复，你现在可以拉下来了。
+w: yet | /jet/ | adv. | 还（没）；已经（疑问） | 用在否定句和疑问句的句尾：Not yet. / Have you deployed it yet? | Has the client approved the designs yet? | 客户批准设计稿了吗？
+w: still | /stɪl/ | adv. | 仍然；还在 | 强调「一直还没变」，常用于肯定句：I'm still waiting for... 跟 yet 对比：still 肯定，yet 否定和疑问。 | I'm still waiting for access to the staging server. | 我还在等 staging 服务器的权限。
+
+=GROUP 🤝 | 会议与协作 | 确认、拉人、列待办
+tip: 收到消息回复一个词 Noted 很常见，但单独对上级或客户说略显冷淡，加一句更好：Noted, thanks! / Noted, I'll update the ticket.
+tip: 会议结束前一定做 recap：So, the action items are... 每一项都要有人认领（owner）和时间，否则很容易没人管。
+fam: loop in → keep in the loop；post → keep someone posted
+w: noted | /ˈnoʊtɪd/ | adj. | 收到；知道了 | Slack 里一个词回复，表示「收到，记下了」。比 OK 正式一点。 | Noted, thanks! I'll update the ticket. | 收到，谢谢！我去更新工单。
+w: loop in | /ˌluːp ˈɪn/ | phr. | 把（某人）拉进来 | 让某人加入讨论或邮件：loop in Sarah / loop Sarah in。相关：keep someone in the loop（让某人随时知情）。 | I'll loop in our designer so she can answer that. | 我把设计师拉进来，让她来回答。
+w: keep someone posted | /kiːp ˌsʌmwʌn ˈpoʊstɪd/ | phr. | 随时告知进展 | 最常用 I'll keep you posted. 是万能结尾句；请别人告诉你：Keep me posted! | Thanks for checking. I'll keep you posted on the audit. | 谢谢关心，审计有进展我随时告诉你。
+w: action item | /ˈækʃn ˌaɪtəm/ | phr. | 待办事项；行动项 | 会议纪要里的「待办」，每一项都要有负责人。会后发：Here are the action items from today. | Let's go over the action items before we hang up. | 挂电话前我们过一遍待办事项。
+
+=DIALOGUE
+#28 跟客户的周会：谁在等谁 | 自由职业开发者 Jun 在给 Rachel 的 NFT 票务创业公司做项目，每周和她开一次会同步进度、追还没到位的东西。
+@ Jun, Rachel
+A: Hi Rachel! Thanks for making time. Quick {progress} update? | 嗨 Rachel！谢谢你抽出时间。我简单同步一下进展？
+B: Please. How's the ticket page going? | 好的。票务页面做得怎么样了？
+A: Good. The checkout flow is done, and the mint contract is {in progress}. | 挺好。结账流程做完了，铸造合约正在做。
+B: Nice. Is anything on testnet {yet}? | 不错。有东西部署到测试网了吗？
+A: Not {yet}. I want to finish the tests first. Hopefully by Thursday. | 还没有。我想先把测试写完。希望周四之前。
+B: Sounds good. Anything blocking you? | 好的。有什么卡住你的吗？
+A: Two things. First, I'm {still} waiting for the mobile designs. | 两件事。第一，我还在等移动端的设计稿。
+B: Oh, I thought Emma {already} sent those. | 哦，我以为 Emma 已经发了。
+A: Not yet. I {followed up} with her on Monday, but {no reply so far}. | 还没。我周一跟她跟进过，但到现在还没回音。
+B: Hmm. Let me {loop in} Emma on the email thread. | 嗯。我把 Emma 拉进邮件里。
+~ 待定的事情
+B: And I'll give her a {nudge} on Slack. What's the second thing? | 我也在 Slack 上催她一下。第二件事是什么？
+A: The domain. It's {pending} on your side. Who has access to the DNS? | 域名。这件事卡在你们那边。谁有 DNS 的权限？
+B: {Good question}. Our old agency, I think. Can we {circle back} to that on Friday? | 好问题。我想是我们之前的外包公司。我们周五再聊这个行吗？
+A: Sure. I'll send you a {reminder} on Thursday. | 可以。我周四发个提醒给你。
+B: Please do. Oh, and {remind} me to ask about the launch date too. | 好的。对了，也提醒我问一下上线日期。
+A: Will do. | 好的。
+~ 会议收尾
+A: Okay, quick recap of the {action items}. Emma sends the mobile designs. | 好，快速回顾一下待办。Emma 发移动端设计稿。
+B: {Noted}. | 收到。
+A: You find out who owns the DNS. And I finish the contract tests. | 你确认 DNS 在谁手上。我把合约测试写完。
+B: Perfect. Let's {touch base} again on Friday. | 完美。我们周五再碰一下。
+A: Sounds good. I'll {keep you posted} if anything changes. | 好的。有任何变化我随时告诉你。
+B: Thanks, Jun. {I really appreciate the clear updates}. | 谢谢 Jun。你的更新总是很清楚，真的很感谢。
+* Just following up on ... | 跟进一下…… | Just following up on the invoice I sent last week. | 跟进一下我上周发的发票。
+* Friendly reminder: ... | 友情提醒：…… | Friendly reminder: please review my PR before Friday. | 友情提醒：请在周五前帮我看一下 PR。
+* I'm still waiting for ... | 我还在等…… | I'm still waiting for the API keys from your team. | 我还在等你们团队的 API key。
+* Let's circle back to ... (on Friday / later). | ……我们（周五 / 回头）再聊 | Let's circle back to the budget once we have the designs. | 预算的事等设计稿出来我们再聊。
+* I'll keep you posted on ... | ……有进展我随时告诉你 | I'll keep you posted on the audit results. | 审计结果有进展我随时告诉你。
+! 跟进邮件模板，改几个词就能发给客户：Hi Rachel, just following up on the mobile designs. Quick progress update: the checkout flow is already done, and the mint contract is in progress. I'm still waiting for DNS access, so the domain is pending. Friendly reminder: we'll touch base on Friday. I'll keep you posted! Best, Jun
