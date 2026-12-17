@@ -1,0 +1,68 @@
+=UNIT 48 | 后端和数据库
+
+=GROUP 🧑‍💻 | 编码与工具 | 数据库基础：表、列、键、索引
+tip: 数据库读音：SQL 读 S-Q-L 或 sequel 都对；Postgres 读 POST-gres；column 的 n 不发音，读 COL-um。
+tip: 「加索引」说 add an index on the email column；「全表扫描」说 a full table scan。索引的复数 indexes 和 indices 都对，开发者多用 indexes。
+fam: query → queries；index → indexes；key → primary key / foreign key
+w: database | /ˈdeɪtəbeɪs/ | n. | 数据库 | 口语简称 DB（读 D-B）：the main DB、hit the database（查库）。 | Every page load hits the database ten times. | 每次加载页面都要查十次数据库。
+w: query | /ˈkwɪri/ | n. / v. | 查询；查询语句 | a slow query、run a query、query the table。复数 queries。 | This query takes three seconds. Let's check the query plan. | 这条查询要三秒，我们看看执行计划。
+w: table | /ˈteɪbl/ | n. | 表 | the users table、create a table、join two tables。 | We store every login in a separate table. | 每次登录我们都存在一张单独的表里。
+w: column | /ˈkɑːləm/ | n. | 列；字段 | add a column、rename a column。中文说「字段」，英文在数据库里一般说 column，不说 field。 | Let's add a column for the user's time zone. | 我们加一个存用户时区的列吧。
+w: index | /ˈɪndeks/ | n. / v. | 索引 | add an index on...、The column isn't indexed.（这列没加索引）。查询慢时第一个问题：Is there an index? | Adding an index on email made login twenty times faster. | 给 email 加了索引之后，登录快了二十倍。
+w: primary key | /ˈpraɪmeri kiː/ | phr. | 主键 | 口语简称 PK。The primary key is a UUID. 数据库会自动给主键建索引。 | We use a UUID as the primary key, not an auto-increment number. | 我们用 UUID 做主键，不用自增数字。
+w: foreign key | /ˈfɔːrən kiː/ | phr. | 外键 | 简称 FK。注意 foreign 的 g 不发音：FOR-in。Postgres 不会自动给外键建索引，要自己加。 | The order_id column is a foreign key to the orders table. | order_id 这一列是指向 orders 表的外键。
+
+=GROUP 🐞 | 调试与测试 | 慢查询和并发问题
+tip: N+1 读 N plus one。意思是：先查 1 次拿到列表，再对每一条各查 1 次，一共 N+1 次。用 ORM 时最容易踩坑。
+tip: race condition 不好复现，口语常说：It only happens when two requests come in at the same time.
+w: N+1 query | /ˌen plʌs ˈwʌn ˈkwɪri/ | phr. | N+1 查询问题 | 读 N plus one query。解决办法：用 join 或 ORM 的预加载（eager loading，比如 include / preload）。 | The orders page had an N+1 query, so fifty orders meant fifty-one database calls. | 订单页有 N+1 查询问题，五十个订单就要查五十一次数据库。
+w: ORM | /ˌoʊ ɑːr ˈem/ | abbr. | 对象关系映射 | object-relational mapping，按字母读 O-R-M。常见的有 Prisma、TypeORM、Sequelize。ORM 方便，但要看它生成的 SQL。 | The ORM hides the SQL, so always check what it actually runs. | ORM 把 SQL 藏起来了，所以一定要看它实际跑的是什么。
+w: concurrency | /kənˈkɜːrənsi/ | n. | 并发 | concurrency issues、handle concurrency。形容词 concurrent：concurrent requests（并发请求）。 | Our tests run one request at a time, so they never catch concurrency bugs. | 我们的测试一次只跑一个请求，所以从来抓不到并发 bug。
+w: race condition | /ˈreɪs kənˌdɪʃən/ | phr. | 竞态条件 | 两个操作抢先后导致结果出错。典型例子：用户连点两次付款被扣两次钱。 | Clicking Pay twice caused a race condition, and the user was charged twice. | 连点两次支付触发了竞态条件，用户被扣了两次钱。
+w: consistency | /kənˈsɪstənsi/ | n. | 一致性 | data consistency、eventual consistency（最终一致性）。分布式系统和 ACID 里的 C 都是这个词。 | Read replicas give us speed, but we lose some consistency. | 只读副本让我们更快，但牺牲了一点一致性。
+
+=GROUP 🚀 | 部署与运维 | 异步任务、副本和备份
+tip: 慢的事情（发邮件、生成报表、调第三方）别放在请求里做。地道说法：Move it to a background job. / Put it on the queue.
+tip: backup 是名词（一个词），back up 是动词（两个词）：Back up the database before the migration. / Do we have a recent backup?
+w: queue | /kjuː/ | n. | 队列 | 读音和字母 Q 一样，后面的 ueue 都不发音。put a message on the queue、the queue is backed up（队列积压了）。 | When traffic spikes, the queue fills up, but nothing gets lost. | 流量高峰时队列会积压，但什么都不会丢。
+w: background job | /ˈbækɡraʊnd dʒɑːb/ | phr. | 后台任务 | 由 worker 异步执行：run it as a background job。常用库：BullMQ、Sidekiq、Celery。 | Sending the welcome email is a background job, so sign-up stays fast. | 发欢迎邮件是个后台任务，所以注册依然很快。
+w: cron job | /ˈkrɑːn dʒɑːb/ | phr. | 定时任务 | cron 读 kron。按固定时间跑：a nightly cron job、The cron job runs every hour。 | A cron job cleans up expired sessions every night at 3 a.m. | 每天凌晨三点有个定时任务清理过期的会话。
+w: read replica | /ˈriːd ˌreplɪkə/ | phr. | 只读副本 | 主库（primary）负责写，副本只负责读，用来分担读压力。数据可能有几秒延迟（replication lag）。 | We send all the analytics queries to the read replica. | 所有分析类查询我们都发到只读副本上。
+w: backup | /ˈbækʌp/ | n. | 备份 | a daily backup、restore from a backup（从备份恢复）。没测过恢复的备份不算备份。 | We take a backup every night and keep it for thirty days. | 我们每晚做一次备份，保留三十天。
+
+=DIALOGUE
+#48 一起过一遍我的 PR | 中国开发 Wei 提了一个订单相关的 PR，资深后端 Ben 留了不少评论。两人开 Zoom 一条条过，顺便聊了重复扣款和每晚报表拖慢系统的问题。
+@ Ben, Wei
+A: Hey Wei, I {left a few comments} on your PR. Want to {go through them} together? | 嗨 Wei，我在你的 PR 上留了几条评论，要不要一起过一遍？
+B: Sure. Is it the orders page? I know it's a bit slow. | 好啊。是订单页吗？我知道它有点慢。
+A: Yeah. You have an {N+1 query} there. For fifty orders, you run fifty-one queries. | 对。那里有个 N+1 查询，五十个订单就要跑五十一条查询。
+B: Oh no. I just used the {ORM} and didn't check the SQL. | 糟了。我只是用了 ORM，没看生成的 SQL。
+A: {Happens to everyone}. Just load the items in one {query} with a join. | 谁都踩过这个坑。用一个 join 在一条查询里把商品都查出来就好。
+B: Got it. Should I also add an {index}? | 明白。我还要加索引吗？
+A: Yes, on the order_id {column} in the items {table}. Right now the {database} scans the whole table. | 要，给 items 表的 order_id 列加。现在数据库在全表扫描。
+B: Isn't order_id already a {foreign key}? | order_id 不是已经是外键了吗？
+A: It is, but Postgres doesn't index foreign keys automatically. Only the {primary key} gets one. | 是，但 Postgres 不会自动给外键建索引，只有主键会自动有。
+B: {Good to know}. I always assumed it did. | 涨知识了。我一直以为会自动建。
+~ 被扣了两次钱
+A: Second thing. Did you see the bug report about double charges? | 第二件事。你看到重复扣款的 bug 报告了吗？
+B: Yeah. Two users were charged twice for one order. | 看到了。有两个用户一个订单被扣了两次钱。
+A: I think it's a {race condition}. If someone clicks Pay twice quickly, both requests see the same status. | 我觉得是竞态条件。如果有人快速点两次支付，两个请求看到的是同一个状态。
+B: And both think the order is unpaid. {Makes sense}. | 所以两个请求都以为订单没付钱。说得通。
+A: Exactly. {Concurrency} bugs like this never show up when you test locally. | 没错。这种并发 bug 在本地测试时永远不会出现。
+B: How should I fix it? A lock? | 那我该怎么修？加锁？
+A: A row lock works, or a unique constraint on the payment ID. Either way, the database protects {consistency} for us. | 行锁可以，或者给支付 ID 加个唯一约束。不管哪种，都是让数据库帮我们保证一致性。
+~ 每晚的报表
+B: Last question. The nightly report makes the whole app slow at 2 a.m. | 最后一个问题。每晚的报表会让整个应用在凌晨两点变慢。
+A: It's a {cron job}, right? Running on the main database? | 那是个定时任务吧？跑在主库上？
+B: Yeah. It builds a big sales report every night. | 对，每晚生成一份很大的销售报表。
+A: Point it at the {read replica} instead. It has the same data, so the main database stays fast. | 改成连只读副本。数据是一样的，这样主库就不会被拖慢。
+B: Nice. And the confirmation emails? They're still sent inside the request. | 好。那确认邮件呢？现在还是在请求里发的。
+A: Move them to a {background job}. Put a message on the {queue}, and a worker sends the email later. | 挪到后台任务里。往队列里放一条消息，让 worker 之后去发邮件。
+B: Okay. I also want to test the migration on staging today. | 好的。我今天还想在预发布环境测一下迁移。
+A: Sure, but {double-check} there's a fresh {backup} first. {You can never be too careful}. | 可以，但先确认一下有最新的备份。小心驶得万年船。
+B: {Will do}. Thanks, Ben. I learned a lot today. | 好的。谢谢 Ben，今天学到很多。
+* Want to go through ... together? | 要不要一起过一遍……？ | Want to go through the test results together? | 要不要一起过一遍测试结果？
+* I always assumed ... | 我一直以为…… | I always assumed the ORM handled that for us. | 我一直以为 ORM 会帮我们处理这个。
+* Point it at ... instead. | 改成连……吧 | The tests are hitting production. Point them at staging instead. | 测试在连生产环境，改成连预发布吧。
+* Either way, ... | 不管哪种（方法），…… | We can use a lock or a queue. Either way, we need a test for it. | 我们可以用锁，也可以用队列。不管哪种，都得给它写个测试。
+! 背下这份后端 PR 自查清单，提 PR 前对着念一遍：Before I open a backend PR, I check five things. No N+1 query. An index on every column I filter by. No race condition when a user clicks twice. Slow work goes to a background job. And a fresh backup before any migration.
