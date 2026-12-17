@@ -1,0 +1,66 @@
+=UNIT 44 | 性能优化
+
+=GROUP 🐞 | 调试与测试 | 慢在哪里：找瓶颈
+tip: latency 和 response time 口语里经常混用。严格说 latency 偏「等待/传输的延迟」，response time 是用户从发请求到拿到结果的总时间。讨论时一般看 p95 / p99（读 P ninety-five），不只看平均值。
+tip: 毫秒 ms 读 milliseconds：200 ms = two hundred milliseconds。说「延迟高」用 high latency，不说 big latency。
+fam: profile → profiler → profiling；leak → memory leak → leaky
+w: performance | /pərˈfɔːrməns/ | n. | 性能 | 不可数：improve performance、a performance issue、performance testing。重音在第二个音节：per-FOR-mance。 | We're spending this sprint on performance, not new features. | 这个迭代我们专门做性能，不做新功能。
+w: latency | /ˈleɪtənsi/ | n. | 延迟 | high / low latency；p95 latency（95% 的请求都比这个快）。网络相关也常用：latency between regions。 | The p95 latency went from 300 ms to almost two seconds. | p95 延迟从 300 毫秒涨到了将近两秒。
+w: response time | /rɪˈspɑːns taɪm/ | phr. | 响应时间 | average response time（平均响应时间）。也可以指人回消息的速度：Our support response time is under an hour。 | The average response time is fine, but some requests are really slow. | 平均响应时间没问题，但有些请求特别慢。
+w: bottleneck | /ˈbɑːtlnek/ | n. | 瓶颈 | 字面是「瓶颈」，用法和中文一样：The database is the bottleneck. 找瓶颈说 find the bottleneck。 | The bottleneck isn't the code. It's the database. | 瓶颈不在代码，在数据库。
+w: profiling | /ˈproʊfaɪlɪŋ/ | n. | 性能分析 | 用 profiler 工具看时间花在哪：run a profiler、do some profiling。别靠猜，先 profile。 | After some profiling, we found that JSON parsing took half the time. | 做了性能分析后，我们发现一半时间都花在了 JSON 解析上。
+w: memory leak | /ˈmeməri liːk/ | phr. | 内存泄漏 | 典型症状：内存一直涨、重启就好。常说 We have a memory leak somewhere。 | There's a memory leak in the worker, so it crashes every two days. | worker 里有内存泄漏，所以每两天就崩一次。
+w: CPU usage | /ˌsiː piː ˈjuː ˈjuːsɪdʒ/ | phr. | CPU 使用率 | CPU usage is high / spikes to 100%。口语里也说 CPU is pegged（CPU 被打满了）。 | CPU usage stays at ninety percent even at night. | 就算在晚上，CPU 使用率也一直在百分之九十。
+
+=GROUP 🧑‍💻 | 编码与工具 | 前端：让页面更快
+tip: 前端性能三板斧：减小 bundle size（代码拆分、去掉大依赖），lazy loading（不在首屏的东西晚点加载），减少不必要的 re-render。
+tip: optimize 后面直接接名词：optimize the query / optimize images；表示「为……优化」用 optimize for：optimize for mobile。
+w: load time | /ˈloʊd taɪm/ | phr. | 加载时间 | page load time（页面加载时间）。常说 cut / reduce the load time。 | We cut the load time on mobile from six seconds to two. | 我们把移动端的加载时间从六秒降到了两秒。
+w: bundle size | /ˈbʌndl saɪz/ | phr. | 打包体积 | 前端 JS 打包后的大小：The bundle size is 2 MB. 2 MB 读 two megabytes 或 two megs。 | Removing that date library saved 300 KB of bundle size. | 去掉那个日期库，打包体积减少了 300 KB。
+w: lazy loading | /ˈleɪzi ˈloʊdɪŋ/ | phr. | 懒加载 | 动词说 lazy-load：lazy-load the images。意思是用到的时候再加载。 | We use lazy loading for images below the fold. | 首屏以下的图片我们都用懒加载。
+w: render | /ˈrendər/ | v. | 渲染 | re-render（重新渲染）、server-side rendering（服务端渲染）。The component renders five times 是 React 里很常见的性能问题。 | This component renders on every keystroke, which makes typing feel slow. | 这个组件每按一次键就渲染一次，所以打字感觉很卡。
+w: optimize | /ˈɑːptɪmaɪz/ | v. | 优化 | 英式拼写 optimise。名词 optimization。名言 premature optimization（过早优化）是贬义。 | Let's optimize the images before we touch the code. | 我们先优化图片，再动代码。
+
+=GROUP 🏗️ | 架构与设计 | 扛得住流量吗
+tip: This won't scale. 是技术讨论里很常见的一句，意思是「用户一多就不行了」。scale up 是加机器配置（垂直扩展），scale out 是加机器数量（水平扩展）。
+tip: throughput 和 latency 是两回事：throughput 是「一秒能处理多少请求」，latency 是「每个请求要等多久」。
+w: scale | /skeɪl/ | v. | 扩展；扛住规模 | It doesn't scale.（规模一大就不行）/ We need to scale the API before the launch.（上线前要给 API 扩容） | Our current setup won't scale past ten thousand users. | 我们现在的架构撑不过一万用户。
+w: scalability | /ˌskeɪləˈbɪləti/ | n. | 可扩展性 | 系统设计面试高频词。重音在 BIL：sca-la-BIL-i-ty。 | Scalability wasn't a concern when we had a hundred users. | 我们只有一百个用户时，可扩展性根本不是问题。
+w: throughput | /ˈθruːpʊt/ | n. | 吞吐量 | 一般用 requests per second（RPS）衡量。increase throughput、the throughput dropped。注意 th 咬舌。 | The new version handles twice the throughput on the same servers. | 同样的服务器，新版本能处理两倍的吞吐量。
+w: benchmark | /ˈbentʃmɑːrk/ | n. / v. | 基准测试；做基准测试 | run a benchmark / I benchmarked both libraries。发数据时说 Here are the benchmark results。 | I ran a quick benchmark, and the new parser is three times faster. | 我简单跑了个基准测试，新的解析器快了三倍。
+w: under load | /ˈʌndər loʊd/ | phr. | 在高负载下 | How does it behave under load? 是上线前必问的问题。heavy load 大负载；load test 压测。 | The API is fast in testing, but it slows down a lot under load. | 这个 API 测试时很快，但一到高负载就慢很多。
+
+=DIALOGUE
+#44 黑五前的性能体检 | 电商平台的产品负责人 Lena 收到用户抱怨页面太慢，找全栈开发 Omar 开会，聊前端、后端，还有黑五能不能扛住。
+@ Lena, Omar
+A: Omar, customers keep saying the product page {feels slow}. Can you look into {performance} this sprint? | Omar，用户一直说商品页很慢。你这个迭代能看看性能吗？
+B: Sure. I already checked. The {load time} on mobile is about six seconds. | 可以。我已经查过了，移动端加载时间大概六秒。
+A: Six seconds? {That's way too long}. What's causing it? | 六秒？太久了。什么原因？
+B: Mostly the JavaScript. Our {bundle size} is almost two megabytes. | 主要是 JavaScript。我们的打包体积快两兆了。
+A: Ouch. Can we {optimize} it? | 哎哟。能优化吗？
+B: Yeah. We can split the code and use {lazy loading} for the reviews and the image gallery. | 能。我们可以拆分代码，评论区和图片画廊用懒加载。
+A: And the page {jumps around} a lot while it loads. Is that related? | 而且页面加载的时候老是跳来跳去，这有关系吗？
+B: Partly. Some components {render} three or four times. I'll fix that too. | 有一部分关系。有些组件渲染了三四次，我也会一起修。
+~ 后端也慢
+A: What about the API? Search feels slow too. | 那 API 呢？搜索也感觉很慢。
+B: The average {response time} is fine, but the p95 {latency} is over two seconds. | 平均响应时间没问题，但 p95 延迟超过两秒。
+A: {In plain English}? | 说人话？
+B: Ha. Most requests are fast, but about one in twenty is really slow. | 哈。大部分请求很快，但大约二十个里有一个特别慢。
+A: Got it. Do we know where the {bottleneck} is? | 明白了。知道瓶颈在哪吗？
+B: Not yet. I'm doing some {profiling} today. Also, memory keeps growing until the service restarts. | 还不知道。我今天做一下性能分析。另外，内存一直涨，直到服务重启。
+A: Is that bad? | 这个严重吗？
+B: It looks like a {memory leak}. And when memory is high, {CPU usage} goes up too, because of garbage collection. | 看起来是内存泄漏。而且内存高的时候，CPU 使用率也会因为垃圾回收跟着上去。
+~ 黑五扛得住吗
+A: {Big question}. Black Friday is in three weeks. Will we {scale}? | 关键问题来了。三周后就是黑五，我们扛得住吗？
+B: {Honestly}, I'm not sure. We've never tested the search service {under load}. | 说实话，我不确定。我们从没在高负载下测过搜索服务。
+A: Can you run a {benchmark} before then? | 在那之前你能跑个基准测试吗？
+B: Yes. I'll run a load test and measure {throughput}, so how many requests per second we can handle. | 能。我会跑个压测，测一下吞吐量，也就是每秒能处理多少请求。
+A: And if the numbers look bad? | 如果数据不好看呢？
+B: Then we add caching and more instances. For us, {scalability} is mostly a database problem. | 那就加缓存、加实例。对我们来说，可扩展性主要是数据库的问题。
+A: Okay. Can you share the results by next Friday? | 好。下周五前能把结果发出来吗？
+B: {Will do}. I'll put the before-and-after numbers in a doc. | 好的。我会把优化前后的数据放到一个文档里。
+* The bottleneck is ..., not ... | 瓶颈在……，不在…… | The bottleneck is the network, not the database. | 瓶颈在网络，不在数据库。
+* ... is fine, but ... | ……没问题，但是…… | The average is fine, but the slowest requests take five seconds. | 平均值没问题，但最慢的请求要五秒。
+* We've never tested ... under load. | 我们从没在高负载下测过…… | We've never tested the new checkout under load. | 我们从没在高负载下测过新的结账流程。
+* I'll share the before-and-after numbers by ... | 我会在……前把优化前后的数据发出来 | I'll share the before-and-after numbers by Thursday. | 我周四前把优化前后的数据发出来。
+! 背下这段性能汇报，周会上直接换数字用：Quick performance update. We cut the bundle size from 2 MB to 700 KB with lazy loading, so the load time on mobile dropped from six seconds to two and a half. On the backend, profiling showed a memory leak in the search service. After the fix, p95 latency is under 400 milliseconds, and the benchmark shows twice the throughput under load.
