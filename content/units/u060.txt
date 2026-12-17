@@ -1,0 +1,67 @@
+=UNIT 60 | AI 编程工具和开源协作
+
+=GROUP 🧑‍💻 | 编码与工具 | 和 AI 一起写代码
+tip: 2025 年以后，海外团队几乎人人都用 AI 写代码。讨论时最常听到的说法：I asked Claude to... / Copilot autocompleted it. / I used an agent to write the tests. 关键是要说清楚哪部分是 AI 写的、你有没有检查过。
+tip: prompt 既是名词也是动词：write a better prompt（写更好的提示词）/ prompt the model to...（让模型去做……）。
+fam: generate → generation → code generation；automate → automation；produce → productive → productivity
+w: AI assistant | /ˌeɪ aɪ əˈsɪstənt/ | phr. | AI 助手 | AI 读 A-I 两个字母。泛指 ChatGPT、Claude、Copilot 这类工具。也说 AI coding assistant / AI tools。 | I use an AI assistant for boilerplate, but I write the core logic myself. | 样板代码我交给 AI 助手，核心逻辑还是自己写。
+w: prompt | /prɑːmpt/ | n. / v. | 提示词；给 AI 下指令 | write a prompt、a clear prompt、prompt engineering。动词：I prompted it to use viem instead of ethers. | Your prompt is too vague. Tell it which framework and which test style to use. | 你的提示词太笼统了，要告诉它用哪个框架、什么测试风格。
+w: generate | /ˈdʒenəreɪt/ | v. | 生成 | generate code / tests / docs。注意别直接复制粘贴：Generated code still needs review. | I generated the test cases with AI and then fixed the edge cases by hand. | 我用 AI 生成了测试用例，再手动修了边界情况。
+w: code generation | /ˈkoʊd dʒenəˌreɪʃn/ | phr. | 代码生成 | 简称 codegen。注意它也指传统工具根据 schema 自动生成代码（如从 ABI 生成 TypeScript 类型），不一定是 AI。 | Code generation works much better when the model can see your existing patterns. | 模型能看到你已有的代码风格时，代码生成的效果要好得多。
+w: autocomplete | /ˌɔːtoʊkəmˈpliːt/ | n. / v. | 自动补全 | 编辑器里一边打字一边给出建议的功能。动词：It autocompleted the whole function. 也说 tab completion。 | The autocomplete suggested the wrong import, and I didn't notice. | 自动补全给了一个错误的 import，我没注意到。
+w: agent | /ˈeɪdʒənt/ | n. | 智能体；AI 代理 | 指能自己读文件、改代码、跑命令的 AI，如 coding agent。和只会聊天回答的 assistant 不同，agent 会「动手」。 | I gave the agent a small task: update all the imports and run the tests. | 我给智能体派了个小任务：更新所有 import，然后跑测试。
+w: automate | /ˈɔːtəmeɪt/ | v. | 使自动化 | automate the release / boring tasks。名词 automation。常说 If you do it twice, automate it. | We automated the changelog, so nobody writes it by hand anymore. | 我们把更新日志自动化了，再也没人手写了。
+w: productivity | /ˌproʊdʌkˈtɪvəti/ | n. | 生产力；效率 | 重音在 TIV。常说 boost productivity、a productivity tool。形容词 productive：I had a productive day. | AI tools boosted my productivity, especially for tests and docs. | AI 工具提高了我的效率，特别是写测试和文档的时候。
+
+=GROUP 🐞 | 调试与测试 | AI 的局限：幻觉和核实
+tip: AI 最大的坑是 hallucinate（一本正经地编造），比如编出一个不存在的 API 方法或 npm 包。所以合并前一定要 verify：查官方文档、跑测试、看真实返回值。
+tip: context window 满了，模型就会「忘事」。经验是只给它需要的文件，大任务拆成小任务。
+w: LLM | /ˌel el ˈem/ | abbr. | 大语言模型 | Large Language Model 的缩写，读 L-L-M。日常聊天里大家更常直接说 the model 或 AI。 | The LLM is good at boilerplate, but it struggles with our custom contracts. | 大模型写样板代码很在行，但碰到我们的定制合约就不太行。
+w: hallucinate | /həˈluːsɪneɪt/ | v. | （AI）产生幻觉；凭空编造 | 原意「产生幻觉」，现在专指 AI 编造不存在的东西。名词 hallucination。重音在 LU。 | The model hallucinated a function that doesn't exist in viem. | 模型凭空编了一个 viem 里根本不存在的函数。
+w: context window | /ˈkɑːntekst ˌwɪndoʊ/ | phr. | 上下文窗口 | 模型一次能「看到」的内容上限，按 token 计算。常说 It doesn't fit in the context window. / a large context window。 | The repo is too big for the context window, so only give it the relevant files. | 整个仓库太大，塞不进上下文窗口，所以只给它相关的文件。
+w: verify | /ˈverɪfaɪ/ | v. | 核实；验证 | 比 check 更正式、更严谨。verify against the docs / the spec。名词 verification；合约领域常见 verify the contract on Etherscan（上传源码验证）。 | Always verify AI-generated code against the official docs. | AI 生成的代码一定要对照官方文档核实。
+
+=GROUP 🌐 | Web3 社区与行业 | 参与开源
+tip: 给开源项目提 PR 前，先读 CONTRIBUTING.md，找带 good first issue 标签的问题。提交时礼貌、简短：Happy to make any changes. 维护者都是挤时间在做，不要催。
+tip: 拼写：美式英语 license 名词动词同形；英式名词写 licence。常见许可证 MIT、Apache 2.0（宽松），GPL（要求衍生作品也开源）。
+w: open source | /ˌoʊpən ˈsɔːrs/ | phr. | 开源 | 名词：contribute to open source。放在名词前常写连字符 open-source project。动词：We open-sourced the SDK. Web3 项目大多默认开源。 | Most of our tools are open source, so you can read the code yourself. | 我们大部分工具都是开源的，你可以自己读代码。
+w: license | /ˈlaɪsns/ | n. | 许可证；授权协议 | under the MIT license（在 MIT 许可证下）。复制别人的代码前先看 license，GPL 代码不能随便放进 MIT 项目。 | This library is under the MIT license, so we can use it in our product. | 这个库用的是 MIT 许可证，所以我们可以在产品里用。
+w: contribute | /kənˈtrɪbjuːt/ | v. | 贡献；参与 | contribute to a project（介词 to）。重音在第二个音节：con-TRI-bute。 | I want to contribute to an open source project to improve my English and my resume. | 我想参与开源项目，提升英语也给简历加分。
+w: contributor | /kənˈtrɪbjətər/ | n. | 贡献者 | first-time contributor 首次贡献者；core contributor 核心贡献者。在 GitHub 上提过被合并的 PR，就算 contributor。 | We had twelve new contributors this month. Welcome, everyone! | 这个月我们有十二位新贡献者，欢迎大家！
+w: maintainer | /meɪnˈteɪnər/ | n. | 维护者 | 负责评审和合并 PR、发版本、管理 issue 的人。常说 ping a maintainer、the maintainers are busy。 | The maintainer asked me to add tests before she merges my PR. | 维护者让我先补上测试，她再合并我的 PR。
+
+=DIALOGUE
+#60 第一个开源 PR | 中国开发者 Hao 给开源 TypeScript 库 ChainKit 提了第一个 PR。维护者 Zara 约他通个电话：PR 里有一个 AI 编出来的方法。
+@ Zara, Hao
+A: Hi Hao, thanks for jumping on a call. And thanks for your first PR to ChainKit! | 嗨 Hao，谢谢你抽空通话，也谢谢你给 ChainKit 提的第一个 PR！
+B: Thanks for having me. I've used this library for a year, so I really wanted to {give back}. | 谢谢邀请。这个库我用了一年了，所以很想回馈一下。
+A: We love new contributors. So, {quick question}. Did you use an AI assistant for some of it? | 我们很欢迎新贡献者。问个问题：PR 里有一部分是用 AI 助手写的吗？
+B: Yeah, {I'll be upfront}. I used one for the tests and some of the docs. | 是的，我直说吧。测试和一部分文档是用 AI 写的。
+A: That's totally fine. Most of us do. But one function calls "eth_getGasPriceV2." | 完全没问题，我们大多数人都在用。不过有个函数调用了 eth_getGasPriceV2。
+B: Oh no. That's not a real RPC method? | 糟了，那不是真实存在的 RPC 方法吗？
+A: Nope. The model hallucinated it. It looks real, but it doesn't exist. | 不是。那是模型编出来的，看着像真的，其实不存在。
+B: {That's embarrassing}. I trusted the autocomplete too much. | 太丢人了。我太相信自动补全了。
+A: {Happens to everyone}. That's why we ask people to verify every method against the spec. | 谁都遇到过。所以我们要求每个方法都对照规范核实一遍。
+~ 怎么用好 AI
+B: Got it. Do you use AI a lot as a maintainer? | 明白了。你作为维护者，平时 AI 用得多吗？
+A: Every day. I use a coding agent to sort issues and automate boring stuff, like changelogs. | 每天都用。我用编程智能体整理 issue，把更新日志这种无聊的事自动化。
+B: Does it really help your productivity? | 它真的能提高你的效率吗？
+A: For sure. Maybe thirty percent. But I always review the output myself. | 当然，大概提高三成。但输出我都会自己再看一遍。
+B: My problem is that the LLM forgets things in big files. | 我的问题是，文件一大，大模型就开始忘事。
+A: Yeah, that's the context window. Only give it the files it needs, and write a clear prompt. | 对，那是上下文窗口的限制。只给它需要的文件，再把提示词写清楚。
+B: Like, "Use viem, follow our test style, and don't add new dependencies"? | 比如「用 viem，按我们的测试风格写，不要加新依赖」？
+A: Exactly. Code generation works way better with rules like that. | 没错。有这种规则，代码生成的效果会好很多。
+~ 开源的规矩
+B: One more question. Is it okay to generate the docs with AI too? | 还有个问题。文档也用 AI 生成可以吗？
+A: Sure, just read them before you push. And one important thing: our license is MIT. | 可以，提交前自己读一遍就行。还有一件重要的事：我们的许可证是 MIT。
+B: So I can't copy code from GPL projects into it, right? | 所以我不能把 GPL 项目的代码复制进来，对吧？
+A: Right. That's {a big one} in open source. If you're not sure, ask in the PR. | 对。这在开源圈是大事。不确定的话就在 PR 里问。
+B: Okay. I'll fix the method and push an update tonight. | 好的。我今晚修好这个方法，再推一次更新。
+A: Great. Then I'm happy to merge. And if you want to contribute more, check the "good first issue" label. | 好。到时我就合并。如果你还想多做贡献，可以看看带「good first issue」标签的问题。
+B: I will. Thanks, Zara. This was really helpful. | 一定。谢谢 Zara，收获很大。
+* I'll be upfront: I used AI for ... | 我直说吧：……是用 AI 写的 | I'll be upfront: I used AI for the first draft of the tests. | 我直说吧：测试的初稿是用 AI 写的。
+* The model hallucinated ... | 模型编造了…… | The model hallucinated a config option that doesn't exist. | 模型编了一个根本不存在的配置项。
+* Always verify ... against ... | ……一定要对照……核实 | Always verify the contract address against the official docs. | 合约地址一定要对照官方文档核实。
+* I want to contribute to ... | 我想为……做贡献 | I want to contribute to the docs first, then maybe some code. | 我想先给文档做贡献，然后也许再贡献一些代码。
+* Happy to make any changes. | 有需要改的地方我都乐意改（PR 描述常用结尾） | Thanks for the review! Happy to make any changes. | 谢谢评审！有需要改的地方我都乐意改。
+! 第一次给开源项目提 PR，描述可以这样写：Hi maintainers! This is my first contribution to the project. This PR adds gas estimation for Base. I'll be upfront: I used an AI assistant to generate the first draft of the tests, and I verified every method against the spec. All tests pass locally. I've read the license and the contributing guide. Happy to make any changes. Thanks for your time!
