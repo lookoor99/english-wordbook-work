@@ -1,0 +1,71 @@
+=UNIT 55 | 把代码念出来：符号的读法
+
+=GROUP 🧑‍💻 | 编码与工具 | 括号家族：圆括号、方括号、花括号、尖括号
+tip: 念括号的固定说法是 open ... / close ...：open paren, close paren；open bracket, close bracket；open curly, close curly。母语者说 paren 比 parenthesis 多得多。
+tip: 美国程序员说 bracket，默认指方括号 [ ]；圆括号叫 parentheses / parens；花括号叫 curly braces / curlies；尖括号叫 angle brackets。念 foo() 时，很多人直接说 foo, open close paren，或者干脆说 call foo。
+fam: parenthesis（单数）→ parentheses（复数）→ parens（口语）；bracket → square bracket / angle bracket
+w: parentheses | /pəˈrenθəsiːz/ | n. | 圆括号 ( ) | 复数，单数是 parenthesis（只指一个括号）。口语简称 parens：open paren, close paren。wrap something in parentheses 用括号括起来。 | Wrap the whole condition in parentheses, then add the not operator in front. | 把整个条件用圆括号括起来，然后在前面加上取反运算符。
+w: square bracket | /ˌskwer ˈbrækɪt/ | phr. | 方括号 [ ] | 口语里常只说 bracket：items, open bracket, zero, close bracket。数组和下标都用它。 | So that's items, open square bracket, i, close square bracket. | 也就是 items，左方括号，i，右方括号。
+w: curly brace | /ˌkɜːrli ˈbreɪs/ | phr. | 花括号 { } | 口语简称 curly：open curly, close curly。也有人叫 curly bracket。代码块、对象、解构都用它。 | You have an extra closing curly brace at the end of the file. | 你在文件末尾多了一个右花括号。
+w: angle bracket | /ˈæŋɡl ˌbrækɪt/ | phr. | 尖括号 < > | 写泛型时用：Promise<User> 一般直接念 Promise of User。单独作比较运算符时念 less than / greater than。HTML 标签也是尖括号。 | In TypeScript, the generic type goes inside angle brackets. | 在 TypeScript 里，泛型类型写在尖括号里面。
+
+=GROUP 🧑‍💻 | 编码与工具 | 标点和引号：分号、冒号、引号、点、横线、下划线
+tip: 念文件名和网址时，. 一律读 dot：config dot ts、dot env、example dot com、localhost colon three thousand。
+tip: 命令行参数 --force 念 dash dash force（或 double dash force）；-b 念 dash b。变量名里的 _ 念 underscore，所以 MAX_RETRIES 念 max underscore retries，也可以直接说 all caps, with an underscore。
+w: semicolon | /ˈsemikoʊlən/ | n. | 分号 ; | 重音在前：SEMI-colon。前端团队常争论要不要写分号：We use Prettier with no semicolons. | Our Prettier config removes semicolons, so don't add them by hand. | 我们的 Prettier 配置会去掉分号，所以别手动加。
+w: colon | /ˈkoʊlən/ | n. | 冒号 : | 对象里 key colon value；端口号 localhost colon 3000；TypeScript 类型标注 name colon string。 | Open localhost colon 3000 in your browser. | 在浏览器里打开 localhost:3000。
+w: double quote | /ˌdʌbl ˈkwoʊt/ | phr. | 双引号 " | 单引号叫 single quote。念字符串时常说 in quotes：the string "fast" 念 fast, in double quotes。JSON 只能用双引号。 | Our lint rules use single quotes, but JSON keys always need double quotes. | 我们的 lint 规则用单引号，但 JSON 的 key 必须用双引号。
+w: backtick | /ˈbæktɪk/ | n. | 反引号 ` | 键盘左上角、数字 1 左边那个。JS 模板字符串（template literal）用它；Markdown 里用它把代码标成代码格式。 | Wrap the function name in backticks in your PR description, so it shows up as code. | 在 PR 描述里用反引号把函数名括起来，这样会显示成代码格式。
+w: dot | /dɑːt/ | n. | 点 . | 文件名、网址、属性访问都读 dot：user dot name、dot env。不要读成 point（point 只用于小数：three point five）。 | Rename the file to dot env dot local and restart the server. | 把文件改名为 .env.local，然后重启服务。
+w: dash | /dæʃ/ | n. | 短横线 - | 命令行参数、分支名、kebab-case 都读 dash：fix dash login。用在数学里读 minus；严格说中间的连字符叫 hyphen，但程序员口语一律说 dash。 | Just run git push, dash dash force with lease. | 直接运行 git push --force-with-lease。
+w: underscore | /ˈʌndərskɔːr/ | n. | 下划线 _ | 常见于 snake_case 和环境变量。Python 的 __init__ 口语叫 dunder init（double underscore 的简称）。 | Env variables are all caps with underscores, like DATABASE_URL. | 环境变量都是全大写加下划线，比如 DATABASE_URL。
+
+=GROUP 🧑‍💻 | 编码与工具 | 斜杠、运算符和其他符号
+tip: = 读 equals，== 读 double equals，=== 读 triple equals，!== 读 not triple equals 或 bang equals equals（! 读 bang 或 not）。=> 读 arrow（箭头函数 arrow function），也有人叫 fat arrow。
+tip: && 读 and and 或 double ampersand；两个竖线读 or or 或 double pipe。* 在 import 和文件匹配里一般读 star：star dot js、import star as utils。
+w: slash | /slæʃ/ | n. | 斜杠 / | 也叫 forward slash。网址：slash api slash users。// 注释读 double slash。注意别和 backslash 搞混。 | The endpoint is slash api slash v2 slash orders. | 接口地址是 /api/v2/orders。
+w: backslash | /ˈbækslæʃ/ | n. | 反斜杠 \ | Windows 路径和转义字符用它：\n 读 backslash n（换行）。键盘上在回车键附近。 | In the regex, you need a backslash before the dot. | 在正则表达式里，点前面要加一个反斜杠。
+w: asterisk | /ˈæstərɪsk/ | n. | 星号 * | 常见读错成 asterix，注意结尾是 -risk。程序员口语多说 star：star dot log、import star as。表单里的星号表示必填。 | The asterisk next to the field means it's required. | 字段旁边的星号表示必填。
+w: ampersand | /ˈæmpərsænd/ | n. | & 符号 | 网址参数之间用它连接；&& 读 double ampersand 或 and and；单个 & 在 shell 里表示后台运行。 | In the URL, separate each parameter with an ampersand. | 在网址里，每个参数之间用 & 隔开。
+w: pipe | /paɪp/ | n. / v. | 竖线；管道（把输出传给下一个命令） | 键盘上在反斜杠上面，按 Shift 输入。shell 里用来连接两个命令；TypeScript 联合类型里读 or（string or null）。也能当动词：pipe the output to grep。 | Pipe the logs to grep, so we only see the errors. | 把日志通过管道传给 grep，这样只看报错。
+w: equals sign | /ˈiːkwəlz saɪn/ | phr. | 等号 = | 一个 = 是赋值，读 equals；两个读 double equals；三个读 triple equals。代码评审常见：You only have one equals sign, so it's assigning, not comparing. | You've got one equals sign there, so it's assigning, not comparing. | 你这里只写了一个等号，所以是赋值，不是比较。
+w: tilde | /ˈtɪldə/ | n. | 波浪号 ~ | 读 TIL-duh。在 shell 里表示用户主目录：tilde slash projects；package.json 里 ~1.2.0 表示只自动升级补丁版本。 | The tilde means your home folder, so the path is tilde slash projects. | 波浪号代表你的用户主目录，所以路径是 ~/projects。
+
+=DIALOGUE
+#55 你打字，我来念 | 远程结对时，Daniel 的电脑突然没电了。只能由刚入职的中国开发者 Mei 共享屏幕打字，Daniel 把命令和代码一个符号一个符号念给她听。
+@ Daniel, Mei
+A: Okay, my laptop just died, so you type and I'll {read it out}. Ready? | 好，我电脑刚没电了，所以你来打，我念给你听。准备好了吗？
+B: Ready. {Go easy on me}. I still mix up the symbol names. | 好了。手下留情啊，我还老是把符号名字搞混。
+A: {No worries}. Open the terminal. Type cd, space, tilde, slash, projects. | 没事。打开终端，输入 cd，空格，波浪号，斜杠，projects。
+B: Tilde is the wavy one, right? Top left of the keyboard? | 波浪号是那个弯弯的，对吧？键盘左上角那个？
+A: Yep. Now: git checkout, dash b, fix dash fee dash display. | 对。然后输入 git checkout，-b，fix-fee-display。
+B: Done. What's next? | 好了。接下来呢？
+A: Let's check the logs. Cat error dot log, space, pipe, space, grep timeout. | 我们看看日志。cat error.log，空格，竖线，空格，grep timeout。
+B: Wait, pipe is the vertical line? Above the backslash? | 等等，pipe 就是那个竖线？在反斜杠上面那个？
+A: {That's the one}. Shift plus backslash. | 就是它。Shift 加反斜杠。
+~ 改 TypeScript
+B: Okay, the logs look fine. What's next? | 好，日志看起来没问题。接下来呢？
+A: Open fees dot ts and go to line eighteen. | 打开 fees.ts，跳到第十八行。
+B: Got it. Wow, so many parentheses here. | 好了。哇，这里好多圆括号。
+A: Ha, yeah. Read me the return line. | 哈，是啊。把 return 那一行念给我听。
+B: Return, double quote, Fee, colon, dollar sign, curly brace, fee, close curly, double quote, semicolon. | return，双引号，Fee，冒号，美元符号，花括号，fee，右花括号，双引号，分号。
+A: {There's your bug}. With double quotes, the dollar sign part is just plain text. | 这就是 bug 所在。用双引号的话，美元符号那部分只是普通文本。
+B: Oh, so I need a backtick on both ends. It's a template literal! | 哦，所以两头要改成反引号，这是模板字符串！
+A: Exactly. Now line twenty-five. After "items", add square bracket, zero, close bracket. | 对。然后第二十五行，在 items 后面加左方括号，0，右方括号。
+B: Done. And this if statement has one equals sign. Is that right? | 好了。还有这个 if 里只有一个等号，这样对吗？
+A: Nope. Make it triple equals. Three equals signs. | 不对。改成三个等号。
+~ 最后几处
+B: Done. Anything else? | 改好了。还有吗？
+A: Yes, the import at the top. It says import, asterisk, as utils. | 有，最上面的 import。现在写的是 import * as utils。
+B: Should I keep the asterisk? | 星号要保留吗？
+A: No, just import formatGwei, in curly braces. It's clearer. Then make getFee generic: angle bracket, T, close angle bracket, right before the parentheses. | 不用，用花括号只引入 formatGwei，更清楚。然后把 getFee 改成泛型：尖括号，T，右尖括号，放在圆括号前面。
+B: Done. And this if says isReady, double ampersand, hasGas. Keep it? | 好了。还有这个 if 写的是 isReady && hasGas，保留吗？
+A: Keep it. Last thing: set MAX underscore RETRIES to three in the env file. | 保留。最后一件事：在 env 文件里把 MAX_RETRIES 设成 3。
+B: Saved! That was {quite a workout}. | 保存了！真是一场高强度训练。
+A: Ha, {you nailed it}. Next time, you read it to me. | 哈，你完全搞定了。下次换你念给我听。
+* Go to line ..., right after ... | 跳到第……行，紧跟在……后面 | Go to line 30, right after the closing curly brace. | 跳到第 30 行，就在右花括号后面。
+* Change the ... to a ... | 把……改成…… | Change the double quotes to backticks. | 把双引号改成反引号。
+* Is that a ... or a ...? | 那是……还是……？ | Is that a slash or a backslash? | 那是斜杠还是反斜杠？
+* It's all caps, with underscores. | 全大写，用下划线连接 | The variable is API_KEY. It's all caps, with an underscore. | 变量是 API_KEY，全大写，中间用下划线。
+* Open ..., ..., close ... | 左……，……，右……（念括号的套路） | Open paren, user ID, close paren. | 左括号，user ID，右括号。
+! 符号速查表，结对时随口就能念：( ) parentheses, open paren / close paren。[ ] square bracket。花括号 curly brace, open curly / close curly。< > angle bracket。; semicolon。: colon。" double quote。` backtick。. dot。- dash。_ underscore。/ slash。\ backslash。* asterisk, 口语说 star。& ampersand。竖线 pipe。= equals sign，== double equals，=== triple equals，=> arrow。~ tilde。! bang。# hash。@ at。
