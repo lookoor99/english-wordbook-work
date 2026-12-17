@@ -1,0 +1,68 @@
+=UNIT 22 | 原因和结果
+
+=GROUP 🔗 | 逻辑与连接 | 说原因：为什么会这样
+tip: because 后面接一句话（because the API is slow），because of / due to 后面接名词（because of the slow API）。中国人最常见的错误：because of the API is slow ✗。
+tip: 说原因别一直用 because。换着用：It's because of... / It's due to... / The reason is that... / Since..., ... 听起来就自然多了。
+fam: cause → root cause；reason → the reason why / the reason for
+w: cause | /kɔːz/ | n. / v. | 原因；导致 | 排查问题最常用：What caused the outage?（是什么导致了宕机？）找到根因叫 find the root cause。别说 What's the reason caused...（中式）。 | We still don't know what caused the spike in failed payments. | 我们还不知道失败支付突然变多是什么原因导致的。
+w: reason | /ˈriːzn/ | n. | 理由；原因 | the reason for + 名词，the reason why + 句子。正式写作里用 The reason is that...，比 The reason is because... 更规范。 | The reason for the delay is that the API docs were out of date. | 延期的原因是 API 文档过时了。
+w: because of | /bɪˈkʌz əv/ | phr. | 因为（后接名词） | 后面只能接名词或名词短语，不能接完整句子。口语里比 due to 常用得多。 | The build failed because of a missing environment variable. | 构建失败是因为少了一个环境变量。
+w: due to | /ˈduː tuː/ | phr. | 由于 | 比 because of 正式，邮件、事故报告、公告里很常见：The release is delayed due to...。也常放在 be 后面：The delay is due to... | The release is delayed due to a security issue we found yesterday. | 由于昨天发现了一个安全问题，发布推迟了。
+w: since | /sɪns/ | conj. | 既然；因为 | 表示双方都知道的原因，常放句首：Since you're already here, ...。注意 since 还有「自从」的意思，看上下文区分。 | Since the fix is small, let's ship it today. | 既然改动很小，那今天就上线吧。
+
+=GROUP 🐞 | 调试与测试 | 排查：跟什么有关、影响了什么
+tip: affect 是动词，effect 是名词，母语者也经常写错。记法：A 是 Action（动作，动词），E 是 End result（结果，名词）。
+tip: 排查问题的三连问：Is it related to the last deploy? Who does it affect? What's the impact? 站会和事故复盘都能用。
+fam: affect（v.）↔ effect（n.）；impact（n. / v.）；depend → dependency → dependent
+w: factor | /ˈfæktər/ | n. | 因素 | 常说 a big factor / a major factor / one of the factors。做决策和复盘时高频。 | Gas fees were a big factor in our decision to move to an L2. | Gas 费是我们决定迁到 L2 的一个重要因素。
+w: related to | /rɪˈleɪtɪd tuː/ | phr. | 和……有关 | 常用 be related to。问 bug 原因时非常好用：Is this related to...?；不确定时说 It might be related to... | Is this bug related to the change we made on Friday? | 这个 bug 跟我们周五改的东西有关吗？
+w: depend on | /dɪˈpend ɑːn/ | phr. | 取决于；依赖 | 主语是第三人称记得加 s：It depends on...。代码里「依赖某个库」也用 depend on，名词是 dependency。 | The timeline depends on how fast the auditors get back to us. | 时间线取决于审计方多快给我们回复。
+w: impact | /ˈɪmpækt/ | n. / v. | 影响；冲击 | 多指大的、可以量化的影响：have a big impact on...。美式职场也常当动词：This will impact our launch。名词重音在前：IM-pact。 | The outage had a big impact on our weekend sales. | 这次宕机对我们周末的销售影响很大。
+w: affect | /əˈfekt/ | v. | 影响 | 动词，直接加宾语：affect users，不说 affect to users。最常见的问法：Does this affect...? / Who does this affect? | Does this change affect mobile users? | 这个改动会影响移动端用户吗？
+
+=GROUP 🔗 | 逻辑与连接 | 说结果：所以怎么样了
+tip: 口语里说「所以」，90% 用 so 就够了。写邮件或文档想正式一点，再用 As a result, ... 或 Therefore, ...，后面都加逗号。
+tip: lead to 的过去式是 led to（读 /led/），不是 leaded。
+fam: result → as a result → result in；consequence → consequently
+w: result | /rɪˈzʌlt/ | n. | 结果；成果 | 表示数据、测试结果时常用复数 results：test results / A/B test results。result in 表示「导致」。 | The results from the A/B test look really promising. | A/B 测试的结果看起来很有希望。
+w: effect | /ɪˈfekt/ | n. | 效果；作用 | have an effect on...；改代码带来的意外影响叫 side effect（副作用），code review 里很常见。 | Caching had almost no effect on the page load time. | 加缓存对页面加载时间几乎没什么效果。
+w: lead to | /ˈliːd tuː/ | phr. | 导致；引起 | 常和不好的结果连用：lead to bugs / lead to downtime。过去式 led to。 | Skipping code review can lead to bugs in production. | 跳过代码审查可能会导致线上 bug。
+w: therefore | /ˈðerfɔːr/ | adv. | 因此 | 书面语，邮件、文档、提案里用；口语里说 so 就行，会上说 therefore 会显得有点像念稿。 | The contract is not upgradeable. Therefore, we can't change the fee logic. | 这个合约不可升级。因此，我们没法改手续费的逻辑。
+w: as a result | /æz ə rɪˈzʌlt/ | phr. | 结果；因此 | 放句首加逗号，讲「先发生了 A，所以出现了 B」。比 therefore 口语一点，事故说明里特别常用。 | The RPC provider was down for an hour. As a result, some users saw a zero balance. | RPC 服务商挂了一个小时，结果有些用户看到的余额是零。
+w: consequence | /ˈkɑːnsəkwens/ | n. | 后果 | 多指不好的后果。unintended consequences 意料之外的后果；What are the consequences if...? 用来评估风险。 | What are the consequences if we skip the database migration? | 如果我们跳过数据库迁移，会有什么后果？
+
+=DIALOGUE
+#22 注册量为什么掉了 | 产品经理 Priya 发现上周注册量掉了 30%，拉着后端工程师 Daniel 一起查原因，再准备怎么跟创始人汇报。
+@ Priya, Daniel
+A: Hey Daniel, {got a minute}? Sign-ups dropped almost 30% last week. | 嘿 Daniel，有空吗？上周注册量掉了将近 30%。
+B: Yeah, I saw the dashboard. Do we know the {cause} yet? | 嗯，我看到看板了。原因查到了吗？
+A: Not yet. That's why I'm pinging you. Could it be {related to} the new login page? | 还没。所以才来找你。会不会跟新的登录页有关？
+B: Maybe. We shipped it on Monday, and the drop started the same day. | 有可能。我们周一上线的，下滑也是同一天开始的。
+A: Hmm. But it could also be {because of} the holiday in the US. | 嗯。不过也可能是因为美国那边放假。
+B: True. Traffic always goes down then. So there's probably more than one {factor}. | 对。那时候流量总会降。所以可能不止一个因素。
+~ 一起查原因
+B: Okay, I checked the logs. A lot of users got stuck on the email step. | 好，我查了日志。很多用户卡在邮箱那一步。
+A: Stuck how? | 怎么卡住的？
+B: The verification email took up to ten minutes, {due to} a rate limit on our email provider. | 由于邮件服务商有限流，验证邮件最长要十分钟才到。
+A: Oh no. Nobody waits ten minutes for an email. | 完了。没人会为一封邮件等十分钟的。
+B: Exactly. {As a result}, many of them just left. That's the main {reason}, I think. | 对。结果很多人就直接走了。我觉得这是主要原因。
+A: Does it {affect} everyone, or only new users? | 是影响所有人，还是只影响新用户？
+B: Only new sign-ups. Existing users log in with their wallet, so they're fine. | 只影响新注册的。老用户用钱包登录，所以没事。
+A: Okay. How fast can we fix it? | 好。多快能修好？
+B: It {depends on} the provider. If they raise our limit today, it's basically a one-line change. | 看服务商。如果他们今天给我们提额度，基本上就改一行配置。
+~ 怎么跟创始人汇报
+A: {Got it}. I need to explain this to the founders. What's the {impact} in numbers? | 明白。我得跟创始人解释。影响用数字说是多少？
+B: Roughly 400 lost sign-ups. Not great, but {not the end of the world}. | 大概少了 400 个注册。不太好，但也不是天塌了。
+A: And the {consequences} if we don't fix it this week? | 那如果这周不修，后果是什么？
+B: It could {lead to} a lot of wasted ad money. We're paying for clicks that never turn into users. | 会导致很多广告费打水漂。我们花钱买的点击根本没变成用户。
+A: Ouch. {Good point}. I'll put that first in the update. | 哎哟。说得对。我会把这点放在汇报的最前面。
+B: Also, {since} the new login page isn't the problem, let's not roll it back. | 还有，既然新登录页不是问题所在，那就别回滚了。
+A: Agreed. I'll write: "Slow emails caused the drop. {Therefore}, we're upgrading our email plan." | 同意。我就写：「邮件太慢导致了下滑。因此，我们要升级邮件服务套餐。」
+B: Perfect. Let's check the {results} again on Friday and see the {effect}. | 完美。周五我们再看一下数据，看看效果。
+A: Deal. Thanks, Daniel. {You're a lifesaver}. | 一言为定。谢谢 Daniel，你真是救星。
+* The main reason is that ... | 主要原因是…… | The main reason is that the API key expired over the weekend. | 主要原因是 API key 周末过期了。
+* Could it be related to ...? | 会不会跟……有关？ | Could it be related to the cache change we made yesterday? | 会不会跟我们昨天改的缓存有关？
+* ... As a result, ... | ……结果…… | The RPC node went down. As a result, the app showed zero balances. | RPC 节点挂了，结果应用里余额都显示为零。
+* It depends on ... | 这取决于…… | It depends on how many users we need to migrate. | 这得看我们要迁移多少用户。
+* What's the impact on ...? | 对……有什么影响？ | What's the impact on users who already paid? | 对已经付过钱的用户有什么影响？
+! 问题汇报三段式（发生了什么 → 为什么 → 接下来）：Sign-ups dropped 30% last week. The main cause was slow verification emails, due to a rate limit. As a result, many new users left. It only affected new sign-ups, and it's not related to the new login page. Therefore, we're upgrading our email plan, and we'll check the results on Friday.
