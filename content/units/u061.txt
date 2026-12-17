@@ -1,0 +1,71 @@
+=UNIT 61 | 区块链基础概念
+
+=GROUP ⛓️ | 区块链基础 | 区块链是什么：块、节点、账本
+tip: 给别人解释区块链，一句话就够：It's a shared database that nobody owns, and nobody can secretly edit. 先别讲哈希和密码学。
+tip: block 是「一个块」，blockchain 是「整条链」。说「这笔交易在第几个块」用 in block 19,000,000，介词用 in。
+fam: block → blockchain → block explorer；centralized ↔ decentralized → decentralization
+w: blockchain | /ˈblɑːktʃeɪn/ | n. | 区块链 | 可数名词：a blockchain、public blockchains。口语里常直接说 the chain 或 on-chain。别说 the block chain 两个词。 | Our app stores payment records on a public blockchain. | 我们的应用把支付记录存在一条公链上。
+w: block | /blɑːk/ | n. | 区块 | 以太坊大约每 12 秒出一个块。常用搭配：the latest block、block number、block time、included in a block（被打包进块）。 | Your transaction was included in the latest block. | 你的交易已经被打包进最新的区块了。
+w: node | /noʊd/ | n. | 节点 | 指运行区块链软件、保存链上数据的电脑。run a node 运行节点；full node 全节点。开发时连的 RPC 背后也是节点。 | We run our own node so we don't depend on a third-party API. | 我们自己跑了一个节点，这样就不用依赖第三方 API。
+w: ledger | /ˈledʒər/ | n. | 账本 | 原意是会计里的总账。区块链常被称为 a public ledger / a distributed ledger。注意 Ledger 也是一个硬件钱包品牌。 | Every transfer is recorded on a public ledger that anyone can check. | 每一笔转账都记在一个任何人都能查的公开账本上。
+w: peer-to-peer | /ˌpɪr tə ˈpɪr/ | adj. | 点对点的 | 缩写 P2P。节点之间直接通信、没有中心服务器：a peer-to-peer network。也可以说 send money peer-to-peer（直接转给对方，不经过银行）。 | Nodes share new blocks over a peer-to-peer network. | 节点通过点对点网络互相同步新区块。
+w: decentralized | /diːˈsentrəlaɪzd/ | adj. | 去中心化的 | Web3 最常用的形容词之一；名词 decentralization。很多人会追问 How decentralized is it really?（真的有多去中心化？），回答别夸大。英式拼写 decentralised。 | It's decentralized, so there's no single server to shut down. | 它是去中心化的，所以没有哪一台服务器能被关掉让它停下来。
+w: centralized | /ˈsentrəlaɪzd/ | adj. | 中心化的 | 和 decentralized 对比着用：a centralized exchange（中心化交易所，如 Coinbase）、a centralized database。不一定是贬义，很多时候中心化更快更便宜。 | A centralized database is faster, but users have to trust the company. | 中心化数据库更快，但用户得信任这家公司。
+
+=GROUP ⛓️ | 区块链基础 | 谁来记账：共识机制
+tip: 2022 年 9 月以太坊完成 The Merge，从 proof of work 换成了 proof of stake。所以说以太坊时不要再提 miners（矿工），要说 validators（验证者）。比特币仍然是 PoW。
+tip: 面试常见问题：Can you explain the difference between proof of work and proof of stake? 回答思路：谁有权出块 + 作恶的代价是什么。
+fam: validate → validator → validation；mine → miner → mining；stake → staking
+w: consensus | /kənˈsensəs/ | n. | 共识 | 技术上指所有节点对「下一个块是什么」达成一致：consensus mechanism 共识机制。日常开会也常用：reach a consensus（达成一致）。重音在第二个音节。 | Proof of stake is the consensus mechanism Ethereum uses today. | 权益证明是以太坊现在使用的共识机制。
+w: validator | /ˈvælɪdeɪtər/ | n. | 验证者 | PoS 链上负责提议和验证区块的节点。以太坊上一个验证者需要质押 32 ETH，作恶会被 slashed（罚没部分质押）。 | We run two validators, so uptime really matters to us. | 我们跑了两个验证者节点，所以在线率对我们很重要。
+w: mining | /ˈmaɪnɪŋ/ | n. | 挖矿 | PoW 链（比如比特币）上用算力竞争出块的过程。miner 矿工，mining rig 矿机。说以太坊时别再用这个词，它 2022 年之后就没有挖矿了。 | Bitcoin mining uses a huge amount of electricity. | 比特币挖矿要消耗大量的电。
+w: proof of work | /ˌpruːf əv ˈwɜːrk/ | phr. | 工作量证明 | 缩写 PoW。靠算力竞争出块，作恶的代价是电费和硬件。常见搭配：a proof of work chain。 | Bitcoin still uses proof of work, and that probably won't change. | 比特币还在用工作量证明，而且大概率不会改。
+w: proof of stake | /ˌpruːf əv ˈsteɪk/ | phr. | 权益证明 | 缩写 PoS。验证者质押代币换取出块权，作恶会被罚没。比 PoW 省电约 99.9%。读缩写时说 P-O-S。 | Ethereum switched to proof of stake in 2022. | 以太坊在 2022 年切换到了权益证明。
+
+=GROUP ⛓️ | 区块链基础 | 区块链的特性和网络
+tip: immutable、permissionless、trustless 是 Web3 宣传里的三大关键词。跟客户讲时最好配一句大白话：nobody can change it / anyone can use it / you don't need to trust a middleman。
+tip: mainnet 和 testnet 一般不加冠词说 on mainnet / on testnet，也可以说 on Ethereum mainnet、on Sepolia。
+w: immutable | /ɪˈmjuːtəbl/ | adj. | 不可篡改的 | 数据一旦上链就改不了。对开发者的意思是：合约部署后代码不能改（除非用代理升级）。前端开发也熟悉这个词：immutable state。 | The contract is immutable, so we can't patch the bug in place. | 合约是不可修改的，所以我们没法直接在原地修这个 bug。
+w: permissionless | /pərˈmɪʃənləs/ | adj. | 无需许可的 | 任何人不用申请就能使用、部署、运行节点。反义：permissioned（许可链，比如企业联盟链）。 | It's permissionless, so anyone can deploy a contract without asking us. | 它是无需许可的，所以任何人都可以部署合约，不用问我们。
+w: trustless | /ˈtrʌstləs/ | adj. | 无需信任的 | 不是「不可信」！意思是你不用相信某个人或公司，只要相信代码和数学。母语者有时也觉得这个词容易误解，可以补一句 you don't have to trust anyone。 | The swap is trustless, so neither side has to trust the other. | 这次兑换是无需信任的，双方都不用相信对方。
+w: mainnet | /ˈmeɪnnet/ | n. | 主网 | 真实上线、用真钱的网络。常说 deploy to mainnet、go live on mainnet、mainnet launch。 | We're planning to deploy to mainnet next Tuesday. | 我们计划下周二部署到主网。
+w: testnet | /ˈtestnet/ | n. | 测试网 | 用免费测试币的网络，现在以太坊主要用 Sepolia（Goerli 已经废弃）。常说 test it on testnet first。 | Let's test everything on testnet first. The ETH there is free. | 我们先在测试网上把所有东西测一遍，那里的 ETH 是免费的。
+
+=DIALOGUE
+#61 入职第一周：区块链到底是什么 | Priya 刚从一家电商公司跳槽到 Web3 创业公司 Nova Labs 做后端，第一周她约了协议工程师 Marco 开个 Zoom，把区块链的基础概念捋一遍。
+@ Priya, Marco
+A: Hey Marco, thanks for {making time for this}. I have a lot of basic questions. Sorry in advance! | 嗨 Marco，谢谢你抽时间。我有一堆很基础的问题，先说声抱歉哈！
+B: Ha, {there's no such thing as a dumb question}. Where do you want to start? | 哈，没有什么问题是蠢问题。你想从哪儿开始？
+A: Okay, the big one. What actually is a blockchain? In plain English. | 好，先问最大的。区块链到底是什么？用大白话讲。
+B: Think of it as a shared database. Every record goes into a block, and each block points to the one before it. | 你可以把它理解成一个共享的数据库。每条记录都放进一个块里，每个块都指向前一个块。
+A: So it's literally a chain of blocks. {Makes sense}. Who stores this database? | 所以它真的就是一串块连起来。明白了。那谁来存这个数据库？
+B: Thousands of computers. Each one is a node, and every node keeps a copy of the ledger. | 成千上万台电脑。每一台是一个节点，每个节点都存着一份账本。
+A: So there's no main server? | 所以没有主服务器？
+B: Right. Nodes talk to each other peer-to-peer. That's why we say it's decentralized. | 对。节点之间点对点通信。这就是为什么我们说它是去中心化的。
+A: Okay. So the order database at my old job was centralized. One company, one server, one admin. | 好。那我上家公司的订单数据库就是中心化的。一个公司、一台服务器、一个管理员。
+B: Exactly. If that admin changes a row, you just have to trust them. | 没错。管理员改了一行数据，你也只能相信他。
+~ 谁说了算：共识机制
+A: But if thousands of nodes have copies, how do they agree on the next block? | 可是那么多节点都有副本，它们怎么对下一个块达成一致？
+B: Good question. That's consensus. Different chains use different rules for it. | 好问题。这就是共识。不同的链用不同的规则。
+A: Is that the mining thing? With all the GPUs? | 是那个挖矿的东西吗？用一堆显卡那种？
+B: That's proof of work. Bitcoin still uses it. Miners burn electricity to win the right to add a block. | 那是工作量证明，比特币还在用。矿工烧电来争夺出块的权利。
+A: And Ethereum? | 那以太坊呢？
+B: Ethereum moved to proof of stake in 2022. Now validators lock up 32 ETH instead of running mining rigs. | 以太坊 2022 年换成了权益证明。现在验证者质押 32 个 ETH，不用再开矿机了。
+A: What if a validator cheats? | 如果验证者作弊呢？
+B: They get slashed. They lose part of their stake, so they have {skin in the game}. | 会被罚没，丢掉一部分质押。所以他们是有切身利益的。
+~ 这些特性对开发意味着什么
+A: Got it. So once a block is final, nobody can edit it? | 懂了。所以一个块一旦确定了，就没人能改？
+B: Yep, it's immutable. {For better or worse}. A bug in a deployed contract stays there forever. | 对，不可篡改。这是好事也是坏事。部署了的合约里有 bug，就永远留在那儿了。
+A: That's a bit scary. What do people mean by permissionless? | 有点吓人。那大家说的 permissionless 是什么意思？
+B: Anyone can run a node or send a transaction. Nobody has to approve you. | 任何人都可以跑节点、发交易，不需要谁批准你。
+A: And trustless? It sounds kind of negative. | 那 trustless 呢？听起来有点负面。
+B: Ha, I know. It means you don't need to trust a person. You trust the code and the math. | 哈，我懂。它的意思是你不需要信任某个人，你信的是代码和数学。
+A: Last thing. Should I deploy my practice contracts to mainnet? | 最后一个问题。我的练习合约要部署到主网吗？
+B: {Please don't}! Use a testnet like Sepolia. The ETH there is free, so mistakes cost nothing. | 千万别！用 Sepolia 这种测试网。那里的 ETH 是免费的，犯错也不花钱。
+A: Good to know. This helped a lot. {I owe you a coffee}. | 了解了。帮了大忙，我欠你一杯咖啡。
+B: Anytime. Ping me in Slack if anything else comes up. | 随时。有别的问题就在 Slack 上找我。
+* Think of it as ... | 你可以把它理解成…… | Think of it as a Google Sheet that everyone can read but nobody can secretly edit. | 你可以把它理解成一个人人能看、但谁都没法偷偷改的 Google 表格。
+* That's why we say ... | 这就是为什么我们说…… | No single company runs it. That's why we say it's decentralized. | 没有哪家公司在运营它，这就是为什么我们说它是去中心化的。
+* What do people mean by ...? | 大家说的……到底是什么意思？ | What do people mean by "finality"? | 大家说的 finality 到底是什么意思？
+* So ..., right? / So there's no ...? | 所以……，对吧？（复述确认自己听懂了） | So the validator gets paid for checking blocks, right? | 所以验证者检查区块是有报酬的，对吧？
+! 背下这段 30 秒解释，客户或面试官问 What is a blockchain? 时直接用：A blockchain is a shared ledger. Every few seconds, new transactions go into a block. Thousands of nodes keep a copy and talk peer-to-peer, so it's decentralized, not centralized. They agree on each block through consensus: Bitcoin uses proof of work and mining, Ethereum uses proof of stake and validators. Once data is in, it's immutable. It's permissionless and trustless. And always test on testnet before mainnet!
