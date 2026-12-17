@@ -1,0 +1,67 @@
+=UNIT 51 | 写技术文档
+
+=GROUP 📝 | 邮件与写作 | 文档有哪几种：README、教程、FAQ
+tip: 「文档」统称 docs（口语）或 documentation（不可数）。说「写文档」用 write docs / write the documentation，不说 write a documentation。
+tip: 海外开源项目的文档结构很固定：README（门面）→ Getting Started（5 分钟跑起来）→ Tutorial（手把手做个东西）→ FAQ / Troubleshooting（常见问题）。照这个顺序写，读者最省心。
+fam: document → documentation → docs；walk through → walkthrough
+w: documentation | /ˌdɑːkjəmenˈteɪʃn/ | n. | 文档 | 不可数，不加 a，不加 s；口语里几乎都缩成 docs：Check the docs. / The docs are out of date. 「文档写得好」说 good docs / well-documented。 | Our documentation is the first thing new users see, so it has to be good. | 新用户第一眼看到的就是我们的文档，所以必须写好。
+w: README | /ˈriːd miː/ | n. | 项目说明文件（README） | 读作 read me。GitHub 仓库首页显示的就是它，所以等于项目的「门面」。常见说法：It's in the README. / Add a note to the README. | Can you add the new environment variables to the README? | 你能把新加的环境变量写进 README 吗？
+w: tutorial | /tuːˈtɔːriəl/ | n. | 教程 | 重音在第二个音节：tu-TOR-ial。和 guide 的区别：tutorial 是一步步带你做出一个东西，guide 更偏说明某个主题。follow a tutorial 跟着教程做。 | I followed the tutorial, but I got an error at step four. | 我跟着教程做，但第四步报错了。
+w: getting started | /ˌɡetɪŋ ˈstɑːrtɪd/ | phr. | 快速入门；上手指南 | 文档里最常见的标题，首字母常大写：the Getting Started guide / section。目标是让人 5 分钟内跑起来第一个例子。 | Our Getting Started guide should take five minutes, not an hour. | 我们的快速入门应该五分钟搞定，而不是一小时。
+w: FAQ | /ˌef eɪ ˈkjuː/ | abbr. | 常见问题 | Frequently Asked Questions 的缩写。多数人一个字母一个字母读 F-A-Q，也有人读成 /fæk/。复数 FAQs。 | This question comes up every week. Let's add it to the FAQ. | 这个问题每周都有人问，加到常见问题里吧。
+w: walkthrough | /ˈwɔːkθruː/ | n. | 逐步讲解；演示讲解 | 名词一个词；动词是 walk someone through（带某人过一遍）。常说 a video walkthrough、a code walkthrough。 | I recorded a quick walkthrough of the setup for the new hires. | 我给新同事录了一个配置环境的简短讲解视频。
+
+=GROUP 🧑‍💻 | 编码与工具 | 文档的结构：前置条件、安装、排错
+tip: 写安装文档的黄金顺序：Prerequisites（需要先装什么）→ Installation（怎么装）→ Usage（代码片段）→ Troubleshooting（出错怎么办）。
+tip: 代码里的注释只解释「为什么」（why），不要复述「做了什么」（what）。Explain the why, not the what. 是 Code Review 里的高频评论。
+w: prerequisite | /priːˈrekwəzɪt/ | n. | 前置条件；先决条件 | 文档标题常用复数 Prerequisites。口语里有人简称 prereqs。重音：pre-REQ-ui-site。 | The only prerequisite is Node 20 or later. | 唯一的前置条件是 Node 20 或更高版本。
+w: installation | /ˌɪnstəˈleɪʃn/ | n. | 安装 | 动词是 install。文档标题写 Installation；口语常说 the install：The install failed on Windows. | The installation takes about two minutes with pnpm. | 用 pnpm 安装大概两分钟。
+w: troubleshooting | /ˈtrʌblʃuːtɪŋ/ | n. | 故障排查 | 文档里常作为单独一节：a Troubleshooting section。动词 troubleshoot：Can you help me troubleshoot this? | I added a troubleshooting section for the five most common errors. | 我加了一节故障排查，覆盖最常见的五个错误。
+w: section | /ˈsekʃn/ | n. | （文档的）章节；部分 | in the ... section 在……那一节。比 part 更像文档用语：See the Configuration section below. | The answer is in the Configuration section of the docs. | 答案在文档的「配置」那一节里。
+w: code snippet | /ˈkoʊd ˌsnɪpɪt/ | phr. | 代码片段 | 指能直接复制的一小段代码；口语常只说 snippet：Can you paste a snippet? 提问时贴代码片段比截图好得多。 | Every step should have a code snippet that people can copy and paste. | 每一步都应该配一个可以直接复制粘贴的代码片段。
+w: inline comment | /ˌɪnlaɪn ˈkɑːment/ | phr. | 行内注释（代码注释） | 指写在代码里的注释；在 GitHub 上也指 PR 某一行上的评论（I left some inline comments on your PR）。 | I left a few inline comments to explain the retry logic. | 我加了几条行内注释来解释重试逻辑。
+w: diagram | /ˈdaɪəɡræm/ | n. | 示意图；图表 | 架构图 architecture diagram，时序图 sequence diagram，流程图 flowchart。常说 draw a diagram。 | A simple diagram of the payment flow would save us a lot of questions. | 画一张支付流程的简单示意图，能帮我们省掉很多问题。
+
+=GROUP 🙂 | 情绪与评价 | 评价文档：过时、最新、简洁
+tip: 指出文档过时，最自然的说法：The docs are outdated. / This page is out of date. 反过来：Let's keep the docs up to date.
+tip: up to date 放在名词前要加连字符：an up-to-date guide；放在 be 后面不加：The guide is up to date.
+w: outdated | /ˌaʊtˈdeɪtɪd/ | adj. | 过时的 | 和 out of date 意思一样，更书面一点。文档、依赖、截图都可以用：outdated dependencies、outdated screenshots。 | The screenshots in the tutorial are outdated. The UI changed last month. | 教程里的截图过时了，界面上个月就改了。
+w: up to date | /ˌʌp tə ˈdeɪt/ | phr. | 最新的；与时俱进的 | keep something up to date 保持更新；bring something up to date 把……更新到最新。也可以说人：Keep me up to date.（有进展告诉我） | Who is responsible for keeping the API docs up to date? | 谁负责让 API 文档保持最新？
+w: concise | /kənˈsaɪs/ | adj. | 简洁的 | 夸奖文档和 PR 描述的常用词：short and concise / clear and concise。比 short 更有「信息密度高、没废话」的意思。 | Your PR description is clear and concise. Love it. | 你的 PR 描述清楚又简洁，很喜欢。
+
+=DIALOGUE
+#51 文档大改造 | Nova Labs 下周要办黑客松，开发者 Hannah 发现很多人卡在 SDK 安装上，于是拉后端同事 Ravi 开个短会，一起整理文档。
+@ Hannah, Ravi
+A: Hey Ravi, {got a sec}? We need to talk about the SDK documentation. | 嘿 Ravi，有空吗？我们得聊聊 SDK 的文档。
+B: Uh-oh. That doesn't sound good. What happened? | 呃，听起来不太妙。怎么了？
+A: Three people in the hackathon Discord {got stuck on} the installation. Same error every time. | 黑客松 Discord 里有三个人卡在安装这一步，每次都是同一个错误。
+B: Let me guess. They're using Node 18? | 我猜猜，他们用的是 Node 18？
+A: Yep. The README still says Node 18 works, but we dropped it last month. It's totally outdated. | 对。README 里还写着支持 Node 18，可我们上个月就不支持了。完全过时了。
+B: {That's on me}. I changed the config and forgot to update the docs. | 这是我的锅。我改了配置，忘了更新文档。
+A: {No big deal}. But can you add a prerequisites list at the top? | 没事。不过你能在最上面加一个前置条件列表吗？
+B: Sure. Node 20 or later, pnpm, and a wallet with some testnet ETH. Anything else? | 好。Node 20 以上、pnpm，还有一个有测试网 ETH 的钱包。还有别的吗？
+A: An RPC URL. People always forget that one. | RPC 地址。大家总是忘这个。
+~ 重新组织文档
+B: Honestly, the README is way too long. Nobody reads a wall of text. | 说实话，README 太长了。没人会看一大坨文字。
+A: Agreed. Let's keep it concise and move the details into separate pages. | 同意。保持简洁，细节挪到单独的页面去。
+B: So the README just has a short Getting Started section? | 那 README 里就只放一个简短的快速入门？
+A: Exactly. Install, configure, send your first payment. Five minutes, {tops}. | 对。安装、配置、发出第一笔支付。最多五分钟。
+B: I'll add a code snippet for each step, so people can just copy and paste. | 我每一步都配一个代码片段，大家直接复制粘贴就行。
+A: Perfect. And can you draw a diagram of the payment flow? Wallet, SDK, contract, webhook. | 完美。你还能画一张支付流程图吗？钱包、SDK、合约、webhook。
+B: Sure. And what about the longer stuff? | 没问题。那长一点的内容呢？
+A: I'll write a full tutorial. Like, build a checkout page from scratch. | 我来写一个完整的教程，比如从零做一个结账页面。
+B: Nice. Should we also record a video walkthrough? | 不错。要不要再录一个视频讲解？
+A: Good idea. Ten minutes, max. I can do it on Thursday. | 好主意。最多十分钟，我周四可以录。
+~ 收尾和规矩
+B: What about the troubleshooting page? Half our Discord questions are the same five errors. | 那故障排查页面呢？Discord 里一半的问题都是那五个错误。
+A: Let's turn those into an FAQ. "Why does my transaction fail?" That kind of thing. | 把这些整理成常见问题吧。比如「为什么我的交易失败了？」这种。
+B: Got it. Oh, and the retry logic has zero comments. It's really hard to follow. | 明白。哦对了，重试逻辑一条注释都没有，很难看懂。
+A: Yeah, add a few inline comments there. Just explain the why, not the what. | 是的，那里加几条行内注释。只解释为什么，别复述代码在干什么。
+B: {Fair enough}. But how do we keep all this up to date next time? | 有道理。可下次怎么让这些文档保持最新呢？
+A: Simple. If your PR changes behavior, it updates the docs too. No docs, no merge. | 简单。如果你的 PR 改了行为，就要顺便更新文档。没文档，不合并。
+B: Ha, strict. But {I'm in}. I'll open a PR by tomorrow. | 哈，挺严格。不过我同意。我明天之前提 PR。
+* Can you add ... to the README? | 你能把……加到 README 里吗？ | Can you add the new API key setup to the README? | 你能把新的 API key 配置步骤加到 README 里吗？
+* The docs say ..., but actually ... | 文档上写的是……，但实际上…… | The docs say the limit is 100 requests, but actually it's 50. | 文档上写的限制是 100 次请求，但实际上是 50 次。
+* Let's keep it concise and move ... into ... | 我们保持简洁，把……挪到……里 | Let's keep it concise and move the edge cases into the FAQ. | 保持简洁吧，把边界情况挪到常见问题里。
+* If your PR changes ..., please update ... too. | 如果你的 PR 改了……，也请更新…… | If your PR changes the API, please update the docs too. | 如果你的 PR 改了 API，也请同步更新文档。
+! 一份好 README 的模板，写自己的开源项目照抄这个结构：One-line summary of what it does. Prerequisites: Node 20 or later. Installation: one command. Getting Started: a short code snippet that works. A simple diagram of how it works. Troubleshooting and FAQ for common errors. Then a link to the full tutorial and the video walkthrough. Keep it concise, and keep the documentation up to date. Outdated docs are worse than no docs.
