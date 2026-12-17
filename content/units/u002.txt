@@ -1,0 +1,71 @@
+=UNIT 2 | 时区与工作时间
+
+=GROUP 🗓️ | 时间与日程 | 时差：谁快谁慢
+tip: 说时差，比 The time difference is 8 hours 更清楚的说法是 Beijing is 8 hours ahead of London（北京比伦敦快 8 小时）。ahead = 钟表上更晚；behind = 钟表上更早。
+tip: 跨时区约时间，一定要说清楚是谁的时间：9 a.m. my time / your time / UTC。只说 9 a.m. 很容易约错。
+w: time zone | /ˈtaɪm zoʊn/ | phr. | 时区 | 两个词分开写。work across time zones 跨时区工作。问对方：What time zone are you in? | We work across five time zones, so most of our communication is async. | 我们跨五个时区工作，所以大部分沟通都是异步的。
+w: local time | /ˌloʊkl ˈtaɪm/ | phr. | 当地时间 | 写会议时间常加上：3 p.m. your local time。口语里更常说 my time / your time。 | The release is at 10 a.m. Berlin local time. | 发版时间是柏林当地时间上午 10 点。
+w: UTC | /ˌjuː tiː ˈsiː/ | abbr. | 协调世界时 | 远程团队和服务器日志的「公共时间」。中国是 UTC+8，读作 UTC plus eight。技术场景里比 GMT 常用。 | All the timestamps in our logs are in UTC. | 我们日志里的时间戳都是 UTC 时间。
+w: ahead of | /əˈhed əv/ | phr. | 比……（时间）快；领先于 | A is 8 hours ahead of B = A 那边钟表上已经多走了 8 小时。也常用于进度：ahead of schedule（比计划提前）。 | Shanghai is six hours ahead of Berlin in summer. | 夏天上海比柏林快六个小时。
+w: behind | /bɪˈhaɪnd/ | prep. / adv. | 比……（时间）慢；落后 | 和 ahead of 相反：New York is 12 hours behind Beijing in summer. 也常说进度落后：We're a bit behind this week. | San Francisco is 16 hours behind us, so their afternoon is our early morning. | 旧金山比我们慢 16 个小时，所以他们的下午是我们的大清早。
+w: overlap | /ˈoʊvərlæp/ | n. / v. | 重叠时间；重叠 | 远程团队高频词：两边都在线的时间。名词重音在前 O-ver-lap，动词重音在后 o-ver-LAP。 | We only have about two hours of overlap, so let's save them for meetings. | 我们只有两小时左右的重叠时间，就留着开会用吧。
+
+=GROUP 🏠 | 远程工作与生活 | 我的作息：什么时候在线
+tip: 进新团队，主动说清楚自己的作息：I usually work 10 to 7 my time. I'm a night owl, so late calls are fine. 对方会很感激。
+tip: available 是远程工作最常用的词之一：Are you available now? = 你现在方便吗？不要说 Do you have free time now?（太生硬）。
+w: working hours | /ˈwɜːrkɪŋ ˌaʊərz/ | phr. | 工作时间 | 也说 work hours。outside working hours 下班时间。Slack 资料里常写 Working hours: 10–7 (UTC+8)。 | My working hours are 10 a.m. to 7 p.m. China time. | 我的工作时间是北京时间上午 10 点到晚上 7 点。
+w: weekday | /ˈwiːkdeɪ/ | n. | 工作日 | 指周一到周五；on weekdays 在工作日。周末是 weekend。 | I'm online on weekdays, but I rarely check Slack on weekends. | 工作日我都在线，周末很少看 Slack。
+w: early | /ˈɜːrli/ | adj. / adv. | 早的；早 | 美式读 ER-lee。early bird 早起的人；an early call 很早的会。 | Sorry for the early call. I know it's 7 a.m. for you. | 抱歉会开得这么早，我知道你那边才早上 7 点。
+w: late | /leɪt/ | adj. / adv. | 晚的；晚 | It's late for me 我这边很晚了。别和 lately 搞混：lately 是「最近」。 | It's pretty late here, so I'll reply to the rest tomorrow. | 我这边挺晚了，剩下的明天再回你。
+w: night owl | /ˈnaɪt aʊl/ | phr. | 夜猫子 | 反义词 early bird（早起的人）。用来说明自己晚上状态好：I'm a night owl, so late calls don't bother me. | I'm a night owl, so a 10 p.m. call is no problem for me. | 我是夜猫子，晚上 10 点开会对我来说没问题。
+w: flexible | /ˈfleksəbl/ | adj. | 灵活的；可以调整的 | flexible hours 弹性工作时间。约时间时说 I'm flexible = 我时间都行，你来定。 | I'm flexible this week, so just pick a time that works for you. | 我这周时间都可以，你挑个方便的时间就行。
+w: available | /əˈveɪləbl/ | adj. | 有空的；能联系上的 | 比 free 更职场。Are you available for a quick call? 重音 a-VAIL-a-ble。 | Are you available for a quick call after lunch? | 午饭后你有空简单通个电话吗？
+w: offline | /ˌɔːfˈlaɪn/ | adj. / adv. | 下线的；不在线 | I'll be offline tomorrow 我明天不在线。注意 take it offline 是「这事会后单独聊」，不是下线。 | Heads-up: I'll be offline from 2 to 4 for a doctor's appointment. | 提前说一下：我 2 点到 4 点不在线，要去看医生。
+
+=GROUP 🗓️ | 时间与日程 | 日历和会议邀请
+tip: 海外团队基本靠共享日历约时间。别反复问 When are you free?，先看对方日历，再说 I sent you an invite for Tuesday. Let me know if it doesn't work.
+tip: invite 当名词（会议邀请）时重音在前：IN-vite；当动词（邀请）时重音在后：in-VITE。
+w: calendar | /ˈkælɪndər/ | n. | 日历 | 读 CAL-en-dar，重音在前。check my calendar 看下日历；block time on my calendar 在日历上占个时间。 | Feel free to grab any open slot on my calendar. | 我日历上空着的时间你随便挑。
+w: invite | /ˈɪnvaɪt/ | n. / v. | （会议）邀请；邀请 | 口语里 calendar invite 比 invitation 常用得多。send an invite / accept the invite。 | I just sent you a calendar invite for Thursday. | 我刚给你发了周四的会议邀请。
+w: schedule | /ˈskedʒuːl/ | n. / v. | 日程；安排 | 美式读 SKED-jool。动词：schedule a call 约个电话。My schedule is packed 我日程排满了。 | Let me check my schedule and get back to you. | 我看一下日程再回复你。
+w: convenient | /kənˈviːniənt/ | adj. | 方便的 | 主语是时间，不是人：Is 3 p.m. convenient for you? 不说 Are you convenient?（中式英语）。 | What time is convenient for you tomorrow? | 你明天什么时间方便？
+
+=DIALOGUE
+#2 定下跨时区的工作时间 | Mei 在深圳，刚加入一家总部在多伦多的 Web3 钱包公司。入职第二天，工程经理 Daniel 和她一对一，商量两边的在线时间和开会时间。
+@ Daniel, Mei
+A: Morning, Mei! Oh wait, it's not morning for you, is it? | 早啊 Mei！哦等等，你那边不是早上吧？
+B: Ha, no. It's 9 p.m. here. Shenzhen is 13 hours ahead of Toronto right now. | 哈，不是，我这边晚上九点。深圳现在比多伦多快 13 个小时。
+A: Right, so I'm 13 hours behind you. Time zones are hard. | 对，所以我比你慢 13 个小时。时区真让人头大。
+B: {Tell me about it}. I keep a world clock on my desktop now. | 可不是嘛。我现在电脑桌面上一直挂着世界时钟。
+A: Smart. So let's talk about your working hours. When do you usually start? | 聪明。那我们聊聊你的工作时间吧。你一般几点开始？
+B: Around 10 a.m. local time. I'm not really an {early bird}. | 本地时间上午 10 点左右。我不太算早起的人。
+A: Ha, me neither. And when do you usually log off? | 哈，我也不是。那你一般几点下线？
+B: Around 7 p.m. But I'm pretty flexible. I can stay online late a few days a week. | 7 点左右。不过我挺灵活的，一周有几天可以晚点下线。
+A: Are you sure? I don't want you working late every night. | 你确定吗？我可不想让你天天熬夜。
+B: It's fine, honestly. I'm a {night owl} anyway. My brain wakes up after dinner. | 真没事。我本来就是夜猫子，吃完晚饭脑子才醒。
+A: {Lucky you}. So 8 a.m. my time is 9 p.m. for you. Is that convenient? | 真羡慕你。那我这边早上 8 点就是你那边晚上 9 点，这个时间方便吗？
+B: Yeah, that's totally fine. | 嗯，完全没问题。
+~ 定下重叠时间
+A: Great. Then our overlap is two hours, from 8 to 10 my time. | 好。那我们的重叠时间就是两个小时，我这边 8 点到 10 点。
+B: Got it. I'll keep that window free for meetings and quick questions. | 明白。这段时间我会空出来，专门开会和回答问题。
+A: Perfect. Can you add your hours to your Slack profile? In UTC, please. It {saves everyone the math}. | 太好了。你能把工作时间写到 Slack 资料里吗？请用 UTC，这样大家都不用换算了。
+B: Sure. I'll write "2:00 to 11:00 UTC, online until 15:00 on meeting days." | 好的。我就写「UTC 2:00 到 11:00，有会的日子在线到 15:00」。
+A: Love it. What about weekends? | 很好。那周末呢？
+B: I'm usually offline on weekends. But on weekdays, feel free to ping me anytime. | 周末我一般不在线。不过工作日随时可以找我。
+A: {Totally fair}. Weekends are sacred. | 完全合理，周末神圣不可侵犯。
+~ 发日历邀请
+A: Okay, I'll set up a recurring call for Mondays and Thursdays. Let me check my calendar. | 好，我来建一个每周一和周四的固定会议。我看下日历。
+B: Thanks. Please send the invite to my work email. My calendar there shows both time zones. | 谢谢。邀请请发到我的工作邮箱，那边的日历会同时显示两个时区。
+A: Will do. Oh, one more thing. Our team schedule changes in March because of daylight saving time. | 好的。哦，还有一件事：三月份因为夏令时，我们团队的时间安排会变。
+B: Oh right. Then the call will be at 8 p.m. for me, right? | 哦对。那会议在我这边就变成晚上 8 点了，对吧？
+A: Exactly. China doesn't change its clocks, so the gap gets one hour smaller. | 没错。中国不调时间，所以时差会少一个小时。
+B: Nice, an extra hour of sleep! I'll put a note in my calendar. | 太好了，能多睡一小时！我在日历上记一下。
+A: And if you're ever not available, just update your Slack status. {No need to ask}. | 还有，如果你哪天没空，直接改一下 Slack 状态就行，不用专门请示。
+B: {Sounds good}. Thanks, Daniel. This really helps. | 好的。谢谢 Daniel，这些真的很有用。
+A: Anytime. Now go get some rest. It's late for you! | 随时。快去休息吧，你那边都这么晚了！
+* ... is X hours ahead of / behind ... | ……比……快 / 慢 X 小时 | Beijing is eight hours ahead of London in winter. | 冬天北京比伦敦快八个小时。
+* My working hours are ... to ... (my local time). | 我的工作时间是……到……（我这边时间） | My working hours are 9 a.m. to 6 p.m. my local time, Monday to Friday. | 我的工作时间是我这边时间周一到周五上午 9 点到下午 6 点。
+* Is ... convenient for you? | ……这个时间你方便吗？ | Is 9 p.m. my time convenient for you, or is that too early? | 我这边晚上 9 点你方便吗？还是对你来说太早了？
+* I'm usually online until ... | 我一般在线到…… | I'm usually online until 11 p.m. on Tuesdays and Thursdays. | 周二和周四我一般在线到晚上 11 点。
+* If I'm not available, ... | 如果我不在线 / 没空，…… | If I'm not available, just leave a message and I'll reply first thing in the morning. | 如果我不在，直接留言就行，我早上第一时间回复。
+! 写进 Slack 个人资料的一段话：I'm based in Shenzhen (UTC+8), 13 hours ahead of Toronto. My working hours are 10 a.m. to 7 p.m. local time on weekdays. I'm flexible and a bit of a night owl, so I'm available for calls until 11 p.m. I'm offline on weekends. Please check my calendar before you send an invite!
