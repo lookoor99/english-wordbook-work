@@ -1,0 +1,67 @@
+=UNIT 69 | Layer 2、扩容和跨链
+
+=GROUP 🏗️ | 架构与设计 | 一层、二层和 Rollup 的基本结构
+tip: Layer 1 是底层主链（以太坊、比特币、Solana），Layer 2 是建在 L1 之上、把交易打包后再提交回 L1 的网络（Arbitrum、Optimism、Base、zkSync）。口语里常说 L1 / L2（读 L-one / L-two）。
+tip: 2024 年以太坊 Dencun 升级（EIP-4844）引入了 blob，L2 往主网提交数据便宜了很多，L2 手续费常常只要几美分。讲费用时可以提这一点。
+fam: scale → scaling → scalability；settle → settlement；sequence → sequencer
+w: layer 1 | /ˌleɪər ˈwʌn/ | phr. | 一层网络；主链 | 常写作 L1。也说 base layer。Ethereum is the layer 1 for most rollups。 | Ethereum is the layer 1. It gives the rollups their security. | 以太坊是一层网络，它为 rollup 提供安全性。
+w: layer 2 | /ˌleɪər ˈtuː/ | phr. | 二层网络 | 常写作 L2，复数 L2s / layer 2s。用户感知上就是「更便宜、更快的以太坊」。注意：不是所有自称 L2 的链安全性都一样，可以看 L2BEAT 的评级。 | We're moving our app to a layer 2 to cut fees. | 我们要把应用迁到二层网络上，降低手续费。
+w: scaling solution | /ˈskeɪlɪŋ səˌluːʃn/ | phr. | 扩容方案 | 让区块链处理更多交易的技术统称，rollup 是以太坊目前的主要扩容方案。 | Rollups are Ethereum's main scaling solution. | Rollup 是以太坊目前主要的扩容方案。
+w: rollup | /ˈroʊlʌp/ | n. | Rollup（卷叠） | 在链下批量执行交易，再把数据和证明提交回 L1。动词短语是 roll up（两个词），名词是 rollup（一个词）。 | A rollup batches thousands of transactions into one. | 一个 rollup 把几千笔交易打包成一笔。
+w: settlement | /ˈsetlmənt/ | n. | 结算 | L2 把最终结果「落」到 L1 上，L1 就是 settlement layer（结算层）。传统金融里也有这个词，指最终交割。 | Ethereum is the settlement layer, so final balances live there. | 以太坊是结算层，所以最终的余额都落在那里。
+w: data availability | /ˌdeɪtə əˌveɪləˈbɪləti/ | phr. | 数据可用性 | 简称 DA。L2 必须公开交易数据，让任何人都能重建状态、在运营方作恶时自己退出。有的链用 Celestia 等外部 DA 降低成本，但安全假设会变。 | Data availability is the main cost for most rollups. | 数据可用性是大多数 rollup 最主要的成本。
+w: sequencer | /ˈsiːkwənsər/ | n. | 排序器 | L2 上负责接收交易、排顺序、出块的节点。目前大多数 L2 的排序器还由一家公司运营，宕机时链会暂停出块，这是常被批评的中心化点。 | The sequencer went down for an hour, so no transactions went through. | 排序器宕机了一个小时，所以期间没有交易能成功。
+
+=GROUP 🏗️ | 架构与设计 | 两条路线：Optimistic 和 ZK
+tip: 一句话区分：optimistic rollup 默认交易都对，有人质疑就用 fraud proof 证明它错；ZK rollup 每批交易都附带 validity proof（零知识证明），数学上证明它对。
+tip: 7 天提款期只针对官方桥从 optimistic rollup 提回 L1。用户实际中常用第三方快速桥，几分钟到账，代价是一点手续费。
+w: optimistic rollup | /ˌɑːptɪˌmɪstɪk ˈroʊlʌp/ | phr. | 乐观 Rollup | 代表：Arbitrum、Optimism、Base。乐观的意思是「先假设交易有效」，留出挑战期。 | Base is an optimistic rollup built on the OP Stack. | Base 是一个基于 OP Stack 的乐观 rollup。
+w: fraud proof | /ˈfrɔːd pruːf/ | phr. | 欺诈证明 | 挑战期内任何人发现错误状态，都可以提交 fraud proof 推翻它。现在也常叫 fault proof。 | Anyone can submit a fraud proof during the challenge window. | 在挑战期内，任何人都可以提交欺诈证明。
+w: withdrawal period | /wɪðˈdrɔːəl ˌpɪriəd/ | phr. | 提款期 | 也叫 challenge period / challenge window，optimistic rollup 一般是 7 天。给用户的文案要写清楚，不然客服会被问爆。 | The official bridge has a seven-day withdrawal period. | 官方桥有七天的提款期。
+w: zero-knowledge proof | /ˌzɪroʊ ˈnɑːlɪdʒ pruːf/ | phr. | 零知识证明 | 简称 ZK proof，读 Z-K（美式 zee-kay）。能证明「计算是对的」而不暴露全部细节。ZK rollup 代表：zkSync、Scroll、Linea、Starknet。 | Each batch comes with a zero-knowledge proof, so withdrawals are much faster. | 每一批交易都带着一个零知识证明，所以提款快得多。
+
+=GROUP ⛓️ | 区块链基础 | 跨链：桥、侧链和互操作
+tip: bridge 既是名词也是动词：bridge your USDC to Base（把 USDC 跨到 Base）。跨链桥是被黑最多的地方之一，聊安全时一定会提到。
+tip: 侧链和 L2 的关键区别：sidechain 有自己的验证者和安全性；L2 的安全性来自 L1。面试被问到这个可以直接用这句话回答。
+w: bridge | /brɪdʒ/ | n. / v. | 跨链桥；跨链转移 | bridge funds、a bridge contract、the official bridge、a bridge hack。跨链时资产一般是在一边锁定、在另一边铸造。 | I bridged 500 USDC from Ethereum to Arbitrum. | 我把 500 USDC 从以太坊跨到了 Arbitrum。
+w: cross-chain | /ˌkrɔːs ˈtʃeɪn/ | adj. | 跨链的 | cross-chain messaging（跨链消息）、cross-chain swap。注意连字符。 | Cross-chain bridges have lost billions of dollars to hacks. | 跨链桥因为被黑已经损失了几十亿美元。
+w: interoperability | /ˌɪntərˌɑːpərəˈbɪləti/ | n. | 互操作性 | 不同链之间能否顺畅通信、转移资产。这个词很长，可以拆开读：inter-op-er-a-BIL-i-ty。口语里常简称 interop。 | Interoperability between L2s is still a big pain point. | L2 之间的互操作性仍然是个大痛点。
+w: sidechain | /ˈsaɪdtʃeɪn/ | n. | 侧链 | 和主链并行、有自己共识的独立链，通过桥连接。比如 Polygon PoS 通常被看作侧链。 | A sidechain has its own validators, so it doesn't inherit Ethereum's security. | 侧链有自己的验证者，所以它不继承以太坊的安全性。
+w: EVM-compatible | /ˌiː viː em kəmˈpætəbl/ | adj. | 兼容 EVM 的 | 能直接运行以太坊合约和工具的链。还有程度更高的 EVM-equivalent。对开发者的意思是：Our Solidity code and tools just work. | The chain is EVM-compatible, so we can deploy the same contracts. | 这条链兼容 EVM，所以我们可以部署同样的合约。
+
+=DIALOGUE
+#69 我们该部署到哪条链？ | ChainPay 的用户一直抱怨手续费太高。CTO Elena 和开发 Jonas 开会，讨论要不要把支付合约从以太坊主网迁到二层网络，以及选哪一条。
+@ Elena, Jonas
+A: So, users are complaining about fees again. A five-dollar payment shouldn't cost two dollars in gas. | 用户又在抱怨手续费了。一笔 5 美元的付款不该花 2 美元的 gas。
+B: Agreed. Honestly, I think it's time to move to a layer 2. | 同意。说实话，我觉得是时候迁到二层网络了。
+A: {Walk me through it}. Why not just stay on layer 1? | 给我讲讲。为什么不直接留在一层网络上？
+B: Mainnet is built for security, not cheap payments. Rollups are the main scaling solution now. | 主网的设计重点是安全，不是便宜的支付。现在 rollup 是主要的扩容方案。
+A: How does a rollup actually work? | Rollup 到底是怎么工作的？
+B: It runs transactions off mainnet, bundles them up, and posts the data back to Ethereum. | 它在主网之外执行交易，打包起来，再把数据提交回以太坊。
+A: So Ethereum is still where settlement happens? | 所以结算还是在以太坊上完成的？
+B: Exactly. That's the big difference from a sidechain. A sidechain has its own validators. | 没错。这就是它和侧链最大的区别，侧链有自己的验证者。
+A: And what's data availability? It {keeps coming up}. | 那数据可用性是什么？这个词老是出现。
+B: The rollup has to publish its data, so anyone can rebuild the state. Otherwise you just trust the operator. | Rollup 必须公开它的数据，这样谁都能重建状态。不然你就只能信任运营方。
+~ Optimistic 还是 ZK
+A: Okay. Arbitrum or a ZK chain? | 好。选 Arbitrum 还是 ZK 链？
+B: Arbitrum is an optimistic rollup. It assumes transactions are valid unless someone submits a fraud proof. | Arbitrum 是乐观 rollup。它默认交易都有效，除非有人提交欺诈证明。
+A: {What's the catch}? | 那有什么坑？
+B: The withdrawal period. Moving funds back to mainnet through the official bridge takes about seven days. | 提款期。通过官方桥把资金转回主网大约要七天。
+A: Seven days? Our merchants {won't love that}. | 七天？我们的商户可不会喜欢。
+B: Most people use fast bridges, so it's minutes in practice. ZK rollups use a zero-knowledge proof, so they're faster anyway. | 大部分人用快速桥，实际几分钟就到。ZK rollup 用零知识证明，本来就更快。
+A: Then why not just go ZK? | 那为什么不直接选 ZK？
+B: Tooling, mostly. Arbitrum is fully EVM-compatible, so our Solidity code just works. Less risk for us. | 主要是工具链。Arbitrum 完全兼容 EVM，我们的 Solidity 代码可以直接用，风险更小。
+~ 风险和下一步
+A: Who orders the transactions on these chains? | 这些链上的交易是谁来排序的？
+B: The sequencer. Right now it's usually run by one company. If it goes down, the chain stalls. | 排序器。现在一般是一家公司在运营。它要是宕机，整条链就停了。
+A: Hmm, {not ideal}. And bridges? I keep reading about bridge hacks. | 嗯，不太理想。那跨链桥呢？我老看到桥被黑的新闻。
+B: Yeah, cross-chain bridges are a huge target. We'll stick to the official bridge and a couple of well-audited ones. | 是啊，跨链桥是黑客的重点目标。我们只用官方桥和一两个审计过的桥。
+A: What about merchants who hold funds on other chains? | 那些在其他链上有资金的商户怎么办？
+B: Interoperability is getting better, but it's still messy. Let's launch on one chain and {keep it simple}. | 互操作性在变好，但还是挺乱的。我们先在一条链上线，保持简单。
+A: Sounds good. Can you write up a one-pager by Thursday? | 好。你周四之前能写一页纸的方案吗？
+B: Sure. I'll compare the two layers on fees, security and withdrawal times. | 可以。我会从手续费、安全性和提款时间三方面对比这两层。
+* Walk me through ... | 给我讲讲……（一步步说） | Walk me through the deployment process. | 给我讲讲部署流程。
+* What's the catch? | 有什么坑 / 代价？ | Fees are 90% lower? What's the catch? | 手续费低 90%？那代价是什么？
+* That's the big difference from ... | 这是它和……最大的区别 | It settles on Ethereum. That's the big difference from a sidechain. | 它在以太坊上结算，这是它和侧链最大的区别。
+* Let's ... and keep it simple. | 我们先……，保持简单 | Let's support one wallet first and keep it simple. | 我们先只支持一个钱包，保持简单。
+! 面试被问「L1 和 L2 有什么区别」时可以这样答：Ethereum is the layer 1 and the settlement layer. A layer 2 is a scaling solution: a rollup runs transactions off-chain and posts the data back, so data availability matters. An optimistic rollup uses a fraud proof and has a withdrawal period; a ZK rollup uses a zero-knowledge proof. Most L2s have one sequencer today. A sidechain is different: it has its own security. To move funds, you bridge them, and cross-chain interoperability is still hard. Most L2s are EVM-compatible.
