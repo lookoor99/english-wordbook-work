@@ -1,0 +1,68 @@
+=UNIT 27 | 表达看法和建议
+
+=GROUP 💬 | 沟通与表达 | 说看法：我觉得……
+tip: 别每句都用 I think。换着用：I'd say...（给估计）、I feel like...（说感觉）、I believe...（比较有把握或礼貌纠正）、Honestly, ...（说真话）。
+tip: 被问到一个没法简单回答的问题，先说 It depends，再马上补上 on 什么：It depends on the budget. 只说 It depends 然后停住，会显得在敷衍。
+fam: believe → belief；honest → honestly；depend → it depends
+w: believe | /bɪˈliːv/ | v. | 认为；相信 | 比 I think 更正式、更坚定。还常用来礼貌地纠正别人：I believe the deadline is Friday, not Thursday.（我记得是……） | I believe the deadline is Friday, not Thursday. | 我记得截止日期是周五，不是周四。
+w: I'd say | /aɪd ˈseɪ/ | phr. | 我觉得；我估计 | 给估算或判断时非常口语、自然：I'd say two days, max.（我估计最多两天）。 | I'd say it's about three days of work, max. | 我估计最多也就三天的活。
+w: I feel like | /aɪ ˈfiːl laɪk/ | phr. | 我感觉 | 后面接一句话，美国人口语超高频。适合说主观感受；正式邮件里换成 I think。 | I feel like we're overcomplicating this. | 我感觉我们把这事搞复杂了。
+w: honestly | /ˈɑːnɪstli/ | adv. | 说实话 | 放句首：Honestly, ...；比 To be honest 更随意。h 不发音：ON-ist-ly。 | Honestly, I don't think we need a backend for this. | 说实话，我觉得这个不需要后端。
+w: it depends | /ɪt dɪˈpendz/ | phr. | 看情况 | 注意是 it depends，不是 it's depends 或 it depend。后面常接 on...：It depends on the audit. | It depends. If the audit goes well, we can ship on Friday. | 看情况。如果审计顺利，我们周五就能上线。
+
+=GROUP 💬 | 沟通与表达 | 有多大把握：也许、很可能、肯定
+tip: 把握从高到低：definitely（100%）> probably（80%）> maybe / perhaps（50%）> might（30%）。说进度时别把 probably 说成 definitely，海外同事会当真。
+tip: maybe 是一个词（也许），may be 是两个词（可能是）：Maybe it's the cache. = It may be the cache.
+fam: probable → probably；definite → definitely；perhaps ≈ maybe
+w: maybe | /ˈmeɪbi/ | adv. | 也许 | 口语最常用，一般放句首：Maybe we can... 也用来委婉提建议：Maybe we could ask the design team? | Maybe we can ask the design team for help. | 也许我们可以找设计团队帮忙。
+w: perhaps | /pərˈhæps/ | adv. | 或许 | 意思同 maybe，但更正式、更客气，邮件里常用：Perhaps we could move the call to Thursday? | Perhaps we could move the call to Thursday? | 或许我们可以把电话改到周四？
+w: probably | /ˈprɑːbəbli/ | adv. | 很可能 | 大约八成把握。位置：放在 be 动词后、实义动词前：It's probably the cache. / I'll probably finish today. | I'll probably finish the PR by end of day. | 我很可能今天下班前把 PR 做完。
+w: definitely | /ˈdefɪnətli/ | adv. | 肯定；绝对 | 单独回答 Definitely! 表示强烈同意。拼写易错：defin-ITE-ly，不是 definately。 | We should definitely add tests for this. | 这个我们肯定得加测试。
+w: might | /maɪt/ | v. | 可能（把握较小） | 比 may 更口语。You might want to... 是非常客气的建议句：你也许可以…… | You might want to double-check the gas estimate. | 你也许可以再核对一下 gas 估算。
+
+=GROUP 💬 | 沟通与表达 | 提建议：我建议……
+tip: recommend 和 suggest 后面不能直接接「人 + to do」：I recommend you to use... ✗。正确：I'd recommend using... / I recommend that we use...。
+tip: 建议的语气从软到硬：Have you considered...? → It might be worth... → I'd recommend... → I think we should... → We need to...。对客户和上级多用前三个。
+fam: recommend → recommendation；propose → proposal；consider → consideration
+w: should | /ʃʊd/ | v. | 应该 | I think we should... 是最常用的建议句。should 比 must 柔和很多，对同事别轻易用 must。 | I think we should split this PR into two. | 我觉得我们应该把这个 PR 拆成两个。
+w: recommend | /ˌrekəˈmend/ | v. | 推荐；建议 | recommend + -ing，或 recommend that we do。别说 recommend you to do（中式）。I'd recommend... 最自然。 | I'd recommend using a hosted RPC instead of running our own node. | 我建议用托管的 RPC，而不是自己跑节点。
+w: propose | /prəˈpoʊz/ | v. | 提议 | 比 suggest 正式，常用于会议和文档：I'd like to propose... 名词 proposal（提案）。 | I'd like to propose a new naming convention for our branches. | 我想提议给分支定一个新的命名规范。
+w: worth | /wɜːrθ/ | adj. | 值得的 | worth + -ing / worth it / worth a try。It's worth a try. 值得一试。th 要咬舌。 | It's worth spending a day on this before we commit. | 在我们拍板之前，花一天研究一下是值得的。
+w: consider | /kənˈsɪdər/ | v. | 考虑 | consider + -ing，不接 to do。Have you considered...? 是很委婉的建议方式。 | Have you considered using a multisig for the treasury? | 你考虑过给金库用多签钱包吗？
+w: would rather | /wʊd ˈræðər/ | phr. | 宁愿；更想 | would rather do A than do B，后面跟动词原形。口语常缩写成 I'd rather。 | I would rather wait a week than ship something we haven't audited. | 我宁愿多等一周，也不想上线没审计过的东西。
+
+=DIALOGUE
+#27 自己写索引器，还是用托管服务？ | CTO Nina 在纠结链上数据要自己写索引器还是用托管的 subgraph，来问后端开发 Diego 的意见。
+@ Nina, Diego
+A: Diego, I need your opinion. {Should} we build our own indexer, or use a hosted one? | Diego，我想听听你的意见。我们是自己写索引器，还是用托管的？
+B: Hmm. {It depends}. How much data are we talking about? | 嗯，看情况。我们说的数据量有多大？
+A: All swaps on our pools. {Maybe} a million events a month. | 我们池子里所有的兑换。大概每月一百万个事件。
+B: Then {honestly}, I'd go with a hosted subgraph first. | 那说实话，我会先用托管的 subgraph。
+A: Why? | 为什么？
+B: {I feel like} building our own is a lot of work for a team of four. | 我感觉自己写的话，对四个人的团队来说工作量太大了。
+A: How long would ours take? | 我们自己写要多久？
+B: {I'd say} six to eight weeks. {Probably} more, with testing. | 我估计六到八周。算上测试可能更久。
+~ 不同意见
+A: Okay. But Sam thinks a hosted service {might} be too slow for us. | 好。但 Sam 觉得托管服务对我们来说可能太慢。
+B: {That's fair}. {Perhaps} we can test it before we decide. | 有道理。或许我们可以先测一下再决定。
+A: How? | 怎么测？
+B: I can set up a subgraph in two days. If it's too slow, we {consider} building our own. | 我两天就能搭一个 subgraph。如果太慢，我们再考虑自己写。
+A: Two days? That's {worth} it. | 两天？那值得。
+B: {Definitely}. And I {believe} most of our queries are simple anyway. | 绝对值得。而且我觉得我们大部分查询本来就很简单。
+A: Okay. So what do you {recommend} we tell Sam? | 好。那你建议我们跟 Sam 怎么说？
+B: That we start simple. Personally, I {would rather} ship fast than build the perfect system. | 就说我们先从简单的做起。我个人宁愿快点上线，也不想造一个完美的系统。
+~ 写成提案
+A: I like it. Can you {write it up} for the team? | 我喜欢这个想法。你能写个文档给团队吗？
+B: Sure. I'll {propose} a two-week trial, with clear numbers. | 行。我会提议试用两周，配上明确的指标。
+A: Nice. What numbers? | 不错。什么指标？
+B: Query speed, cost, and how often it breaks. If it fails, we switch. {No hard feelings}. | 查询速度、成本，还有多久出一次故障。不行就换，谁也不怪谁。
+A: Ha. You know Sam will {push back}. | 哈。你知道的，Sam 肯定会反对。
+B: That's okay. He's usually right about performance. {Let the data decide}. | 没关系。他在性能上通常都是对的。让数据说话。
+A: {Fair enough}. Can you send it by Thursday? | 有道理。周四前能发出来吗？
+B: {You got it}. | 没问题。
+* I'd say ... | 我估计／我觉得…… | I'd say we need two more days for testing. | 我估计测试还要两天。
+* I'd recommend + -ing | 我建议…… | I'd recommend using a multisig for the treasury wallet. | 我建议金库钱包用多签。
+* It's worth + -ing | ……是值得的 | It's worth asking the client before we change the design. | 改设计之前问一下客户是值得的。
+* Have you considered + -ing? | 你考虑过……吗？（委婉建议） | Have you considered caching the token prices? | 你考虑过把代币价格缓存起来吗？
+* I would rather A than B. | 我宁愿 A，也不想 B | I would rather delay the launch than skip the audit. | 我宁愿推迟上线，也不想跳过审计。
+! 会上发表意见的万能结构：Honestly, I'd say we should start simple. I believe a hosted service is good enough for now, but it depends on the data size. I'd recommend a two-week trial. If it's too slow, we might consider building our own. Either way, it's definitely worth testing first.
