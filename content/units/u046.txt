@@ -1,0 +1,68 @@
+=UNIT 46 | API 设计
+
+=GROUP 🧑‍💻 | 编码与工具 | 一次请求由什么组成
+tip: 读接口路径时，斜杠读 slash：GET /orders/:id 读 get slash orders slash colon I-D。问对方用哪个接口：Which endpoint are you calling?
+tip: payload 和 body 基本同义，都指请求或响应里真正的数据部分。The request payload / the response body。
+fam: request → response；param → parameter → query param；header → Authorization header
+w: endpoint | /ˈendpɔɪnt/ | n. | 接口；端点 | 指一个具体的 URL 加方法：the /orders endpoint。不要说 the interface（那是另一个意思）。 | I added a new endpoint for exporting orders as CSV. | 我加了一个把订单导出成 CSV 的新接口。
+w: request | /rɪˈkwest/ | n. / v. | 请求 | send a request、a GET request、a POST request。every request 每次请求。 | Every request needs a valid token, or you'll get a 401. | 每个请求都需要一个有效的 token，不然会返回 401。
+w: response | /rɪˈspɑːns/ | n. | 响应 | the response body、the response time。注意拼写是 response，不是 responce。 | The response includes a cursor for the next page. | 响应里包含一个指向下一页的游标。
+w: payload | /ˈpeɪloʊd/ | n. | 载荷；（请求/响应里的）数据 | the request payload、the webhook payload。日志里常说 Don't log the full payload（别把整个载荷写进日志）。 | The payload is too big. Can we only send the fields we need? | 载荷太大了。能不能只发需要的字段？
+w: parameter | /pəˈræmɪtər/ | n. | 参数 | 重音在第二个音节：pa-RAM-e-ter。口语简称 param：a query param、a required param。 | The date parameter is optional. If you skip it, we use today. | 日期参数是可选的，不传就用今天。
+w: query string | /ˈkwɪri strɪŋ/ | phr. | 查询字符串 | URL 里 ? 后面的部分：?page=2&limit=50。说加参数：add it to the query string。 | Just add the cursor to the query string, like ?cursor=abc. | 把游标加到查询字符串里就行，比如 ?cursor=abc。
+w: header | /ˈhedər/ | n. | 请求头；响应头 | the Authorization header、a custom header。set a header / send it in the header。 | Send the token in the Authorization header, not in the URL. | token 放在 Authorization 请求头里发，别放在 URL 里。
+w: status code | /ˈsteɪtəs koʊd/ | phr. | 状态码 | 数字一般按位读或整体读：404 读 four-oh-four，500 读 five hundred。It returns a 404 = 返回 404。 | If the order doesn't exist, the API returns a 404 status code. | 如果订单不存在，API 会返回 404 状态码。
+
+=GROUP 🔐 | 安全 | 认证、授权和限流
+tip: 一定分清：authentication（认证）= 你是谁？失败返回 401；authorization（授权）= 你能做什么？失败返回 403。口语里两个都简称 auth，听上下文判断。
+tip: 被限流的地道说法：We're getting rate-limited. / We hit the rate limit.（我们被限流了）
+w: authentication | /ɔːˌθentɪˈkeɪʃən/ | n. | 认证；身份验证 | 回答「你是谁」。重音在 CA：au-then-ti-CA-tion。常说 add authentication、an authentication error。 | A 401 means authentication failed. Check your token. | 401 表示认证失败，检查一下你的 token。
+w: authorization | /ˌɔːθərəˈzeɪʃən/ | n. | 授权；权限验证 | 回答「你能做什么」。英式拼写 authorisation。HTTP 请求头偏偏也叫 Authorization，别被搞混。 | You're logged in, but authorization fails because you're not an admin. | 你已经登录了，但授权失败，因为你不是管理员。
+w: access token | /ˈækses ˌtoʊkən/ | phr. | 访问令牌 | 通常配 refresh token 一起用：The access token expires in one hour。 | The access token expires after an hour, so the app refreshes it in the background. | 访问令牌一小时后过期，所以 App 会在后台刷新它。
+w: rate limit | /ˈreɪt ˌlɪmɪt/ | phr. | 限流；调用频率限制 | hit the rate limit（触发限流）、get rate-limited（被限流）。超限一般返回 429。 | The rate limit is sixty requests per minute per user. | 限流是每个用户每分钟六十次请求。
+
+=GROUP 🏗️ | 架构与设计 | 设计一个好用的 API
+tip: 别让对方轮询（poll）。地道说法：Don't poll us every minute. We'll send you a webhook.
+tip: API 版本管理最常见的方式是放在 URL 里（/v1/orders）。改了不兼容的东西叫 a breaking change，要升大版本。
+w: pagination | /ˌpædʒɪˈneɪʃən/ | n. | 分页 | cursor-based pagination（游标分页）、offset pagination（偏移分页）。动词说 paginate。 | The list endpoint uses cursor-based pagination, with a hundred items per page. | 列表接口用的是游标分页，每页一百条。
+w: webhook | /ˈwebhʊk/ | n. | 回调通知；Webhook | 对方系统发生事件时主动 POST 到你的 URL。set up a webhook、receive a webhook、verify the webhook signature。 | We send a webhook to your URL every time an order changes. | 每次订单有变化，我们都会向你的 URL 发一个 webhook。
+w: schema | /ˈskiːmə/ | n. | 结构定义；模式 | 读 SKEE-ma。可以指数据库表结构，也可以指 JSON 的结构：the response schema、a JSON schema。 | The schema is in our OpenAPI docs, so you can generate types from it. | 结构定义在我们的 OpenAPI 文档里，你可以直接生成类型。
+w: versioning | /ˈvɜːrʒənɪŋ/ | n. | 版本管理 | API versioning。v1 读 vee one。版本弃用说 deprecate v1。 | We use URL versioning, so v1 and v2 can run at the same time. | 我们在 URL 里做版本管理，所以 v1 和 v2 能同时跑。
+w: SDK | /ˌes diː ˈkeɪ/ | abbr. | 软件开发工具包 | software development kit，就是官方给的客户端库：the TypeScript SDK、use the SDK。 | The official SDK handles retries and pagination for you. | 官方 SDK 会帮你处理重试和分页。
+
+=DIALOGUE
+#46 对接客户的订单 API | 自由职业者 Leo 在帮客户做一个移动端，需要对接合作方 FitTrack 的订单 API。他约了对方的后端工程师 Ana 开了个 Zoom 会，一项项把问题问清楚。
+@ Leo, Ana
+A: Hi Ana, thanks for {jumping on}. I'm integrating your orders API, and I'm {running into} a few issues. | 嗨 Ana，谢谢你抽空上线。我在对接你们的订单 API，遇到了几个问题。
+B: {No problem}. Which {endpoint}? | 没问题。哪个接口？
+A: GET /orders. Every {request} returns a 401. | GET /orders。每个请求都返回 401。
+B: Okay, 401 is an {authentication} error. We don't know who you are. Are you sending the {access token}? | 好，401 是认证错误，就是我们不知道你是谁。你有带访问令牌吗？
+A: Yes, in a {header} called Token. | 带了，放在一个叫 Token 的请求头里。
+B: Ah, {that's the issue}. It should be the Authorization header, with the word Bearer before the token. | 啊，问题就在这。应该放在 Authorization 请求头里，token 前面加上 Bearer。
+A: Let me try... Okay, now I get a 403. | 我试试……好，现在变成 403 了。
+B: {Progress}! A 403 means we know who you are, but you don't have permission. That's {authorization}. | 有进步！403 表示我们知道你是谁，但你没有权限。这是授权的问题。
+A: {Got it}. So my token needs the orders scope? | 明白了。所以我的 token 需要 orders 权限范围？
+B: Exactly. I'll add it now. Try again in a minute. | 对。我现在就加，一分钟后再试。
+A: It works! The {response} looks good. | 成功了！响应看起来没问题。
+~ 数据量和限流
+A: Next question. Can I get all the orders in one call? There are about fifty thousand. | 下一个问题。我能一次拿到所有订单吗？大概有五万条。
+B: No, we use {pagination}. You get a hundred per page, and each response has a next cursor. | 不行，我们有分页。每页一百条，每个响应里都有一个下一页的游标。
+A: Do I pass the cursor as a {parameter}? | 游标是作为参数传吗？
+B: Yes, just add it to the {query string}. Like ?cursor=abc. | 对，加到查询字符串里就行，比如 ?cursor=abc。
+A: And is there a {rate limit}? I don't want to get blocked. | 有限流吗？我可不想被封。
+B: Sixty requests per minute. If you go over, you get a 429 {status code}. Just wait a bit and retry. | 每分钟六十次。超了会返回 429 状态码，等一会儿再重试就好。
+~ 订单变化怎么通知
+A: Last thing. Do I need to poll for new orders every minute? | 最后一个问题。我需要每分钟轮询一次新订单吗？
+B: {Please don't}, ha. We have a {webhook}. We send a POST to your URL whenever an order changes. | 千万别，哈。我们有 webhook，订单一有变化就往你的 URL 发一个 POST。
+A: Nice. What does the {payload} look like? | 好。载荷长什么样？
+B: It's in our docs. The {schema} is the same as the order object. | 文档里有。结构和订单对象一样。
+A: And if you change the API later, will my code break? | 如果你们以后改了 API，我的代码会坏吗？
+B: No. We do {versioning} in the URL, and v1 will be supported for at least a year. | 不会。我们在 URL 里做版本管理，v1 至少还会支持一年。
+A: Great. Is there an {SDK} for TypeScript? | 太好了。有 TypeScript 的 SDK 吗？
+B: There is, but {to be honest}, it's a bit outdated. The REST API is safer for now. | 有，但说实话有点过时了。现在直接用 REST API 更稳。
+A: {Good to know}. Thanks, Ana. {This was super helpful}. | 了解。谢谢 Ana，这次真的帮大忙了。
+* I'm running into ... when ... | 我在……的时候遇到了…… | I'm running into a CORS error when I call the API from the browser. | 我从浏览器调 API 的时候遇到了 CORS 错误。
+* Every request returns ... | 每个请求都返回…… | Every request returns an empty list, even with a valid token. | 就算 token 是有效的，每个请求也都返回空列表。
+* What does the ... look like? | ……长什么样？ | What does the error response look like? | 错误响应长什么样？
+* If you change ..., will ...? | 如果你们改了……，……会……吗？ | If you change the schema, will you tell us in advance? | 如果你们改了结构，会提前通知我们吗？
+! 背下这组状态码口诀，调接口时一眼看懂：401 = Who are you?（authentication 认证失败）；403 = I know who you are, but you can't do this.（authorization 没有权限）；404 = Wrong endpoint or no such thing.（找不到）；429 = Slow down, you hit the rate limit.（被限流）；500 = Our bad.（服务器出错，不是你的问题）
