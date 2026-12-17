@@ -1,0 +1,72 @@
+=UNIT 26 | 远程团队的工作文化
+
+=GROUP 🏠 | 远程工作与生活 | 工作方式：远程、混合、异步
+tip: 找海外工作时看清楚：fully remote（完全远程）、remote-first（以远程为主）、hybrid（要定期去办公室）。招聘里写 remote (US only) 表示只招美国境内的人。
+tip: async 读 /ˈeɪsɪŋk/（AY-sink），不是「阿森克」。Let's take this async 的意思是「别开会了，在文字里沟通」。
+fam: remote → remotely → remote-first；async → asynchronous；distribute → distributed
+w: remote | /rɪˈmoʊt/ | adj. | 远程的 | a remote job / fully remote / work remotely。别说 work at remote。 | We're a fully remote company with people in nine countries. | 我们是一家完全远程的公司，员工分布在九个国家。
+w: hybrid | /ˈhaɪbrɪd/ | adj. | 混合办公的 | 指一部分时间去办公室、一部分时间在家：a hybrid role / hybrid setup。 | The job is hybrid: two days a week in the Lisbon office. | 这个岗位是混合办公：每周两天去里斯本的办公室。
+w: async | /ˈeɪsɪŋk/ | adj. | 异步的 | asynchronous 的简称。async communication / async standup；Let's do this async. 是远程团队的高频句。 | We do async standups in Slack instead of a daily call. | 我们在 Slack 里做异步站会，不开每日电话会。
+w: distributed team | /dɪˈstrɪbjuːtɪd ˈtiːm/ | phr. | 分布式团队 | 比 remote team 更强调成员分散在不同城市和时区。 | Working on a distributed team means someone is always online. | 在分布式团队工作，意味着总有人在线。
+w: coworking space | /ˈkoʊwɜːrkɪŋ speɪs/ | phr. | 联合办公空间 | 类似 WeWork 那种按工位租的地方。说法：I work from a coworking space. 也有人写 co-working。 | I work from a coworking space two days a week, just to see real humans. | 我每周有两天去联合办公空间，就为了见见活人。
+
+=GROUP 💬 | 沟通与表达 | 远程沟通的规矩
+tip: 远程团队最看重的能力就是 written communication（书面沟通）。英语不好更要多写：短句、列点、先说结论。写得清楚比说得流利更重要。
+tip: 远程的第一原则：over-communicate（宁可多说）。卡住了早点说，做完了马上说，别人看不到你，只能看到你写的东西。
+fam: communicate → communication → over-communicate；visible → visibility；check in → check-in（n.）
+w: communicate | /kəˈmjuːnɪkeɪt/ | v. | 沟通；传达 | communicate with someone / communicate clearly。不要说 communicate the problem with him，说 discuss / talk about。 | Please communicate any delays as early as possible. | 有任何延期请尽早告知。
+w: communication | /kəˌmjuːnɪˈkeɪʃn/ | n. | 沟通 | 不可数名词，不说 a communication。communication skills 沟通能力，written communication 书面沟通。 | Good written communication is the most important skill on our team. | 好的书面沟通是我们团队最重要的能力。
+w: transparent | /trænsˈpærənt/ | adj. | 透明的；坦诚的 | be transparent about... 公开、不藏着。职场常指公开信息，也指坦白说出问题。 | We try to be transparent about salaries and decisions. | 我们尽量在薪资和决策上做到公开透明。
+w: visible | /ˈvɪzəbl/ | adj. | 可见的；（工作）被看到的 | make your work visible 让别人看到你在做什么，是远程工作的生存技能。名词 visibility。 | Post your progress in the channel so your work is visible. | 在频道里发你的进展，让大家看到你的工作。
+w: check in | /tʃek ˈɪn/ | phr. | 碰一下；问问近况 | check in with someone 主动找人了解情况；名词 check-in：a weekly check-in。 | I'll check in with you on Friday to see how it's going. | 周五我再找你聊聊，看看进展如何。
+w: recording | /rɪˈkɔːrdɪŋ/ | n. | 录像；录音 | meeting recording 会议录像。错过会议就问：Is there a recording? | I missed the all-hands. Is there a recording? | 我错过了全员大会，有录像吗？
+
+=GROUP 🏠 | 远程工作与生活 | 自律、信任和边界
+tip: 远程团队给你 autonomy（自主权）的前提是 trust（信任），而信任来自你的 visible 和 transparent。这几个词是一条链。
+tip: 设边界不是偷懒，海外团队很尊重这一点。可以直接说：I usually log off at 7 p.m. my time. If it's urgent, feel free to call me.
+fam: trust → trustworthy；autonomy → autonomous；isolate → isolated → isolation；boundary → boundaries
+w: trust | /trʌst/ | n. / v. | 信任 | trust someone to do something 相信某人能做好；build trust 建立信任。 | We trust you to manage your own time. | 我们相信你能管理好自己的时间。
+w: autonomy | /ɔːˈtɑːnəmi/ | n. | 自主权 | 重音在第二个音节：aw-TON-o-my。have a lot of autonomy 有很大的自主权，JD 里很常见。 | Engineers here have a lot of autonomy over how they solve problems. | 我们这里的工程师在怎么解决问题上有很大自主权。
+w: self-motivated | /ˌself ˈmoʊtɪveɪtɪd/ | adj. | 自驱的；主动的 | 远程岗位 JD 必备词。面试里别光说 I'm self-motivated，要举个例子证明。 | We're looking for a self-motivated developer who's happy working alone. | 我们在找一位自驱、能独立工作的开发者。
+w: isolation | /ˌaɪsəˈleɪʃn/ | n. | 孤独感；隔绝 | 远程工作的常见痛点。形容词说 feel isolated（觉得孤立）。 | Isolation is the hardest part of remote work for me. | 对我来说，孤独感是远程工作最难的部分。
+w: work-life balance | /ˌwɜːrk ˈlaɪf ˈbæləns/ | phr. | 工作和生活的平衡 | good / healthy work-life balance。面试里问公司文化可以说：How's the work-life balance here? | I joined this company for better work-life balance. | 我加入这家公司是为了更好的工作生活平衡。
+w: boundary | /ˈbaʊndri/ | n. | 界限；边界 | 常用复数：set boundaries（给自己定规矩，比如几点后不回消息）。 | I set clear boundaries: no Slack after 9 p.m. | 我给自己定了清楚的规矩：晚上九点后不看 Slack。
+
+=DIALOGUE
+#26 新人入职聊天：我们这里怎么远程工作 | Mei 刚加入完全远程的公司 Oakline，这是她的第一份远程工作；团队负责人 Tom 在第一次 1 对 1 里给她讲团队的工作方式。
+@ Tom, Mei
+A: Hi Mei, welcome to Oakline! How's your first week going? | 嗨 Mei，欢迎来到 Oakline！第一周过得怎么样？
+B: Good, thanks! It's my first {remote} job, so everything feels a bit new. | 挺好的，谢谢！这是我第一份远程工作，所以一切都有点新鲜。
+A: {Totally normal}. What was your setup before? | 很正常。你之前是什么工作方式？
+B: A {hybrid} role. Three days in the office, two at home. | 混合办公。三天在公司，两天在家。
+A: Got it. Here we're a fully {distributed team}. Twelve people, eight time zones. | 明白。我们这里是完全分布式的团队，十二个人，八个时区。
+B: Wow. So how do you have meetings? | 哇。那你们怎么开会？
+A: Mostly we don't! We work {async}. Standup is just a Slack thread. | 基本不开！我们异步工作。站会就是一个 Slack 帖子。
+B: What if I miss an important call? | 那如果我错过了一个重要的会呢？
+A: There's always a {recording}, plus notes in Notion. | 永远有录像，Notion 里也有会议记录。
+~ 远程怎么沟通
+B: Is there anything I should know about {communication} here? | 这里在沟通方面有什么我需要知道的吗？
+A: Yes. {Write things down}. And be {transparent}. If you're stuck, say it early. | 有。凡事写下来。还有要透明，卡住了就早点说。
+B: Even small stuff? | 小事也要说？
+A: Especially small stuff. When people {communicate} early, nobody gets surprised. | 尤其是小事。大家早点沟通，就没人会被突然吓一跳。
+B: Makes sense. And how do people know what I'm working on? | 有道理。那大家怎么知道我在做什么？
+A: Post short updates in the team channel. Keep your work {visible}. | 在团队频道发简短的更新。让大家看得到你的工作。
+B: Got it. Will we have one-on-ones? | 明白。我们会有 1 对 1 吗？
+A: Yep. I'll {check in} with you every Monday. Just a quick call. | 有。我每周一会和你碰一下，就是个简短的电话。
+~ 自律和边界
+B: {To be honest}, my biggest worry is staying focused at home. | 说实话，我最担心的是在家能不能集中注意力。
+A: {That's fair}. But we hired you because you're {self-motivated}. We {trust} you. | 可以理解。但我们招你就是因为你自驱。我们信任你。
+B: Thanks. So nobody tracks my hours? | 谢谢。那就没人盯我的工时？
+A: Nope. You have full {autonomy} over your schedule. We care about results. | 没有。你的时间完全由你自己安排。我们只看结果。
+B: Nice. What about feeling lonely? I've heard {isolation} is a real thing. | 不错。那孤独感呢？听说远程会觉得很孤立。
+A: It is. Some of us work from a {coworking space} a few days a week. The company pays for it. | 确实会。我们有人每周去几天联合办公空间，公司报销。
+B: Oh, {that's a nice perk}. | 哦，这个福利不错。
+A: And please protect your {work-life balance}. Set clear {boundaries}. | 还有，请保护好你的工作生活平衡。给自己定好界限。
+B: Like turning off Slack after dinner? | 比如晚饭后关掉 Slack？
+A: Exactly. If it's really urgent, we'll call you. {Everything else can wait} till morning. | 对。真有急事我们会打电话。其他的都可以等到第二天早上。
+* We work async, so ... | 我们是异步协作，所以…… | We work async, so please don't expect instant replies. | 我们是异步协作，所以别指望消息秒回。
+* Just a heads-up: I'm stuck on ... | 提前说一声：我卡在……了 | Just a heads-up: I'm stuck on the auth flow. Can someone take a look? | 提前说一声：我卡在登录流程上了，有人能帮忙看看吗？
+* I'll check in with you on ... about ... | 我……再找你对一下…… | I'll check in with you on Thursday about the API docs. | 周四我再找你对一下 API 文档的事。
+* Is there a recording of ...? | ……有录像吗？ | Is there a recording of yesterday's demo? | 昨天的演示有录像吗？
+* I usually log off at ... my time. If it's urgent, ... | 我一般在我这边……下线，急事的话…… | I usually log off at 8 p.m. my time. If it's urgent, just call me. | 我一般在我这边晚上八点下线，急事的话直接打电话给我。
+! 面试时介绍自己的远程工作习惯，可以直接背：I've worked on a distributed team before, so I'm used to async work. I'm self-motivated, and I keep my work visible with short daily updates. I communicate early when I'm stuck, and I'm always happy to check in on a call. I also set clear boundaries, because good work-life balance makes me better at my job.
