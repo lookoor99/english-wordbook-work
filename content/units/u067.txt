@@ -1,0 +1,67 @@
+=UNIT 67 | NFT 和数字资产
+
+=GROUP 💸 | 代币与 DeFi | NFT 是什么：标准、元数据和存储
+tip: NFT 读作 N-F-T，复数 NFTs。合约里只存 token ID 和一个指向 metadata 的链接（tokenURI），图片本身通常不在链上。客户最常误解的就是这一点。
+tip: 讲 NFT 价值时，别说 it's just a JPEG，换成更专业的说法：it's a digital asset with verifiable ownership and provenance。
+fam: fungible → non-fungible；create → creator → creation
+w: NFT | /ˌen ef ˈtiː/ | abbr. | 非同质化代币 | Non-Fungible Token。现在不只是头像图片，也用于门票、会员卡、游戏道具、域名（ENS）等。常说 mint an NFT、hold an NFT。 | Each ticket is an NFT, so fans can resell it safely. | 每张票都是一个 NFT，所以粉丝可以安全地转售。
+w: non-fungible | /ˌnɑːn ˈfʌndʒəbl/ | adj. | 非同质化的 | 每一个都独一无二、不能一换一。注意连字符。fungible 和 non-fungible 是 ERC-20 和 ERC-721 的根本区别。 | Each sword in the game is non-fungible. It has its own ID and stats. | 游戏里每把剑都是非同质化的，有自己的 ID 和属性。
+w: ERC-721 | /ˌiː ɑːr siː ˌsevn twenti ˈwʌn/ | n. | ERC-721 标准 | 以太坊 NFT 标准，每个 token 有唯一 ID。批量多版本的用 ERC-1155。读作 E-R-C seven twenty-one。 | We're using ERC-721 because every piece is one of a kind. | 我们用 ERC-721，因为每件作品都是独一无二的。
+w: metadata | /ˈmetədeɪtə/ | n. | 元数据 | NFT 的名称、描述、图片链接、属性（traits），通常是一个 JSON 文件。不可数，用 the metadata is...。如果 metadata 放在自己服务器上，项目方随时能改，这是收藏者担心的点。 | The metadata points to an image on IPFS. | 元数据指向 IPFS 上的一张图片。
+w: IPFS | /ˌaɪ piː ef ˈes/ | abbr. | 星际文件系统 | InterPlanetary File System，按内容寻址的去中心化存储。文件要有人 pin（固定）才不会丢，常用 Pinata 等服务。 | We pin all the images on IPFS, so the links never break. | 我们把所有图片都固定在 IPFS 上，这样链接永远不会失效。
+w: provenance | /ˈprɑːvənəns/ | n. | 来源；出处证明 | 原本是艺术品行业用语，指作品的来历和流转记录。链上记录让 provenance 可以被验证。重音在第一个音节：PROV-e-nance。 | On-chain provenance proves this piece came from the original artist. | 链上的来源记录证明这件作品出自原作者之手。
+w: digital asset | /ˌdɪdʒɪtl ˈæset/ | phr. | 数字资产 | 比 crypto 或 NFT 更中性、更正式，适合跟传统客户、律师、财务讲。 | For legal purposes, we describe the NFTs as digital assets. | 在法律文件里，我们把这些 NFT 称为数字资产。
+
+=GROUP 🌐 | Web3 社区与行业 | 发售流程：白名单、铸造和开图
+tip: 一次典型的 NFT 发售：allowlist mint（白名单先铸）→ public mint（公开铸造）→ reveal（开图）→ 在 marketplace 上二级交易。
+tip: allowlist 和 whitelist 意思一样。现在业内更多用 allowlist，避免 white/black 的说法。同理 blocklist 替代 blacklist。
+w: collection | /kəˈlekʃn/ | n. | 系列；合集 | 一个合约下的一组 NFT：a 10k collection（一万个的系列）、launch a collection。 | The collection sold out in under an hour. | 这个系列不到一小时就卖完了。
+w: allowlist | /əˈlaʊlɪst/ | n. | 白名单 | 有资格提前或优惠铸造的地址名单。技术上常用 Merkle tree 实现。常说 get on the allowlist、an allowlist spot。 | Allowlist wallets can mint 24 hours before everyone else. | 白名单地址可以比其他人提前 24 小时铸造。
+w: reveal | /rɪˈviːl/ | n. / v. | 开图；揭晓 | 铸造时先显示占位图，之后统一切换成真实图片和属性。延迟开图是为了防止有人按稀有度挑着铸。 | The reveal is on Friday at 6 p.m. UTC. | 周五 UTC 时间下午 6 点开图。
+w: marketplace | /ˈmɑːrkɪtpleɪs/ | n. | 交易市场 | NFT 二级交易平台，比如 OpenSea、Magic Eden、Blur。常说 list it on a marketplace（挂单）。 | Holders can trade them on any marketplace. | 持有人可以在任何交易市场上交易它们。
+w: floor price | /ˈflɔːr praɪs/ | phr. | 地板价 | 整个系列里目前最便宜的挂单价格，是社区最关心的数字。常说 the floor is at 0.5 ETH、the floor dropped。 | The floor price dropped 30% after the reveal. | 开图之后地板价跌了 30%。
+w: rarity | /ˈrerəti/ | n. | 稀有度 | 由属性（traits）出现频率决定。常说 rarity ranking、rare traits。 | Rarity is based on how often each trait appears. | 稀有度取决于每个属性出现的频率。
+
+=GROUP 🌐 | Web3 社区与行业 | 创作者、版税和实际用途
+tip: 版税现状要讲准确：ERC-2981 只是「告诉」市场版税比例，很多市场 2023 年后把版税改成了可选，所以不能向客户保证一定拿得到。
+tip: utility 在 NFT 圈里指「持有它能干什么」：门票、折扣、社区权限、游戏道具。常听到 What's the utility? 意思是「它有什么实际用处」。
+w: creator | /kriˈeɪtər/ | n. | 创作者 | 艺术家、设计师、内容作者的统称。creator economy 创作者经济、creator royalties 创作者版税。 | We want creators to keep full ownership of their work. | 我们希望创作者对自己的作品保有完整的所有权。
+w: royalty | /ˈrɔɪəlti/ | n. | 版税 | 每次二级市场转售时给创作者的分成，通常 5–10%。复数 royalties。合约里用 ERC-2981 标准声明，但执行看市场。 | We set a 5% royalty, but some marketplaces don't enforce it. | 我们设了 5% 的版税，但有些市场并不强制执行。
+w: utility | /juːˈtɪləti/ | n. | 实际用途 | NFT 和代币都常用：token utility、real utility。在日常英语里也有「工具类」的意思：utility function。 | The NFT has real utility. It's your pass to every live event. | 这个 NFT 有实际用途，它是你参加所有线下活动的通行证。
+
+=DIALOGUE
+#67 帮插画师规划 NFT 发售 | 插画师 Sofia 想发一个 NFT 系列。她和开发 Raj 在 Google Meet 上聊技术方案，Raj 一边解释，一边帮她管理预期。
+@ Sofia, Raj
+A: Hi Raj! So, I'm planning my first NFT collection. 500 pieces. | 嗨 Raj！我在计划我的第一个 NFT 系列，500 件作品。
+B: Awesome. {Congrats on taking the leap}. Is every piece one of a kind? | 太棒了，恭喜你迈出这一步。每件作品都是独一无二的吗？
+A: Yes. They're all different. | 是的，每件都不一样。
+B: Then ERC-721 is the standard. Each token is non-fungible, with its own ID. | 那就用 ERC-721 标准。每个代币都是非同质化的，有自己的 ID。
+A: And where do the images live? On the blockchain? | 那图片放在哪儿？区块链上吗？
+B: Usually not. That's way too expensive. The token points to metadata, a small JSON file with the name, traits and image link. | 一般不放，太贵了。代币指向元数据，就是一个小的 JSON 文件，里面有名称、属性和图片链接。
+A: And the images? | 那图片呢？
+B: We pin them on IPFS. That way, nobody can quietly swap them later. Not even us. | 我们把它们固定在 IPFS 上。这样以后谁也没法偷偷换掉，连我们也不行。
+A: Oh, I like that. Collectors {care a lot about that stuff}. | 哦，我喜欢这个。收藏者很在意这些。
+B: They do. It also proves provenance. Anyone can see you're the original creator. | 确实。它还能证明来源，任何人都能看到你是原创作者。
+~ 发售流程
+A: My community wants early access. | 我的社区想要提前购买的机会。
+B: Easy. We do an allowlist. Those wallets can mint a day early. | 简单，做个白名单。这些钱包可以提前一天铸造。
+A: Can we hide the art until the mint is over? | 能不能在铸造结束之前先把作品藏起来？
+B: Sure, that's a reveal. Everyone sees a placeholder first. Then we switch the metadata to the real art. | 可以，这叫开图。大家先看到占位图，然后我们再把元数据切换成真实作品。
+A: Fun! And it stops people from picking pieces by rarity, right? | 有意思！这样也能防止大家按稀有度挑作品，对吧？
+B: Exactly. Otherwise bots grab the rare ones first. | 没错。不然机器人会先把稀有的抢走。
+~ 上市以后
+A: After the mint, where do people trade them? | 铸造之后，大家在哪儿交易？
+B: On any marketplace, like OpenSea or Magic Eden. | 任何交易市场都行，比如 OpenSea 或 Magic Eden。
+A: And I get a royalty on every resale? | 每次转售我都能拿到版税吗？
+B: {Honestly, it depends}. We can set 5% in the contract, but many marketplaces treat it as optional now. | 说实话，看情况。我们可以在合约里设 5%，但现在很多市场把版税当成可选的。
+A: Hmm, {that's a bummer}. | 嗯，那挺扫兴的。
+B: Yeah. That's why a lot of artists add utility instead. Like holder-only prints or studio visits. | 是啊。所以很多艺术家会改为加一些实际用途，比如持有人专属的实体版画或者工作室参观。
+A: I love that. And what about the floor price? People keep asking me. | 我喜欢这个。那地板价呢？大家一直在问我。
+B: That's the cheapest listing in the collection. {I'd avoid promising anything about it}. | 那是这个系列里最便宜的挂单价。我建议不要对它做任何承诺。
+A: Got it. It's art first. A digital asset with a story. | 明白。艺术优先，是一个有故事的数字资产。
+B: {That's the right mindset}. I'll send you a timeline tomorrow. | 这个心态就对了。我明天把时间表发给你。
+* Congrats on ... | 恭喜你…… | Congrats on your first mainnet launch! | 恭喜你第一次上主网！
+* That way, nobody can ... | 这样一来，谁都没法…… | We use a multisig. That way, nobody can move the funds alone. | 我们用多签钱包，这样谁都没法一个人动这笔钱。
+* Honestly, it depends. | 说实话，要看情况 | Will gas be cheap on launch day? Honestly, it depends. | 发售那天 gas 会便宜吗？说实话，要看情况。
+* I'd avoid + -ing ... | 我建议不要…… | I'd avoid promising a fixed launch date. | 我建议不要承诺固定的上线日期。
+! 给艺术家客户的 NFT 方案一句话版：Your collection is ERC-721, so every NFT is non-fungible. The metadata and images live on IPFS, which protects provenance and proves you're the creator. We open an allowlist first, then a reveal. Holders trade on a marketplace. The floor price and royalty aren't guaranteed, so we add real utility. Rarity is fun, but the digital asset is the art itself.
