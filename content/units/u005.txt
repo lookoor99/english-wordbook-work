@@ -1,0 +1,65 @@
+=UNIT 5 | Slack 日常消息
+
+=GROUP 💬 | 沟通与表达 | 频道、线程和私信
+tip: Slack 基本礼仪：公开的问题发频道（channel），回复放在线程（thread）里，只有私事才发私信（DM）。不要只发一个 Hi 然后干等对方回，直接把问题写完整。
+tip: ping 在职场里就是「找一下、戳一下」：I'll ping him. / Ping me if you need anything.
+w: message | /ˈmesɪdʒ/ | n. / v. | 消息；发消息 | 动词很常用：I'll message you later. 也可以 send someone a message / leave a message。 | I'll message you once the build is done. | 构建完了我给你发消息。
+w: channel | /ˈtʃænl/ | n. | 频道 | Slack 频道名前面带 #，#dev 读作 the dev channel，不用读出 #。 | Can you post that in the #dev channel so everyone can see it? | 你能把这个发到 #dev 频道吗？让大家都看到。
+w: thread | /θred/ | n. | （消息下面的）线程；讨论串 | reply in the thread 在线程里回复。th 发 /θ/，舌尖轻放在上下齿之间，不要读成 /s/。 | Let's keep the discussion in this thread. | 我们就在这个线程里讨论吧。
+w: reply | /rɪˈplaɪ/ | v. / n. | 回复 | reply to someone / something，别漏掉 to：reply to the message。 | Sorry for the slow reply. I was in meetings all morning. | 抱歉回复晚了，我一上午都在开会。
+w: DM | /ˌdiː ˈem/ | abbr. | 私信 | direct message 的缩写，名词动词都行：DM me / send me a DM。复数 DMs。 | Feel free to DM me if you have any questions. | 有问题随时私信我。
+w: mention | /ˈmenʃn/ | v. / n. | @某人；提到 | 在 Slack 或 GitHub 里 mention someone 就是 @ 他，他会收到提醒。口语也说 tag someone。 | I mentioned you in the PR because you wrote that code. | 我在 PR 里 @ 了你，因为那段代码是你写的。
+w: ping | /pɪŋ/ | v. / n. | 找一下；发消息提醒 | 职场口语：I'll ping Marco about it. 也能当名词：Give me a ping when you're free. | I'll ping the backend team and see if they know. | 我去问问后端团队，看他们知不知道。
+
+=GROUP 🏠 | 远程工作与生活 | 状态、通知和表情回应
+tip: 在 Slack 上设置状态（status）是远程团队的基本礼貌：Lunch / Focus time / Off today。别人一看就知道你在不在。
+tip: 看到消息但不需要回复时，react 一个表情就行：thumbs-up 表示收到，eyes 表示「我在看」，white check mark 表示「搞定了」。
+w: status | /ˈsteɪtəs/ | n. | 状态；进展 | set / update your status 设置状态。也指工作进展：What's the status of the PR? 美式读 STAY-tus 或 STAT-us 都可以。 | I set my status to "Focus time" so people know I'm heads-down. | 我把状态设成了「专注时间」，大家就知道我在埋头干活。
+w: notification | /ˌnoʊtɪfɪˈkeɪʃn/ | n. | 通知；提醒 | turn off notifications 关掉通知。重音在 -CA- 上：no-ti-fi-CA-tion。 | I turned off notifications for the #random channel. | 我把 #random 频道的通知关了。
+w: emoji | /ɪˈmoʊdʒi/ | n. | 表情符号 | 读 i-MO-jee。复数 emoji 或 emojis 都行。在海外团队里用 emoji 是正常沟通，不算不专业。 | Just drop a thumbs-up emoji when you've read it. | 看完了回个点赞表情就行。
+w: react | /riˈækt/ | v. | 用表情回应；做出反应 | react with an emoji 用表情回应。名词 reaction：Thanks for all the reactions! | If you agree, just react with a thumbs-up. | 如果同意，回个点赞就行。
+
+=GROUP 📝 | 邮件与写作 | 消息里的高频短语和缩写
+tip: Slack 的语气比邮件随意得多：Hey 开头，Thanks! 结尾就好，不用写 Dear 和 Best regards。
+tip: ASAP 带催促的意思。对同事偶尔用没问题，对上级或客户最好写具体时间：by 3 p.m. today。
+w: quick question | /ˌkwɪk ˈkwestʃən/ | phr. | 问个小问题 | Slack 开头神句：Quick question: ... 后面直接接问题，不用先等对方回 Hi。 | Quick question: is the staging server down, or is it just me? | 问个小问题：staging 服务器挂了吗，还是只有我这样？
+w: heads-up | /ˈhedz ʌp/ | n. | 提前提醒；打个招呼 | Just a heads-up, ... 提前告诉别人一件事；thanks for the heads-up 谢谢提醒。注意中间有连字符。 | Just a heads-up: I'll be offline tomorrow afternoon. | 提前说一声：我明天下午不在线。
+w: FYI | /ˌef waɪ ˈaɪ/ | abbr. | 供参考；跟你说一声 | for your information，不需要对方回复时用。小心语气：Just FYI 很中性，但 FYI, I already did that 可能显得不耐烦。 | FYI, the API docs have moved to Notion. | 跟大家说一声，API 文档已经搬到 Notion 了。
+w: ASAP | /ˌeɪ es eɪ ˈpiː/ | abbr. | 尽快 | as soon as possible。可以读四个字母，也有人读 /ˈeɪsæp/。不急的事最好给具体时间，别滥用。 | Could you review this ASAP? It's blocking the release. | 你能尽快看一下吗？它卡住发版了。
+w: no worries | /ˌnoʊ ˈwɜːriz/ | phr. | 没事；不客气 | 回应道歉或感谢都行。比 It doesn't matter 自然得多，后者有时听起来像「无所谓」。 | No worries, take your time. | 没事，你慢慢来。
+w: thanks in advance | /ˌθæŋks ɪn ədˈvæns/ | phr. | 先谢了 | 请人帮忙的消息结尾常用。有人觉得它暗含「你一定得帮我」，对上级可以换成 I'd really appreciate it。 | Could someone check my PR today? Thanks in advance! | 今天有人能帮我看看 PR 吗？先谢啦！
+w: got it | /ˈɡɑːt ɪt/ | phr. | 明白了；收到 | 表示「懂了，我会照做」，比 OK 或 I know 自然。也可以说 Got it, thanks! | Got it. I'll update the README tonight. | 收到，我今晚更新 README。
+
+=DIALOGUE
+#5 入职第一周的 Slack 规矩 | Kevin 入职第一周，在 Slack 上问前端负责人 Sofia 一个问题，顺便学到了团队的 Slack 规矩。
+@ Kevin, Sofia
+A: Hi Sofia! {Quick question}: where should I ask about the design tokens? | 嗨 Sofia！问个小问题：设计 token 的事我该去哪儿问？
+B: Hey Kevin! Post it in the #frontend channel. More people will see it there. | 嗨 Kevin！发到 #frontend 频道吧，那边看到的人多。
+A: Got it. Should I mention the designer too? | 收到。要不要把设计师也 @ 上？
+B: Yes, mention Nora. But please don't ping the whole channel with @here. | 要，@ 一下 Nora。不过别用 @here 把整个频道都叫一遍。
+A: Ha, okay. Is @here that bad? | 哈，好的。@here 有那么糟吗？
+B: It sends a notification to everyone online. People get annoyed fast. | 它会给所有在线的人发通知，大家很快就烦了。
+A: Makes sense. And should I reply in the channel or in a thread? | 有道理。那回复的时候发在频道里还是线程里？
+B: Always in a thread. It keeps the channel clean. | 永远放在线程里，这样频道才清爽。
+A: {Good to know}. Thanks! | 知道了，谢谢！
+~ 消息太多看不过来
+A: Sofia, {sorry to DM you again}. I'm getting like 200 messages a day. Is that normal? | Sofia，不好意思又私信你。我一天能收到大概 200 条消息，这正常吗？
+B: Ha, yeah. Mute the busy channels, and set a status when you need to focus. | 哈，正常。把热闹的频道静音，要专心的时候设个状态。
+A: Like "Heads down, back at 4"? | 比如「埋头干活中，4 点回来」？
+B: Exactly. And you don't need to reply to everything. Just react with an emoji. | 对。而且不用每条都回，用表情回应一下就行。
+A: So a thumbs-up means "I saw it"? | 所以点赞就表示「我看到了」？
+B: Yep. And the eyes emoji means "I'm looking into it." | 对。眼睛表情表示「我在看了」。
+~ 下班前的提醒
+B: Oh, {heads-up}: the staging server will be down tonight for maintenance. | 哦，提前说一声：staging 服务器今晚要维护，会停掉。
+A: Thanks. Do I need to do anything? | 谢谢。我需要做什么吗？
+B: No, it's just FYI. But please merge your PR ASAP if you want it in tomorrow's release. | 不用，只是跟你说一声。不过如果你想赶上明天的发版，PR 尽快合进去。
+A: Will do. Could you review it before you log off? {Thanks in advance}! | 好的。你下班前能帮我看一下吗？先谢啦！
+B: {No worries}. Send me the link. | 没事，把链接发我。
+A: Sent! And sorry for all the questions today. | 发了！今天问了这么多问题，不好意思。
+B: Don't be. {That's what I'm here for}. | 别这么说，我就是干这个的。
+* Quick question: ...? | 问个小问题：……？ | Quick question: which branch should I deploy from? | 问个小问题：我该从哪个分支部署？
+* Just a heads-up: ... | 提前说一声：…… | Just a heads-up: the demo moved to 3 p.m. today. | 提前说一声：今天的 demo 改到下午 3 点了。
+* Feel free to DM / ping me if ... | 如果……随时私信 / 找我 | Feel free to ping me if the build fails again. | 如果构建再失败，随时找我。
+* Sorry for the slow reply. ... | 抱歉回复晚了。…… | Sorry for the slow reply. I was out for lunch. | 抱歉回复晚了，我刚出去吃午饭了。
+* Could you ... when you get a chance? Thanks in advance! | 你有空的时候能……吗？先谢了！ | Could you check the contract address when you get a chance? Thanks in advance! | 你有空的时候能核对一下合约地址吗？先谢了！
+! 一条完美的 Slack 求助消息，不要只发一个 Hi 干等：Hey team, quick question: the staging deploy keeps failing on my branch. I've already checked the logs and the env vars. Has anyone seen this before? Let's keep the discussion in this thread. Thanks in advance!
