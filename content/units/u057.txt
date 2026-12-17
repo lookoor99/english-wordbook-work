@@ -1,0 +1,68 @@
+=UNIT 57 | Demo 和技术分享
+
+=GROUP 🤝 | 会议与协作 | 准备一次分享
+tip: demo 既是名词也是动词：do a demo / give a demo / demo the new feature。present 作动词时重音在后：pre-SENT；作名词「礼物、现在」时重音在前：PRE-sent。
+tip: 共享屏幕后第一句别忘了确认：Can everyone see my screen? / Can you see my slides? 对方常回答 Loud and clear.（看得清清楚楚）
+fam: present → presentation → presenter；demo → live demo
+w: demo | /ˈdemoʊ/ | n. / v. | 演示；演示（产品） | demonstration 的简称，口语只说 demo。Demo Day 演示日；demo it 演示一下。 | Can you demo the new checkout flow at Friday's all-hands? | 你能在周五的全员会上演示一下新的结账流程吗？
+w: live demo | /ˌlaɪv ˈdemoʊ/ | phr. | 现场演示 | live 读 /laɪv/，不读 /lɪv/。现场演示出问题是常态，大家常开玩笑：The demo gods are not with me today. | I'll do a live demo instead of showing screenshots. | 我直接现场演示，不放截图了。
+w: presentation | /ˌpriːzenˈteɪʃn/ | n. | 演讲；展示；幻灯片 | give a presentation（不说 make a presentation 也可以，但 give 更常用）。也常指那份幻灯片：Can you share the presentation? | I'm giving a short presentation on our new architecture tomorrow. | 我明天要做一个关于新架构的简短分享。
+w: present | /prɪˈzent/ | v. | 展示；做汇报 | present something to someone；present on a topic。注意动词重音在后。presenter 分享人。 | Lucas will present the results to the whole engineering team. | Lucas 会向整个工程团队展示结果。
+w: slide | /slaɪd/ | n. | 幻灯片（的一页） | 一页叫 a slide，整套叫 slides 或 deck。分享时常说 Next slide, please. / Let me go back one slide. | Let me go back one slide. I skipped something important. | 我往回翻一页，刚才跳过了一个重点。
+w: audience | /ˈɔːdiəns/ | n. | 听众；观众 | 集合名词。常说 a technical / non-technical audience。准备分享前先问：Who's the audience? | This is a non-technical audience, so skip the code. | 这次听众不是技术人员，代码就跳过吧。
+
+=GROUP 💬 | 沟通与表达 | 讲的结构：先概览，再深入，最后总结
+tip: 技术分享的标准节奏：At a high level...（先讲全貌）→ Let's deep dive into...（深入一个点）→ In a nutshell... / The key takeaway is...（一句话收尾）。
+tip: 给老板或客户讲东西，先说 bottom line（结论），再说细节。这在海外职场叫 BLUF：Bottom Line Up Front。
+w: overview | /ˈoʊvərvjuː/ | n. | 概述；概览 | give a quick overview、a high-level overview。分享开头常说：I'll start with a quick overview. | I'll start with a quick overview, then we'll look at the code. | 我先简单概述一下，然后再看代码。
+w: at a high level | /ət ə ˌhaɪ ˈlevl/ | phr. | 从宏观上讲；简单来说 | 先讲全局、不讲细节时的开场白。也说 a high-level view / design。 | At a high level, the app has three parts: the frontend, the API, and the contracts. | 从宏观上讲，这个应用分三部分：前端、API 和合约。
+w: deep dive | /ˈdiːp daɪv/ | n. | 深入探讨；深度分析 | do a deep dive into something。也可当动词短语：Let's deep dive into the caching. 和 overview 相对。 | Next week, Priya will do a deep dive into our indexing setup. | 下周 Priya 会深入讲一讲我们的索引方案。
+w: highlight | /ˈhaɪlaɪt/ | v. / n. | 突出；重点 | 动词：I want to highlight two things.（我想强调两点）名词：the highlights of the release。也指屏幕上「高亮」某段代码。 | I want to highlight one number: gas costs dropped by 40%. | 我想强调一个数字：Gas 成本降低了 40%。
+w: key takeaway | /ˌkiː ˈteɪkəweɪ/ | phr. | 核心要点；最重要的收获 | 分享结尾常用：The key takeaway is... 复数 key takeaways。takeaway 单独用也指「外卖」（英式）。 | The key takeaway is simple: test on a fork before you deploy. | 核心要点很简单：部署前先在分叉链上测试。
+w: in a nutshell | /ɪn ə ˈnʌtʃel/ | phr. | 简而言之 | 用一两句话总结。比 in summary 口语。只能放句首或句尾：So, in a nutshell, ... | In a nutshell, users don't need ETH to pay anymore. | 简而言之，用户付款不再需要持有 ETH 了。
+w: bottom line | /ˌbɑːtəm ˈlaɪn/ | phr. | 结论；底线 | The bottom line is... 最关键的结论是……。原意是财务报表最后一行（利润）。 | The bottom line is that we can launch two weeks early. | 结论就是：我们可以提前两周上线。
+
+=GROUP 💬 | 沟通与表达 | 现场串场用语
+tip: 现场演示卡住时，别慌，说一句 Bear with me for a second. 然后继续。观众完全能理解。
+tip: 换话题的过渡句：Moving on... / Okay, moving on to the demo. / Let's quickly recap before questions.
+w: bear with me | /ˌber wɪð ˈmiː/ | phr. | 请稍等；请耐心一点 | 注意是 bear（忍耐），不是 bare。页面加载慢、找文件时常说 Bear with me for a second. | It's still loading. Bear with me for a second. | 还在加载，请稍等一下。
+w: moving on | /ˌmuːvɪŋ ˈɑːn/ | phr. | 接下来；我们继续 | 讲完一部分、转到下一部分的过渡语：Moving on to the next slide. 也可以 Let's move on. | Okay, moving on to the roadmap for next quarter. | 好，接下来讲下个季度的路线图。
+w: recap | /ˈriːkæp/ | n. / v. | 回顾；总结 | 名词重音在前 RE-cap。a quick recap / to recap。会议后发的总结邮件也叫 recap。 | Quick recap before we take questions. | 回答问题之前先快速回顾一下。
+w: Q&A | /ˌkjuː ən ˈeɪ/ | abbr. | 问答环节 | 读 Q and A。常说 open it up for Q&A / We'll have Q&A at the end. 也说 questions。 | We'll keep ten minutes at the end for Q&A. | 我们最后留十分钟做问答。
+
+=DIALOGUE
+#57 演示日：无 Gas 支付 | Demo Day 上，主持人 Grace 请开发 Lucas 演示团队新做的「免 Gas 结账」功能（用 ERC-4337 的 paymaster 替用户付 Gas）。
+@ Grace, Lucas
+A: Okay, {welcome back}, everyone. Next up is Lucas. He's going to present our new gasless checkout. | 好，欢迎回来，各位。下一位是 Lucas，他会展示我们新做的免 Gas 结账。
+B: Thanks, Grace. Hi all. Can everyone see my slides? | 谢谢 Grace，大家好。大家能看到我的幻灯片吗？
+A: {Loud and clear}. | 看得清清楚楚。
+B: Great. I'll start with a quick overview, then a live demo, and then questions. | 好。我先简单概述一下，然后现场演示，最后问答。
+A: Sounds good. Take it away. | 好的，开始吧。
+B: So, at a high level, users can now pay without holding any ETH. We pay the gas for them. | 从宏观上讲，用户现在付款不需要持有任何 ETH，我们替他们付 Gas。
+A: Through a paymaster, right? | 是通过 paymaster 实现的，对吧？
+B: Exactly. We'll do a deep dive on the paymaster in a separate session. | 没错。关于 paymaster，我们会另外安排一次深入分享。
+A: Looking forward to it. Okay, show us the magic! | 很期待。好，让我们看看效果吧！
+~ 现场演示
+B: Okay, moving on to the demo. {Fingers crossed}. | 好，接下来是演示环节。祈祷一下。
+A: Ha. The demo gods are watching. | 哈，演示之神在看着你呢。
+B: So I connect a brand-new wallet. Zero ETH. I click "Pay." Hmm, it's still loading. Bear with me. | 我连接一个全新的钱包，余额是零。点「支付」。嗯，还在加载，稍等一下。
+A: {Take your time}. | 不着急。
+B: {There we go}! Paid, with no gas. And here's the transaction on Etherscan. | 好了！支付成功，没花 Gas。这是 Etherscan 上的交易记录。
+A: Nice! Can you highlight the part that shows the paymaster? | 不错！你能把显示 paymaster 的那部分标出来吗？
+B: Sure. See this field? That's our paymaster contract. It paid the gas. | 当然。看这个字段，这就是我们的 paymaster 合约，Gas 是它付的。
+A: Love it. That's really clean. | 太棒了，非常清楚。
+~ 总结和问答
+B: Okay, quick recap. In a nutshell: no ETH needed, and fewer people drop off at checkout. | 好，快速回顾一下。简而言之：不需要 ETH，在结账环节流失的人更少了。
+A: So what's the bottom line for the business? | 那对业务来说，结论是什么？
+B: Conversion went up eighteen percent in the beta. That's the key takeaway. | 内测期间转化率提升了 18%。这就是最重要的一点。
+A: Impressive! Okay, let's open it up for Q&A. First one from the chat: "What stops someone from draining the paymaster?" | 厉害！好，进入问答环节。聊天区第一个问题：「怎么防止有人把 paymaster 的钱耗光？」
+B: {Great question}. We set a daily limit per user, and we only sponsor calls to our own contracts. | 好问题。我们给每个用户设了每日上限，而且只为调用我们自己合约的交易付 Gas。
+A: Makes sense. Last one: can we share this presentation with the sales team? | 有道理。最后一个：这份分享能发给销售团队吗？
+B: Of course. I'll make a shorter version for a non-technical audience. | 当然。我会给非技术的听众做一个精简版。
+A: Perfect. Thanks, Lucas. Great job! | 完美。谢谢 Lucas，讲得太好了！
+* I'll start with a quick overview, then ... | 我先简单概述一下，然后…… | I'll start with a quick overview, then show you the dashboard. | 我先简单概述一下，然后给大家看仪表盘。
+* At a high level, ... | 从宏观上讲，…… | At a high level, it's just a queue and two workers. | 从宏观上讲，它就是一个队列加两个 worker。
+* I want to highlight ... | 我想强调…… | I want to highlight one risk before we move on. | 继续之前，我想强调一个风险。
+* In a nutshell, ... | 简而言之，…… | In a nutshell, the new API is faster and cheaper. | 简而言之，新 API 更快也更便宜。
+* The key takeaway is ... | 最重要的一点是…… | The key takeaway is that we need better monitoring. | 最重要的一点是我们需要更好的监控。
+! 五分钟技术分享的串场模板：Can everyone see my slides? Great. I'll start with a quick overview. At a high level, ... Okay, moving on to the live demo. Bear with me, it's loading. I want to highlight this part. Quick recap: in a nutshell, ... The key takeaway is ... The bottom line is ... Okay, let's open it up for Q&A.
