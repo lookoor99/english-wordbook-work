@@ -1,0 +1,69 @@
+=UNIT 4 | 没听懂怎么办：请对方重复和解释
+
+=GROUP 💬 | 沟通与表达 | 没听清：请对方再说一遍
+tip: 没听清千万不要装懂。最自然的三句：Sorry, I didn't catch that. / Could you say that again? / Could you speak a bit more slowly?
+tip: 母语者很少说 Pardon?，更常用的是 Sorry? 或 Sorry, come again?（很口语）。
+w: repeat | /rɪˈpiːt/ | v. | 重复；再说一遍 | Could you repeat that? 很礼貌。别说 repeat again，repeat 本身就有「再」的意思。 | Sorry, could you repeat the last part? | 不好意思，最后那部分能再说一遍吗？
+w: slowly | /ˈsloʊli/ | adv. | 慢慢地 | 请人放慢：Could you speak a bit more slowly? 加 a bit 更客气，对方完全不会介意。 | Could you go over that a bit more slowly? | 那部分能稍微讲慢一点吗？
+w: catch | /kætʃ/ | v. | 听清；听到 | I didn't catch that 没听清；I didn't catch your name 没听清你的名字。过去式 caught。 | Sorry, I didn't catch your name. Was it Marcus? | 抱歉，没听清你的名字，是 Marcus 吗？
+w: spell | /spel/ | v. | 拼写 | 人名、网址、工具名听不清时问：Could you spell that for me? 回答时逐个字母读：M-A-R-C-U-S。 | Could you spell your last name for me? | 能拼一下你的姓吗？
+w: follow | /ˈfɑːloʊ/ | v. | 跟上（思路）；听懂 | Are you following me? / Sorry, I'm not following. 表示「没跟上」比 I don't understand 更柔和。 | Sorry, I'm not following. Which service are we talking about? | 抱歉我没跟上，我们说的是哪个服务？
+
+=GROUP 💬 | 沟通与表达 | 听清了但没懂：请对方解释
+tip: 词听懂了但没懂意思，就把对方原话放进去问：What do you mean by "soft launch"? 对方马上知道你卡在哪。
+tip: Just to clarify, ... 后面用自己的话复述一遍，是开会时最安全、也最显专业的确认方式。
+w: mean | /miːn/ | v. | 意思是；指 | What do you mean by "X"? 问某个具体的词。不要说 What's your mean?（中式英语）。过去式 meant。 | What do you mean by "soft launch"? | 你说的 soft launch 是什么意思？
+w: understand | /ˌʌndərˈstænd/ | v. | 理解；明白 | 确认对方意思：If I understand correctly, ... 只说 I don't understand 有点生硬，可以换成 I'm not sure I understand。 | If I understand correctly, you want the API live by Friday? | 如果我没理解错，你是希望周五前 API 能上线？
+w: clarify | /ˈklærəfaɪ/ | v. | 澄清；说清楚 | Just to clarify, ... 复述确认；Could you clarify ...? 请对方说明。重音 CLAR-i-fy。 | Just to clarify, do you want me to fix the bug or rewrite the module? | 我确认一下，你是要我修这个 bug，还是重写这个模块？
+w: confused | /kənˈfjuːzd/ | adj. | 困惑的；搞不清的 | 人用 confused（我搞不清），事情用 confusing（这事让人糊涂）。I'm a bit confused 比 I don't understand 自然。 | I'm a bit confused about which branch to use. | 我有点搞不清该用哪个分支。
+w: explain | /ɪkˈspleɪn/ | v. | 解释 | explain something to someone。不说 explain me（中式英语高频错误），要说 explain it to me。 | Could you explain the reward logic to me again? | 你能再给我讲一遍奖励逻辑吗？
+w: example | /ɪɡˈzæmpl/ | n. | 例子 | for example 比如。请对方举例：Could you give me an example? 美式读 ig-ZAM-pl。 | Could you give me an example of a failed transaction? | 你能举个交易失败的例子吗？
+w: rephrase | /ˌriːˈfreɪz/ | v. | 换个说法 | 自己没说清：Let me rephrase that. 请对方换说法：Could you rephrase that? | Let me rephrase that. What I mean is, the page is too slow. | 我换个说法：我的意思是这个页面太慢了。
+w: specific | /spəˈsɪfɪk/ | adj. | 具体的 | Could you be more specific? 很常用；to be specific 具体来说。重音 spe-CIF-ic。 | Could you be more specific? Which page is slow? | 能说具体一点吗？哪个页面慢？
+
+=GROUP 🤝 | 会议与协作 | 网卡了、有回音、没开麦
+tip: 对方网卡说 You're breaking up / You froze for a second. 自己网不好说 Sorry, my connection is bad. Let me turn off my camera.
+tip: mute 和 unmute 都能当动词：I'll mute myself. / Can you unmute? 有人没开麦就说话，大家会提醒：You're on mute!
+w: break up | /ˌbreɪk ˈʌp/ | phr. | （声音）断断续续 | 一般用进行时：You're breaking up. 也可以说 You're cutting out。 | Sorry, you're breaking up. Can you say that again? | 不好意思，你声音断断续续的，能再说一遍吗？
+w: connection | /kəˈnekʃn/ | n. | 网络连接 | bad / unstable connection 网不好。比 my network is bad 地道。 | My connection is a bit unstable today, so I'll keep my camera off. | 我今天网不太稳，摄像头就先不开了。
+w: mute | /mjuːt/ | v. / n. | 静音 | You're on mute（你没开麦）是会议高频句；mute yourself 把自己静音。 | I'll stay on mute when I'm not talking. My kids are home. | 我不说话的时候就静音，孩子在家。
+w: unmute | /ˌʌnˈmjuːt/ | v. | 取消静音；开麦 | Don't forget to unmute! 提醒别人开麦。 | Can you unmute? We can't hear you. | 你能开一下麦吗？我们听不到你。
+w: echo | /ˈekoʊ/ | n. | 回音 | 有回音时说 There's an echo. 常见原因是外放，可以建议 Could you use headphones? | There's a bit of an echo. Are you using your laptop speakers? | 有点回音，你是用电脑外放吗？
+
+=DIALOGUE
+#4 跟上一个语速很快的技术负责人 | Jun 在成都，第一次和悉尼的技术负责人 Marcus 一对一视频。Marcus 说话快、爱用俚语，网还不太好。
+@ Marcus, Jun
+A: Okay, so the plan is we move the indexer to... and then the... webhooks... | 好，计划是我们把 indexer 迁到……然后……webhook……
+B: Sorry Marcus, {you're breaking up}. I think your connection is bad. | 抱歉 Marcus，你声音断断续续的。我觉得你网不好。
+A: Is this better? I just switched to my phone's hotspot. | 现在好点了吗？我刚切到手机热点。
+B: Yes, much better. Could you repeat the last part? {I didn't catch it}. | 好多了。最后那部分能再说一遍吗？我没听清。
+A: Sure. We need to move the indexer to the new server before Friday. | 好的。我们要在周五之前把 indexer 迁到新服务器上。
+B: Got it. And could you speak a bit more slowly? English isn't my first language. | 明白。另外你能说慢一点吗？英语不是我的母语。
+A: Oh, of course. {My bad}. I talk way too fast when I'm excited. | 哦，当然。怪我，我一激动就说得特别快。
+~ 听不懂的地方
+A: So, honestly, the old indexer is a bit of a {dumpster fire}. | 说实话，老的 indexer 简直是一团糟。
+B: Sorry, what do you mean by "dumpster fire"? | 抱歉，你说的 dumpster fire 是什么意思？
+A: Ha, it means a total mess. It keeps crashing, and nobody wants to touch it. | 哈，就是一团乱麻的意思。它老是崩，谁都不想碰。
+B: I see. Just to clarify, you want me to rewrite it? | 明白了。我确认一下，你是想让我重写它？
+A: Not exactly. I want you to make it stable first. | 不完全是。我想让你先把它弄稳定。
+B: Sorry, I'm a little confused. Can you be more specific about "stable"? | 抱歉，我有点没搞懂。「稳定」能说得具体一点吗？
+A: Fair question. Let me rephrase. It shouldn't crash more than once a month. | 问得好。我换个说法：它一个月最多只能崩一次。
+B: Okay, that's clear. Can you explain why it crashes? | 好，这下清楚了。你能解释一下它为什么会崩吗？
+A: We're not sure. Memory, maybe. For example, last Monday it died after a big NFT mint. | 我们也不确定，可能是内存问题。比如上周一一次大的 NFT mint 之后它就挂了。
+B: Okay, I understand. I'll check the logs first. | 好，我明白了。我先看看日志。
+A: Great. Are you still following me, or am I too fast again? | 好。你还跟得上吗？还是我又说太快了？
+B: {I'm with you}. What's the name of the log tool again? Could you spell it? | 跟得上。那个日志工具叫什么来着？能拼一下吗？
+A: Sure. G-R-A-F-A-N-A. Grafana. I'll drop the link in the chat. | 好。G-R-A-F-A-N-A，Grafana。我把链接发到聊天框里。
+~ 会议收尾
+A: Hmm, I'm hearing an echo. Is that from your side? | 嗯，我这边听到回音了，是你那边的吗？
+B: Sorry! It's my laptop speakers. Let me grab my headphones. | 抱歉！是我电脑外放的问题，我去拿耳机。
+A: Much better. I'll stay on mute when I'm not talking. My dog barks at everything. | 好多了。我不说话的时候就静音，我家狗见什么叫什么。
+B: Ha, okay. Just don't forget to unmute when you need me! | 哈，好的。需要我的时候别忘了开麦就行！
+A: {Will do}. Thanks, Jun. You did great today. | 一定。谢谢 Jun，你今天表现很好。
+B: Thanks for being patient. I'll send a short summary after the call, {just to make sure} I got everything. | 谢谢你这么有耐心。会后我发个简短的总结，确保我没漏掉什么。
+* Sorry, I didn't catch that. Could you ...? | 抱歉没听清，你能……吗？ | Sorry, I didn't catch that. Could you say the number again? | 抱歉没听清，你能再说一遍那个数字吗？
+* What do you mean by "..."? | 你说的「……」是什么意思？ | What do you mean by "ship it dark"? | 你说的 ship it dark 是什么意思？
+* Just to clarify, ...? | 我确认一下，……？ | Just to clarify, the deadline is Friday my time, not yours? | 我确认一下，截止时间是我这边的周五，不是你那边的？
+* Could you be more specific about ...? | 关于……能说得具体一点吗？ | Could you be more specific about the error? What does it say? | 关于那个报错能说具体一点吗？上面写的什么？
+* Sorry, you're breaking up. / I think my connection is bad. | 抱歉你声音断断续续的。/ 我这边网好像不好。 | Sorry, I think my connection is bad. Let me rejoin the call. | 抱歉我这边网好像不好，我重新进一下会。
+! 听不懂时的「救命五句」，背熟了开会再也不用装懂：Sorry, I didn't catch that. / Could you speak a bit more slowly? / What do you mean by "..."? / Just to clarify, you mean ...? / Could you give me an example?
