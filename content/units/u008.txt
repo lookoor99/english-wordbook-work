@@ -1,0 +1,65 @@
+=UNIT 8 | 说说工作状态和情绪
+
+=GROUP 🙂 | 情绪与评价 | 忙、累、压力大
+tip: 「很忙」可以分层：busy（忙）→ swamped（忙到被淹没）→ overwhelmed（应付不过来，心理上快被压垮了）。
+tip: 海外团队很重视心理健康。在一对一里说 I'm a bit burned out 不丢人，好的 manager 会帮你调整工作量。
+w: busy | /ˈbɪzi/ | adj. | 忙的 | busy with something / busy + -ing：I'm busy fixing bugs。不说 I'm busy in fixing。 | I'm busy with the audit fixes this week, but I can help next week. | 我这周忙着改审计发现的问题，下周可以帮你。
+w: swamped | /swɑːmpt/ | adj. | 忙得不可开交 | 口语，比 very busy 地道。推掉新任务时很好用：I'm swamped this week. | Sorry, I'm swamped today. Can it wait until tomorrow? | 抱歉，我今天忙疯了，能等到明天吗？
+w: overwhelmed | /ˌoʊvərˈwelmd/ | adj. | 应付不过来；被压垮 | 强调心理上承受不了：feel overwhelmed by / with something。跟 manager 说清楚，比默默加班好。 | I feel a bit overwhelmed with three projects at once. | 同时做三个项目，我感觉有点应付不过来。
+w: stressed | /strest/ | adj. | 有压力的；紧张的 | 口语常说 stressed out。名词 stress：under a lot of stress。 | Everyone gets a bit stressed before a mainnet launch. | 主网上线前大家都会有点紧张。
+w: tired | /ˈtaɪərd/ | adj. | 累的 | 注意 tired of something 是「厌倦了」：I'm tired of these flaky tests. | I'm pretty tired after three late-night calls this week. | 这周开了三次深夜会，我挺累的。
+w: burned out | /ˌbɜːrnd ˈaʊt/ | phr. | 精疲力竭；职业倦怠 | 长期过劳之后身心都被掏空。名词 burnout。英式常写 burnt out。 | I was completely burned out after the last launch. | 上次上线之后我彻底被掏空了。
+w: take a break | /ˌteɪk ə ˈbreɪk/ | phr. | 休息一下 | 短休长休都能用。开会中途：Let's take a five-minute break. | You've been coding all day. Take a break! | 你写了一整天代码了，休息一下吧！
+w: energy | /ˈenərdʒi/ | n. | 精力 | low energy 没精神；I don't have the energy for ... 重音在前 EN-er-gy，g 读 /dʒ/。 | My energy is pretty low today, so I'll focus on small tasks. | 我今天没什么精神，就先做些小任务。
+
+=GROUP 🙂 | 情绪与评价 | 紧张、担心、烦躁，然后松了口气
+tip: worried 是担心某件事会出问题；nervous 是事情发生之前的紧张（面试、上线、演讲前）。
+tip: frustrated 不是「沮丧」那么简单，更接近「烦躁、恼火」：事情一直不顺、怎么弄都不行的那种感觉。
+w: worried | /ˈwɜːrid/ | adj. | 担心的 | worried about something。I'm a little worried about ... 是委婉指出风险的好方法。 | I'm a little worried about the gas costs on mainnet. | 我有点担心主网上的 gas 成本。
+w: nervous | /ˈnɜːrvəs/ | adj. | 紧张的 | 事前紧张：nervous about the demo / interview。 | I'm always nervous before a live demo. | 每次现场 demo 之前我都很紧张。
+w: frustrated | /ˈfrʌstreɪtɪd/ | adj. | 烦躁的；恼火的 | frustrated with / by something。形容事情用 frustrating：This bug is so frustrating. | I got really frustrated when the build failed for the fifth time. | 构建第五次失败的时候我真的很烦。
+w: calm | /kɑːm/ | adj. | 冷静的；平静的 | l 不发音，读 /kɑːm/。stay calm 保持冷静。 | She stayed calm during the outage and fixed it in ten minutes. | 线上故障时她很冷静，十分钟就修好了。
+w: relieved | /rɪˈliːvd/ | adj. | 松了一口气的 | I'm so relieved! 事情顺利结束后用。也可以说 What a relief! | I was so relieved when the audit came back clean. | 审计结果没发现问题，我真是松了一口气。
+
+=GROUP 🙂 | 情绪与评价 | 积极的状态：兴奋、自豪、有动力
+tip: -ed 形容人的感受（I'm excited），-ing 形容事物（It's exciting）。说 I'm exciting 意思就变成「我是个让人兴奋的人」。
+tip: proud of 不只用来夸自己，夸队友更常用：I'm really proud of this team.
+w: excited | /ɪkˈsaɪtɪd/ | adj. | 兴奋的；很期待的 | excited about something / to do something。职场里常用来表达积极态度：I'm excited to work on this. | I'm really excited about the new staking feature. | 我对新的 staking 功能很期待。
+w: proud | /praʊd/ | adj. | 自豪的 | proud of someone / something。英文里的 proud 是正面词，不是中文「骄傲自大」的意思。 | I'm proud of how fast we shipped this. | 我们这么快就上线了，我挺自豪的。
+w: motivated | /ˈmoʊtɪveɪtɪd/ | adj. | 有动力的 | feel motivated to do something；招聘里常见 self-motivated（自驱力强）。 | Talking to users directly keeps me motivated. | 直接和用户交流让我一直有动力。
+w: confident | /ˈkɑːnfɪdənt/ | adj. | 有信心的；有把握的 | confident in / about something / confident that ... 汇报时说 I'm fairly confident 比 I think maybe 专业得多。 | I'm fairly confident we can finish this by Friday. | 我挺有把握周五前能做完。
+
+=DIALOGUE
+#8 上线周之后的一对一 | 主网上线刚过去一周，伦敦的工程经理 Aisha 在一对一里问广州的开发 Ming 最近状态怎么样。
+@ Aisha, Ming
+A: Hey Ming! So, how are you feeling after launch week? | 嗨 Ming！上线这周过完，你感觉怎么样？
+B: Honestly? Pretty tired. But also relieved. We made it! | 说实话？挺累的，但也松了口气。我们做到了！
+A: Ha, {we sure did}. I know the last two weeks were crazy. | 哈，确实做到了。我知道这两周特别疯狂。
+B: Yeah, I was swamped. Bug fixes, audit fixes, late-night calls... | 是啊，我忙得团团转。修 bug、改审计问题、半夜开会……
+A: You must've been really stressed. | 你压力肯定很大吧。
+B: A bit. The night before launch, I was so nervous I couldn't sleep. | 有一点。上线前一晚我紧张得睡不着。
+A: {Totally understandable}. We were all worried about the bridge contract. | 完全能理解。我们都很担心那个跨链桥合约。
+B: Right. And when the tests failed at midnight, I got really frustrated. | 对。半夜测试挂了的时候，我真的很烦躁。
+A: But you stayed calm on the call. That helped everyone a lot. | 但你在会上一直很冷静，这帮了大家很大的忙。
+B: Really? {It didn't feel that way}! | 真的吗？我自己可不觉得！
+~ 说说真实的状态
+A: Can I ask you something? Do you feel overwhelmed right now? | 我能问你个问题吗？你现在会觉得应付不过来吗？
+B: Hmm, a little. I'm still busy with post-launch bugs, and my energy is low. | 嗯，有一点。我还在忙上线后的 bug，精力也不太够。
+A: Thanks for being honest. I don't want anyone on this team to get burned out. | 谢谢你说实话。我不希望团队里任何人被累垮。
+B: I appreciate that. Maybe I just need to take a break. | 谢谢你。也许我只是需要休息一下。
+A: Definitely. Why don't you take Friday off? {You've earned it}. | 当然。你周五休一天吧？这是你应得的。
+B: Really? That would be amazing. Thank you. | 真的吗？那太好了，谢谢。
+~ 接下来想做什么
+A: And {for what it's worth}, I'm really proud of what you built. | 另外，不管怎么说，我真的为你做出来的东西感到骄傲。
+B: Thanks, Aisha. {That means a lot}. | 谢谢 Aisha，这对我意义很大。
+A: So, what's next for you? Anything you're excited about? | 那接下来呢？有什么你特别期待的吗？
+B: Yes! Gas optimization. I feel really motivated to learn it properly. | 有！gas 优化。我很有动力把它好好学一学。
+A: Love that. You'd be great at it. | 太好了，你肯定会做得很好。
+B: Thanks. I'm not confident with assembly yet, but {I'll get there}. | 谢谢。我对内联汇编还没什么把握，不过我会学会的。
+A: You will. Enjoy your long weekend! | 你一定会的。好好享受你的三天周末吧！
+* Honestly, I'm feeling a bit ... | 说实话，我感觉有点…… | Honestly, I'm feeling a bit overwhelmed this sprint. | 说实话，这个 sprint 我感觉有点应付不过来。
+* I'm swamped with ... this week. | 我这周忙着……，忙不过来 | I'm swamped with client calls this week. Can we talk on Monday? | 我这周客户电话多到忙不过来，我们周一再聊行吗？
+* I was so relieved when ... | ……的时候我真是松了口气 | I was so relieved when the tests finally passed. | 测试终于通过的时候，我真是松了口气。
+* I'm really proud of ... | 我真的为……感到自豪 | I'm really proud of how the team handled the outage. | 我真的为团队处理故障的方式感到自豪。
+* I'm not confident with ... yet, but I'll get there. | 我对……还没把握，不过我会学会的 | I'm not confident with Rust yet, but I'll get there. | 我对 Rust 还没什么把握，不过我会学会的。
+! 在一对一里说出真实状态（不要只说 I'm fine）：Honestly, I'm a bit tired. I was swamped during launch week, and I'm still busy with bugs. I'm not burned out yet, but I think I need to take a break. After that, I'm really excited to work on gas optimization.
