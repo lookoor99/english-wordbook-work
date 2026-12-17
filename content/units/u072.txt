@@ -1,0 +1,68 @@
+=UNIT 72 | DAO、治理和社区
+
+=GROUP 🌐 | Web3 社区与行业 | DAO 是怎么做决定的
+tip: 一个提案的标准流程：先 post on the forum 讨论 → 在 Snapshot 上投票（链下、免费）→ 达到 quorum → 通过后由多签或链上合约执行。
+tip: DAO 读作一个词 /daʊ/，和 how、now 押韵，不要一个字母一个字母念。
+fam: govern → governance → governor；vote → voter → voting power；delegate → delegation → delegator
+w: DAO | /daʊ/ | n. | 去中心化自治组织 | Decentralized Autonomous Organization。读作 "dow"。说 the DAO 时如果没有上下文，老玩家会想到 2016 年那次著名的被黑事件。 | We're building the voting app for a DAO with about 3,000 members. | 我们在给一个有大约 3000 名成员的 DAO 做投票应用。
+w: governance | /ˈɡʌvərnəns/ | n. | 治理 | 不可数。常见搭配：governance token、governance proposal、on-chain governance（链上治理）和 off-chain governance（链下治理）。 | All big changes go through governance, so the core team can't just push them. | 所有大的改动都要走治理流程，所以核心团队不能自己直接上。
+w: vote | /voʊt/ | n. / v. | 投票 | vote on a proposal（对提案投票）、vote for / against（投赞成 / 反对票）、cast a vote（投出一票）。注意是 vote on，不说 vote the proposal。 | Voting ends on Friday, so make sure you vote on the fee proposal. | 投票周五截止，记得给手续费那个提案投票。
+w: voting power | /ˈvoʊtɪŋ ˌpaʊər/ | phr. | 投票权重 | 一般按持币量计算（one token, one vote）。社区最常吐槽的就是 whales have too much voting power（巨鲸权重太大）。 | Three wallets hold almost 40 percent of the voting power. | 三个钱包掌握了将近 40% 的投票权重。
+w: quorum | /ˈkwɔːrəm/ | n. | 法定票数；最低参与门槛 | 提案要达到最低参与票数才有效。搭配：reach / hit / meet quorum、fail to reach quorum。读 KWOR-um。 | The proposal passed, but it barely reached quorum. | 提案通过了，但只是勉强达到法定票数。
+w: delegate | /ˈdelɪɡeɪt/ | v. / n. | 委托（投票权）；被委托的代表 | delegate your votes to someone（把票委托给某人）；名词 a delegate 指接受委托的人。动词尾音读 -gate，名词读 -gət。职场里也常说 delegate tasks（分派任务）。 | If you don't have time to read every proposal, you can delegate your votes to someone you trust. | 如果你没时间看每个提案，可以把票委托给你信任的人。
+w: snapshot | /ˈsnæpʃɑːt/ | n. | 快照；Snapshot 投票工具 | 两个意思：1）在某个区块记录所有人的余额（take a snapshot at block X）；2）Snapshot 是最常用的链下投票工具，投票只需签名、不花 Gas。 | The snapshot was taken at block 21,500,000, so tokens you bought after that don't count. | 快照是在第 21,500,000 个区块拍的，之后买的代币不算。
+
+=GROUP 💸 | 代币与 DeFi | 金库、资助和激励
+tip: 想接 Web3 的活儿又没有客户？很多生态都有 grants（资助计划）：Ethereum Foundation、Optimism、Arbitrum、Base 等。申请时把交付物和里程碑写清楚，钱通常按 milestone 分批拿。
+tip: incentive 和 alignment 是 DAO 讨论里出现频率最高的两个词：激励设计得好，大家的利益才能对齐（aligned）。
+fam: align → aligned → alignment；incentive → incentivize；decentralize → decentralized → decentralization
+w: treasury | /ˈtreʒəri/ | n. | 金库；公共资金 | DAO 的公共资金，一般放在多签钱包里。搭配：treasury management、paid from the treasury。读 TREZH-uh-ree。 | The treasury holds about 12 million dollars, mostly in stablecoins. | 金库里大约有 1200 万美元，大部分是稳定币。
+w: grant | /ɡrænt/ | n. / v. | 资助；拨款 | apply for a grant、get a grant from the Foundation、a grants program。对独立开发者是很好的起步资金。 | I applied for a grant to build an open-source SDK for the protocol. | 我申请了一笔资助，给这个协议做一个开源 SDK。
+w: incentive | /ɪnˈsentɪv/ | n. | 激励 | 常说 token incentives、liquidity incentives；批评别人设计时说 misaligned incentives（激励不一致）。 | Once the incentives ended, most of the liquidity left. | 激励一结束，大部分流动性就跑了。
+w: alignment | /əˈlaɪnmənt/ | n. | 利益一致；目标一致 | Web3 里常说 long-term alignment；代币设 vesting 就是为了让团队和社区利益一致。职场里也常说 get alignment on something（就某事达成一致）。 | The four-year vesting is there for long-term alignment with the community. | 设四年归属期是为了和社区保持长期利益一致。
+w: decentralization | /diːˌsentrələˈzeɪʃn/ | n. | 去中心化 | 常说 progressive decentralization（渐进式去中心化）：先由团队主导，再一步步把权力交给社区。 | Our plan is progressive decentralization. The team controls upgrades for now, and the DAO takes over later. | 我们的计划是渐进式去中心化：现在由团队控制升级，之后交给 DAO。
+
+=GROUP 🌐 | Web3 社区与行业 | 社区里的各种角色
+tip: Web3 项目的「社区」主要在 Discord、Telegram、X 和治理论坛（多数用 Discourse）。想被项目方注意到，最好的办法是在论坛上认真发帖、在 Discord 里帮别人解答问题。
+tip: 防骗常识：真正的 mod（moderator）和团队成员绝不会先私信你。有人主动 DM 说要帮你，直接 block and report。
+w: community | /kəˈmjuːnəti/ | n. | 社区 | Web3 项目极其看重社区：community call（社区电话会）、community-driven（社区驱动的）、grow the community。 | We have a community call every Thursday on Discord. | 我们每周四在 Discord 上开社区电话会。
+w: forum | /ˈfɔːrəm/ | n. | 论坛 | 提案一般先在 governance forum 上讨论，再去投票。搭配：post on the forum、a forum post。 | Please post your idea on the forum first and get some feedback before the vote. | 请先把你的想法发到论坛上，投票之前听听大家的反馈。
+w: core team | /ˌkɔːr ˈtiːm/ | phr. | 核心团队 | 指项目的全职核心成员；和 contributors（贡献者）相对。也常说 core contributors。 | The core team is only eight people, but we have over 200 contributors. | 核心团队只有八个人，但我们有两百多个贡献者。
+w: ambassador | /æmˈbæsədər/ | n. | 大使（社区推广者） | ambassador program（大使计划）：在当地推广项目、办活动、翻译内容，通常有代币或奖金。重音在第二音节 am-BASS-a-dor。 | Our ambassador in Vietnam runs a meetup every month. | 我们在越南的大使每个月办一次线下聚会。
+w: moderator | /ˈmɑːdəreɪtər/ | n. | 版主；管理员 | 口语简称 mod / mods。在 Discord 里管频道、删诈骗链接、回答新人问题。 | Ask a moderator if you're not sure. And remember, mods will never DM you first. | 不确定就问管理员。还有记住，管理员绝不会先私信你。
+
+=DIALOGUE
+#72 想申请 DAO 的资助 | Kevin 想给一个 DAO 做治理看板，申请资助前先在 Discord 语音里请教核心贡献者 Aisha。
+@ Aisha, Kevin
+A: Hey Kevin, {thanks for hopping on}. I saw your post in the grants channel. | 嘿 Kevin，谢谢你来语音。我看到你在资助频道发的帖子了。
+B: Thanks for {making time}. I'm new to how a DAO works, so {bear with me}. | 谢谢你抽时间。我对 DAO 怎么运作还很陌生，请多包涵。
+A: No problem. In short, token holders run the governance. Any big change needs a vote. | 没问题。简单说，治理由持币人来做。任何大的改动都需要投票。
+B: Is it one person, one vote? | 是一人一票吗？
+A: No, one token, one vote. So your voting power depends on how many tokens you hold. | 不是，一币一票。所以你的投票权重取决于你持有多少代币。
+B: Doesn't that give whales too much power? | 那巨鲸的权力不会太大吗？
+A: {That's a fair point}. That's why we push people to delegate to active members. | 说得有道理。所以我们鼓励大家把票委托给活跃的成员。
+B: And how do you know enough people voted? | 那怎么知道投票的人够不够？
+A: We need quorum. That's four percent of the supply. We use Snapshot, so voting is free. | 要达到法定票数，也就是总量的 4%。我们用 Snapshot，所以投票是免费的。
+~ 聊聊资助
+B: Got it. So, my idea is a dashboard that shows every proposal and how each delegate voted. | 明白。我的想法是做一个看板，展示每个提案，以及每个代表是怎么投的。
+A: {Love it}. People always complain that the forum is too hard to follow. | 很喜欢。大家老是抱怨论坛太难跟进了。
+B: How does the grant work? Do you pay it all at once? | 资助是怎么运作的？是一次性付清吗？
+A: No, the treasury pays in milestones. Usually thirty percent upfront. | 不是，金库按里程碑付款。一般先付 30%。
+B: That's fair. It keeps the incentives clear on both sides. | 很合理。这样双方的激励都很清楚。
+A: Exactly. We care a lot about alignment. We'd love you to stick around after the grant. | 没错。我们很看重利益一致。我们也希望资助结束后你能继续留下来。
+B: For sure. So who makes the final call? The core team? | 当然。那最后谁拍板？核心团队吗？
+A: Not anymore. That's the whole point of decentralization. Token holders elect a grants committee. | 现在不是了。这就是去中心化的意义。持币人会选出一个资助委员会。
+~ 融入社区
+B: Nice. Anything I should do before I apply? | 不错。申请之前我需要做些什么吗？
+A: Post a draft on the forum and {get some feedback} from the community first. | 先在论坛上发个草稿，听听社区的反馈。
+B: Will do. Is there anyone who can help with translations later? | 好的。之后有人能帮忙做翻译吗？
+A: Yes, through our ambassador program. We have ambassadors in eight countries. | 有，通过我们的大使计划。我们在八个国家都有大使。
+B: Great. Oh, one last thing. Someone DMed me and offered to "speed up" my grant. | 太好了。哦，最后一件事。有人私信我，说可以帮我「加快」资助流程。
+A: That's a scam. {Block and report}. A real moderator will never DM you first. | 那是骗子。拉黑举报。真正的管理员绝不会先私信你。
+B: Ha, I thought so. Thanks, Aisha. I'll post the draft this week. | 哈，我就觉得是。谢谢 Aisha，我这周就发草稿。
+A: {Looking forward to it}. And welcome to the community! | 期待哦。欢迎加入社区！
+* In short, ... | 简单说…… | In short, users vote, and the team builds what passes. | 简单说，用户投票，团队去做通过的提案。
+* That's why we ... | 所以我们才…… | That's why we test every upgrade on a fork first. | 所以我们每次升级都先在分叉网络上测试。
+* That's the whole point of ... | 这正是……的意义所在 | That's the whole point of a multisig. No single person can move the money. | 这正是多签的意义所在：没有任何一个人能单独动这笔钱。
+* Anything I should ... before I ...? | 在……之前，我需要……什么吗？ | Anything I should read before I start on the contracts? | 开始写合约之前，有什么需要我先看的吗？
+! 一个提案的一生：post on the forum → get feedback from the community → vote on Snapshot → reach quorum → the treasury pays the grant. 背下来申请资助时用：Hi, I'd love to apply for a grant to build a governance dashboard. I'll post a draft on the forum first and get feedback from the community.
