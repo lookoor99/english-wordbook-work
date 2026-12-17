@@ -1,0 +1,68 @@
+=UNIT 50 | Web 安全基础
+
+=GROUP 🔐 | 安全 | 漏洞和攻击：XSS 和 SQL 注入
+tip: 报告安全问题时，先说「是什么漏洞」，再说「攻击者能做什么」：There's an XSS vulnerability in the comment field. An attacker could steal admin sessions. 这样对方马上明白严重性。
+tip: 防 SQL 注入的地道说法是 use parameterized queries（参数化查询），不要只说 filter the input。
+fam: vulnerable → vulnerability；attack → attacker；inject → injection
+w: vulnerability | /ˌvʌlnərəˈbɪləti/ | n. | 漏洞 | find / fix / report a vulnerability。形容词 vulnerable：This endpoint is vulnerable to SQL injection。重音在 BIL。 | The audit found a critical vulnerability in the login flow. | 审计在登录流程里发现了一个严重漏洞。
+w: attacker | /əˈtækər/ | n. | 攻击者 | 安全讨论里的标准说法，比 hacker 更准确。常见句型：An attacker could...（攻击者可以……）。 | An attacker could use this bug to read other users' orders. | 攻击者可以利用这个 bug 读取其他用户的订单。
+w: XSS | /ˌeks es ˈes/ | abbr. | 跨站脚本攻击 | cross-site scripting，按字母读 X-S-S。常说 an XSS vulnerability / an XSS attack。React 默认会转义，但用 dangerouslySetInnerHTML 就危险了。 | Rendering user comments as raw HTML opens the door to XSS. | 把用户评论当原始 HTML 渲染，就给 XSS 开了门。
+w: SQL injection | /ˌes kjuː ˈel ɪnˈdʒekʃən/ | phr. | SQL 注入 | SQL 读 S-Q-L 或 sequel 都可以。说「容易被注入」：vulnerable to SQL injection。 | Building queries with string concatenation is how SQL injection happens. | 用字符串拼接来构造查询，就是 SQL 注入发生的原因。
+w: sanitize | /ˈsænɪtaɪz/ | v. | 清理；过滤（输入） | sanitize user input、sanitize the HTML。英式拼写 sanitise。前端常用 DOMPurify 来 sanitize HTML。 | We sanitize the HTML before we save any comment. | 保存评论之前，我们会先过滤掉危险的 HTML。
+w: patch | /pætʃ/ | v. / n. | 打补丁；修复 | patch a vulnerability、a security patch。也说 apply the patch（打上补丁）。 | We patched the vulnerability within two hours of the report. | 收到报告后两小时内我们就修好了这个漏洞。
+
+=GROUP 🔐 | 安全 | 保护数据：加密、哈希和泄露
+tip: encrypt 和 hash 不一样：encrypt 可以用密钥解密还原（比如手机号），hash 是单向的、不能还原（比如密码）。面试常考：Passwords should be hashed, not encrypted.
+tip: 中文的「账号密码」英文常说 credentials（一般用复数），包括密码、API 密钥、token 等。
+w: encrypt | /ɪnˈkrɪpt/ | v. | 加密 | encrypt data at rest（存储时加密）/ in transit（传输时加密）。名词 encryption。 | We encrypt all personal data at rest and in transit. | 所有个人数据在存储和传输时我们都会加密。
+w: hash | /hæʃ/ | v. / n. | 哈希；做哈希 | hash passwords with bcrypt or Argon2。不要用 MD5 或 SHA-1 存密码。名词：a password hash。 | We never store passwords. We only store a hash. | 我们从不存密码，只存哈希值。
+w: leak | /liːk/ | n. / v. | 泄露 | a data leak（数据泄露）、leak an API key。严重的大规模泄露叫 a data breach。 | Someone leaked the API key in a public GitHub repo. | 有人把 API 密钥泄露到了一个公开的 GitHub 仓库里。
+w: sensitive data | /ˈsensətɪv ˈdeɪtə/ | phr. | 敏感数据 | 手机号、地址、身份证、支付信息等。规矩：Never log sensitive data. data 读 DAY-ta 或 DA-ta 都对。 | Make sure no sensitive data ends up in the error logs. | 确保错误日志里不会出现敏感数据。
+w: credentials | /krəˈdenʃəlz/ | n. | 凭证；账号密码 | 一般用复数：database credentials、AWS credentials。泄露后要 rotate the credentials（轮换凭证）。 | Never share credentials in Slack. Use the password manager. | 别在 Slack 里发账号密码，用密码管理器。
+
+=GROUP 🔐 | 安全 | 权限和账号安全
+tip: least privilege（最小权限）是最常被引用的安全原则：Give each person or service only the permissions it needs. 客服只读，管理员才能改。
+tip: 两步验证口语里几乎都说 2FA（读 two-F-A）：Please turn on 2FA. 也叫 MFA（multi-factor authentication）。
+w: permission | /pərˈmɪʃən/ | n. | 权限 | 常用复数：read / write permissions、You don't have permission to do that。重音 per-MI-ssion。 | Support staff only have read permissions on the orders table. | 客服人员对订单表只有读权限。
+w: role-based access | /ˈroʊl beɪst ˈækses/ | phr. | 基于角色的访问控制 | 完整说法 role-based access control，简称 RBAC（读 R-BAC 或按字母）。按角色分配权限，而不是按人。 | We added role-based access, so new hires only see what they need. | 我们加了基于角色的访问控制，新员工只能看到他们需要的东西。
+w: least privilege | /ˌliːst ˈprɪvəlɪdʒ/ | phr. | 最小权限原则 | the principle of least privilege。privilege 读 PRIV-lij，中间的 i 很弱。 | Following least privilege, the deploy bot can't read the production database. | 按照最小权限原则，部署机器人不能读生产数据库。
+w: two-factor authentication | /ˌtuː ˈfæktər ɔːˌθentɪˈkeɪʃən/ | phr. | 双重认证；两步验证 | 口语说 2FA。turn on / enable two-factor authentication。 | Two-factor authentication is required for every admin account. | 所有管理员账号都必须开启双重认证。
+w: phishing | /ˈfɪʃɪŋ/ | n. | 网络钓鱼 | 读音同 fishing。a phishing email、a phishing attack。Web3 里假的钱包签名页面也是 phishing。 | That email looked real, but it was a phishing attack. | 那封邮件看起来很真，但其实是钓鱼攻击。
+w: security review | /sɪˈkjʊrəti rɪˌvjuː/ | phr. | 安全审查 | do / ask for a security review。比正式的 audit（审计）轻一些，团队内部做。 | We do a security review before every major release. | 每次大版本发布前我们都会做一次安全审查。
+
+=DIALOGUE
+#50 上线前的安全审查 | 管理后台下周五上线。安全工程师 Emma 刚做完安全审查，和开发 Raj 开会，一个个过发现的问题。
+@ Emma, Raj
+B: Hi Emma. Thanks for doing the {security review} on the admin dashboard. | 嗨 Emma，谢谢你帮管理后台做安全审查。
+A: {Of course}. {Overall} it looks good, but I found two issues. | 应该的。总体不错，但我发现了两个问题。
+B: {Uh-oh}. {Hit me}. | 糟糕。说吧。
+A: First, the comment field has an {XSS} {vulnerability}. You render user input as raw HTML. | 第一，评论框有 XSS 漏洞。你把用户输入当成原始 HTML 渲染了。
+B: Oh. So an {attacker} could inject a script? | 哦。所以攻击者可以注入脚本？
+A: Exactly. And steal other admins' sessions. You need to {sanitize} the input, or just render it as plain text. | 对，还能盗走其他管理员的会话。你得过滤输入，或者直接当纯文本渲染。
+B: Got it. What's the second one? | 明白了。第二个呢？
+A: The search endpoint builds SQL by joining strings. That's a {textbook} {SQL injection}. | 搜索接口是用字符串拼接来生成 SQL 的，这是教科书级别的 SQL 注入。
+B: Ugh, that's old code. I'll switch it to parameterized queries today. | 唉，那是老代码。我今天就改成参数化查询。
+A: Thanks. Can you {patch} both before Friday's release? | 谢谢。周五发布前两个都能修好吗？
+B: Yes, {for sure}. | 能，没问题。
+~ 密码和用户数据
+B: While we're at it, can you check how we store passwords? | 顺便问一下，你能看看我们是怎么存密码的吗？
+A: I did. You {hash} them with bcrypt. That's good. | 看过了。你们用 bcrypt 做哈希，这没问题。
+B: Phew. What about users' phone numbers and addresses? | 呼。那用户的手机号和地址呢？
+A: That's {sensitive data}. We should {encrypt} it at rest and never write it to the logs. | 那是敏感数据。应该在存储时加密，而且绝不能写进日志。
+B: Hmm, I think we log full request bodies in one place. | 嗯，我记得有个地方会把完整的请求体写进日志。
+A: Then that's a {leak} {waiting to happen}. Please remove it. | 那就是个随时会发生的泄露，请删掉。
+B: Will do. Oh, and I found AWS {credentials} in an old config file. | 好的。哦对了，我还在一个旧配置文件里发现了 AWS 的凭证。
+A: {Rotate them right away}, and move them to the secrets manager. | 马上轮换掉，然后挪到密钥管理服务里。
+~ 谁能访问什么
+B: Last thing. Right now, every admin can do everything. | 最后一件事。现在每个管理员什么都能做。
+A: Yeah, that's risky. We should add {role-based access}. Support staff only need to read orders. | 对，这很危险。我们应该加上基于角色的访问控制。客服只需要能看订单。
+B: So, {least privilege}. Each role gets only the {permissions} it needs. | 所以就是最小权限原则。每个角色只给它需要的权限。
+A: Exactly. And please turn on {two-factor authentication} for all admin accounts. | 没错。另外请给所有管理员账号开启双重认证。
+B: Is that really needed? We're a small team. | 真的有必要吗？我们团队很小。
+A: Small teams get hit by {phishing} all the time. One fake login email, and someone has your password. | 小团队一直被钓鱼攻击。一封假的登录邮件，别人就拿到你的密码了。
+B: {Fair point}. I'll make 2FA required. Thanks for catching all this. | 说得对。我会把 2FA 设成必须的。谢谢你把这些都查出来。
+* I found two issues. First, ... Second, ... | 我发现了两个问题。第一……第二…… | I found two issues. First, the token never expires. Second, there's no rate limit. | 我发现了两个问题。第一，token 永不过期。第二，没有限流。
+* An attacker could ... | 攻击者可以…… | An attacker could reset any user's password with this link. | 攻击者可以用这个链接重置任何用户的密码。
+* Can you patch ... before ...? | ……前你能修好……吗？ | Can you patch the login bug before the demo? | 演示之前你能把登录的 bug 修好吗？
+* That's a ... waiting to happen. | 那是个迟早会出的…… | No backups at all? That's a disaster waiting to happen. | 一个备份都没有？那迟早要出大事。
+! 背下这份发版前安全自查清单，做 security review 时逐条确认：Before every release: sanitize user input to stop XSS. Use parameterized queries against SQL injection. Hash passwords, and encrypt sensitive data. Never commit credentials. Follow least privilege with role-based access. Turn on two-factor authentication. Not sure? Ask for a security review.
