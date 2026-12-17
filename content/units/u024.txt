@@ -1,0 +1,65 @@
+=UNIT 24 | 目标和计划
+
+=GROUP 🤝 | 会议与协作 | 定目标：要做到什么
+tip: goal 是「想达成的结果」，target 通常是「具体的数字」。说法：Our goal is to launch on mainnet. Our target is 3,000 active wallets.
+tip: 中文的「实现功能」别翻成 achieve a function。achieve 只搭 goal / target / result；做功能说 build / implement a feature。
+fam: aim → aim for / aim to do；achieve → achievement；realistic → unrealistic
+w: goal | /ɡoʊl/ | n. | 目标 | set a goal 定目标，hit / reach a goal 达成目标，main goal 主要目标。范围比 target 大。 | Our main goal this quarter is to launch on mainnet. | 我们这个季度的主要目标是上线主网。
+w: target | /ˈtɑːrɡɪt/ | n. / v. | 指标；目标值；面向 | hit / miss a target 达到 / 没达到指标。当动词表示「面向（某类用户）」：The app targets new crypto users. | Our target is 1,000 active wallets by March. | 我们的指标是三月前有 1000 个活跃钱包。
+w: aim | /eɪm/ | v. / n. | 力争；目标 | 口语最常用进行时：We're aiming for... / We're aiming to...。比 plan 多一点「争取但不保证」的意思。 | We're aiming for a beta release in mid-February. | 我们争取二月中发 beta 版。
+w: achieve | /əˈtʃiːv/ | v. | 实现；达成 | 搭 goal / target / results。中式错误：achieve a function（实现功能），应该说 build / implement a feature。 | What do we need to achieve by the end of the sprint? | 这个 sprint 结束前我们需要达成什么？
+w: realistic | /ˌriːəˈlɪstɪk/ | adj. | 现实的；可行的 | 委婉地反对一个目标：I'm not sure that's realistic.（我觉得不太现实）比直接说 impossible 礼貌得多。 | Two weeks for the whole audit isn't realistic. | 两周搞定整个审计不现实。
+w: strategy | /ˈstrætədʒi/ | n. | 策略；打法 | growth strategy 增长策略，testing strategy 测试策略。重音在第一个音节：STRA-te-gy。 | What's our strategy for users who don't have a wallet yet? | 对还没有钱包的用户，我们打算怎么做？
+
+=GROUP 🗓️ | 时间与日程 | 排计划：先做什么，后做什么
+tip: 会议结尾一定要问：What are the next steps? 或者 So, what's the plan? 这样每个人都知道接下来干什么。
+tip: short-term / long-term 放在名词前要带连字符（a long-term goal）；单独作状语不带：in the short term / in the long term。
+fam: priority → prioritize → top priority；plan → planning
+w: plan | /plæn/ | n. / v. | 计划；打算 | 口语高频：What's the plan? / The plan is to...。plan to do 打算做。 | The plan is to ship the beta first and add more chains later. | 计划是先发 beta，之后再加更多链。
+w: priority | /praɪˈɔːrəti/ | n. | 优先事项 | top priority 头号优先；团队里常用 P0 / P1 / P2 标优先级。复数 priorities。 | Fixing the login bug is our top priority this week. | 修登录 bug 是我们这周的头等大事。
+w: prioritize | /praɪˈɔːrətaɪz/ | v. | 排优先级；优先处理 | prioritize A over B 先做 A 再做 B。重音：pry-OR-i-tize。英式拼写 prioritise。 | We need to prioritize security over new features. | 我们要把安全放在新功能前面。
+w: next step | /ˌnekst ˈstep/ | phr. | 下一步 | 一般用复数：What are the next steps? 会议纪要里常写 Next steps: ...。 | Let's agree on the next steps before we end the call. | 挂电话之前我们把下一步定下来。
+w: roadmap | /ˈroʊdmæp/ | n. | 路线图；产品规划 | product roadmap 产品路线图；on the roadmap 已经在规划里（但不一定马上做）。 | Multi-chain support is on the roadmap, but not for this quarter. | 多链支持在规划里，但不是这个季度。
+w: short-term | /ˌʃɔːrt ˈtɜːrm/ | adj. | 短期的 | 放名词前：a short-term fix / short-term goals。 | This is fine as a short-term solution. | 作为短期方案，这样没问题。
+w: long-term | /ˌlɔːŋ ˈtɜːrm/ | adj. | 长期的 | a long-term goal / long-term plan。口语还说 in the long run（从长远看）。 | Our long-term goal is to make the app work without our own backend. | 我们的长期目标是让应用不依赖自己的后端也能跑。
+
+=GROUP 🗓️ | 时间与日程 | 看进度：快了还是慢了
+tip: 汇报进度三选一：We're on track. / We're ahead of schedule. / We're a bit behind schedule. 落后时加个 a bit，再马上说原因和补救办法。
+tip: schedule 美式读 /ˈskedʒuːl/（SKED-jool），英式读 /ˈʃedjuːl/，跟美国团队用美式读法。
+w: on track | /ɑːn ˈtræk/ | phr. | 按计划进行 | on track to do / on track for...；反义 off track。问进度：Are we still on track? | We're on track to finish the migration by Friday. | 我们按计划周五能完成迁移。
+w: ahead of schedule | /əˈhed əv ˈskedʒuːl/ | phr. | 比计划提前 | 可以说具体提前多少：two days ahead of schedule。 | Good news: the frontend is two days ahead of schedule. | 好消息：前端比计划提前了两天。
+w: behind schedule | /bɪˈhaɪnd ˈskedʒuːl/ | phr. | 进度落后 | 职场里常软化成 a bit behind schedule，紧接着说原因和计划。 | The audit is a week behind schedule. | 审计比计划晚了一周。
+
+=DIALOGUE
+#24 季度规划会 | 工程经理 Lena 和高级开发 Yuki 一起定下一季度的目标、排优先级，六周后再对一次进度。
+@ Lena, Yuki
+A: Okay, Yuki, let's {nail down} the {plan} for Q1. What are you thinking? | 好，Yuki，我们把一季度的计划定下来。你怎么想？
+B: I think our main {goal} should be launching the portfolio tracker on mainnet. | 我觉得主要目标应该是把资产追踪器上线到主网。
+A: Agreed. Do we have a number? | 同意。有具体数字吗？
+B: Marketing wants 5,000 active wallets by the end of March. That's their {target}. | 市场那边想在三月底前做到 5000 个活跃钱包。这是他们定的指标。
+A: Hmm. Is that {realistic}? We have 800 now. | 嗯。这现实吗？我们现在才 800 个。
+B: Not with our current {strategy}. We'd need a referral program or something. | 按现在的打法不行。我们得搞个邀请计划之类的。
+A: Okay. Let's {aim} for 3,000, and treat 5,000 as a {stretch goal}. | 好。那就以 3000 为目标，把 5000 当成冲刺目标。
+B: {Sounds fair}. 3,000 is something we can actually {achieve}. | 合理。3000 是我们真能做到的。
+~ 排优先级
+A: Now, the {roadmap}. There's way too much on it. | 接下来是路线图。上面的东西太多了。
+B: Yeah. We need to {prioritize}. What's {priority} number one? | 是啊。得排个优先级。头号优先是什么？
+A: Wallet tracking on Ethereum and Base. {Everything else can wait}. | 以太坊和 Base 上的钱包追踪。其他的都可以往后放。
+B: What about NFT support? Users keep asking for it. | 那 NFT 支持呢？用户一直在要。
+A: That's a {long-term} feature. Our {short-term} focus is getting to 3,000. | 那是长期的功能。我们短期的重点是做到 3000。
+B: {Makes sense}. So what's the {next step}? | 有道理。那下一步是什么？
+A: You break wallet tracking into tickets, and I'll update the roadmap doc. | 你把钱包追踪拆成工单，我来更新路线图文档。
+~ 六周后
+A: Hey, quick check. Are we still {on track}? | 嘿，快速对一下。我们还在按计划走吗？
+B: Mostly. The Ethereum part is actually {ahead of schedule}. | 基本是。以太坊那部分其实还提前了。
+A: Nice! And Base? | 不错！那 Base 呢？
+B: That part is a bit {behind schedule}. The indexer took longer than we thought. | 那部分有点落后。索引器比我们想的花了更多时间。
+A: How far behind? | 落后多少？
+B: About a week. But I can {catch up} if we move the settings page to Q2. | 大概一周。不过如果把设置页挪到二季度，我能追上来。
+A: Do it. {Good call}. | 就这么办。好主意。
+* Our main goal is to ... | 我们的主要目标是…… | Our main goal is to cut the page load time in half. | 我们的主要目标是把页面加载时间减半。
+* I'm not sure that's realistic. | 我觉得这不太现实（委婉反对） | Launching in two weeks? I'm not sure that's realistic. | 两周就上线？我觉得不太现实。
+* Let's prioritize A over B. | 先做 A，B 往后放 | Let's prioritize bug fixes over new features this sprint. | 这个 sprint 先修 bug，新功能往后放。
+* We're on track to ... / We're a bit behind on ... | 我们按计划能……／……有点落后 | We're on track to launch the beta next Monday, but we're a bit behind on the docs. | 我们按计划下周一能发 beta，不过文档有点落后。
+* So, what are the next steps? | 那下一步是什么？ | Great discussion. So, what are the next steps? | 讨论得很好。那接下来怎么做？
+! 季度进度汇报模板：Our goal this quarter is to launch on mainnet, and our target is 3,000 active wallets. We're on track overall. The Ethereum part is ahead of schedule, but Base is a bit behind schedule because of the indexer. To catch up, I'd like to prioritize wallet tracking over the settings page. Next step: I'll update the roadmap.
