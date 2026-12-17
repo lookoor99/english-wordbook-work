@@ -1,0 +1,65 @@
+=UNIT 49 | 云服务和基础设施
+
+=GROUP 🚀 | 部署与运维 | 服务器和计算：跑在哪里
+tip: 给客户推荐方案的句式：I'd suggest ..., because ... / I'd go with ... for ...。先说结论，再给一个理由，客户最容易接受。
+tip: serverless 不是「没有服务器」，而是「你不用管服务器」：按调用次数付费，没人用就不花钱，缺点是有 cold start。
+fam: provision → provisioned；scale → auto-scaling；serve → server → serverless
+w: server | /ˈsɜːrvər/ | n. | 服务器 | a dedicated server、spin up a server（开一台服务器）、the server is down。 | We only need one small server for the admin panel. | 管理后台只需要一台小服务器。
+w: serverless | /ˈsɜːrvərləs/ | adj. | 无服务器的 | serverless functions（AWS Lambda、Vercel Functions）。说 go serverless（改用无服务器架构）。 | We went serverless for the API, so we only pay when people use it. | API 我们用了无服务器架构，所以只有用户用的时候才付钱。
+w: instance | /ˈɪnstəns/ | n. | 实例（一台云服务器） | an EC2 instance、spin up / shut down an instance、a small instance。 | Let's start with two small instances and add more if we need them. | 我们先开两台小实例，需要的话再加。
+w: region | /ˈriːdʒən/ | n. | 区域（云服务的数据中心位置） | 选离用户近的：the Singapore region、deploy to multiple regions。重要数据可能有合规要求必须放在某个 region。 | Our users are mostly in Asia, so we picked the Singapore region. | 我们的用户主要在亚洲，所以选了新加坡区域。
+w: provision | /prəˈvɪʒən/ | v. | 开通；配置（资源） | provision a server / a database。用 Terraform 等工具做就叫 provision with code。 | It takes about five minutes to provision a new database. | 开通一个新数据库大概需要五分钟。
+w: auto-scaling | /ˈɔːtoʊ ˌskeɪlɪŋ/ | n. | 自动扩缩容 | turn on auto-scaling、an auto-scaling group。按 CPU 或请求数自动加减实例。 | Auto-scaling added six instances during the ticket sale, then removed them after. | 售票期间自动扩容加了六台实例，结束后又自动减掉了。
+w: cold start | /ˌkoʊld ˈstɑːrt/ | phr. | 冷启动 | 无服务器函数一段时间没人调用后，第一次请求会慢一些。常说 cold starts are slow / reduce cold starts。 | The first request after lunch is slow because of a cold start. | 午饭后的第一个请求比较慢，因为有冷启动。
+
+=GROUP 🚀 | 部署与运维 | 网络：域名、DNS、证书和 CDN
+tip: 客户买了域名后，你最常说的一句：Can you give me access to your DNS settings? 改 DNS 后生效要时间，叫 DNS propagation：It can take up to an hour.
+tip: 浏览器地址栏的「小锁」，跟非技术客户就说 the little lock icon，技术上是 SSL certificate（严格说现在是 TLS，但大家习惯叫 SSL）。
+w: domain | /doʊˈmeɪn/ | n. | 域名 | buy a domain、a custom domain。子域名叫 subdomain：app.example.com。 | I bought the domain last week, but the site isn't live yet. | 域名我上周买了，但网站还没上线。
+w: DNS | /ˌdiː en ˈes/ | abbr. | 域名解析系统 | 按字母读 D-N-S。DNS records（解析记录）、point the domain to...（把域名指向……）。出了怪问题有句名梗：It's always DNS. | I updated the DNS, so the new site should work within an hour. | 我改了 DNS，新网站一小时内应该就能访问了。
+w: SSL certificate | /ˌes es ˈel sərˈtɪfɪkət/ | phr. | SSL 证书 | 现在多数是免费的，自动续期：Let's Encrypt、AWS Certificate Manager。证书过期是很常见的线上事故。 | The SSL certificate expired last night, so browsers showed a big warning. | SSL 证书昨晚过期了，所以浏览器弹出了很大的警告。
+w: CDN | /ˌsiː diː ˈen/ | abbr. | 内容分发网络 | content delivery network。put a CDN in front of...（在……前面加 CDN）。常见：Cloudflare、CloudFront。 | We serve all images through a CDN, so they load fast everywhere. | 所有图片都走 CDN，所以在哪都加载得很快。
+w: load balancer | /ˈloʊd ˌbælənsər/ | phr. | 负载均衡器 | 把流量分到多台服务器上：put the servers behind a load balancer。 | The load balancer sends traffic only to healthy instances. | 负载均衡器只把流量发给健康的实例。
+
+=GROUP 🧾 | 自由职业与商务 | 存储、托管服务和费用：跟客户讲清楚
+tip: 跟客户谈云费用一定要给范围，别给一个死数字：It's around 80 to 150 dollars a month at the start. 再加一句兜底：I'll set up a billing alert, so there are no surprises.
+tip: managed service 是「托管服务」，好处是 you don't have to manage it yourself（不用自己维护、升级、备份）。
+w: storage | /ˈstɔːrɪdʒ/ | n. | 存储 | 不可数：file storage、object storage、storage costs。 | Storage is cheap. The real cost is the bandwidth. | 存储很便宜，真正贵的是流量。
+w: bucket | /ˈbʌkɪt/ | n. | 存储桶 | 对象存储里放文件的「桶」：an S3 bucket、a public bucket。公开的 bucket 很容易泄露数据。 | The user uploads go to a private S3 bucket. | 用户上传的文件放在一个私有的 S3 存储桶里。
+w: managed service | /ˌmænɪdʒd ˈsɜːrvɪs/ | phr. | 托管服务 | 云厂商帮你运维的服务，比如 RDS、托管 Redis。比自己装更省心，但贵一些。 | We use a managed service for the database, so backups and updates are automatic. | 数据库我们用的是托管服务，所以备份和升级都是自动的。
+w: cloud provider | /ˈklaʊd prəˌvaɪdər/ | phr. | 云服务商 | AWS、Google Cloud、Azure 等。问客户：Do you have a preferred cloud provider? | The client already uses AWS, so we're sticking with that cloud provider. | 客户已经在用 AWS 了，所以我们就继续用这个云服务商。
+w: cost | /kɔːst/ | n. / v. | 费用；花费 | monthly cost、cut costs。动词过去式不变：It cost us 200 dollars last month。 | The monthly cost went up after we added the second database. | 加了第二个数据库之后，每月费用涨了。
+
+=DIALOGUE
+#49 给客户推荐托管方案 | Kevin 在做自由职业，客户 Sarah 是 NFT 票务创业公司 TicketDrop 的创始人，不太懂技术。上线前她约 Kevin 开会，问网站放在哪、开票那天扛不扛得住、每月要花多少钱。
+@ Sarah, Kevin
+A: Kevin, {quick question} before we launch. Where should we host the app? | Kevin，上线前问你个问题。我们的应用放在哪里比较好？
+B: I'd suggest AWS. It's the {cloud provider} I know best, and their Singapore {region} is close to most of your users. | 我建议用 AWS。这是我最熟的云服务商，而且他们的新加坡区域离你大部分用户都很近。
+A: Okay. Do we need our own {server}? | 好。我们需要自己的服务器吗？
+B: Not really. I'd go {serverless} for the API. You only pay when someone uses it. | 不太需要。API 我建议用无服务器架构，有人用的时候才付钱。
+A: {Sounds good}. Any downsides? | 听起来不错。有什么缺点吗？
+B: One. If nobody calls the API for a while, the first request is slower. That's called a {cold start}. | 有一个。如果一段时间没人调用 API，第一个请求会慢一点，这叫冷启动。
+A: How slow are we talking? | 大概慢多少？
+B: About one second. For a ticket site, that's {totally fine}. | 一秒左右。对票务网站来说，完全没问题。
+A: And the database? I really don't want to manage it myself. | 那数据库呢？我真的不想自己管。
+B: {Neither do I}, ha. We'll use a {managed service}. AWS handles the updates and backups. | 我也不想，哈。我们用托管服务，升级和备份都由 AWS 负责。
+A: Where do the event images go? | 活动图片放在哪？
+B: In {storage}, an S3 {bucket}. And we put a {CDN} in front, so images load fast everywhere. | 放在存储里，一个 S3 存储桶。前面再加个 CDN，这样在哪图片都加载得快。
+~ 域名和证书
+A: I bought the {domain} last week. ticketdrop.io. What do you need from me? | 我上周买了域名，ticketdrop.io。你需要我提供什么？
+B: Just access to your {DNS} settings. I'll point the domain to our app. | 只要你的 DNS 设置权限就行。我会把域名指向我们的应用。
+A: Will the site have the little lock icon in the browser? | 网站在浏览器里会有那个小锁图标吗？
+B: Yes. I'll set up a free {SSL certificate}. It renews automatically, so you don't have to {worry about it}. | 会。我会配一个免费的 SSL 证书，自动续期，你不用操心。
+~ 开票那天和每月费用
+A: {My biggest worry} is the big concert drop next month. Thousands of people at the same time. | 我最担心的是下个月那场大型演唱会开票，几千人同时进来。
+B: The serverless part scales by itself. For the live seat map, I'll {provision} two small {instances}. | 无服务器那部分会自己扩容。实时座位图那部分，我会开两台小实例。
+A: Only two? What if traffic {goes through the roof}? | 只有两台？如果流量暴涨怎么办？
+B: We'll turn on {auto-scaling}. It adds instances when CPU goes up, and a {load balancer} spreads the traffic between them. | 我们会开自动扩容。CPU 一高就加实例，再用负载均衡器把流量分到各台上。
+A: {Love it}. Last question. What's the monthly {cost}? | 太好了。最后一个问题，每个月要多少钱？
+B: Around 80 to 150 dollars at the start. I'll set up a billing alert, so there are {no surprises}. | 刚开始大概 80 到 150 美元。我会设置一个账单提醒，保证不会有意外。
+A: Perfect. {Let's go with that}. | 完美，就这么定了。
+* I'd suggest ..., because ... | 我建议……，因为…… | I'd suggest Vercel, because the frontend is already in Next.js. | 我建议用 Vercel，因为前端本来就是 Next.js。
+* I'd go ... for ... | ……我建议用…… | I'd go serverless for the API and a managed database for the data. | API 我建议用无服务器，数据用托管数据库。
+* What do you need from me? | 你需要我提供什么？ | Happy to help with the launch. What do you need from me? | 很乐意帮忙上线。你需要我提供什么？
+* ..., so there are no surprises. | ……，这样就不会有意外 | I'll send you the invoice draft first, so there are no surprises. | 我先把账单草稿发给你，这样就不会有意外。
+! 背下这段给客户的托管方案说明，接单时直接改改就能用：Here's my hosting plan. AWS as the cloud provider, in the Singapore region. A serverless API, a managed service for the database, and images in an S3 bucket behind a CDN. For traffic spikes, auto-scaling with a load balancer. Estimated cost: 80 to 150 dollars a month, with a billing alert so there are no surprises.
