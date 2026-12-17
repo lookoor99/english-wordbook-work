@@ -1,0 +1,66 @@
+=UNIT 20 | 远程办公设备与账号
+
+=GROUP 🏠 | 远程工作与生活 | 我的工位：电脑、显示器和网络
+tip: 公司配的电脑叫 work laptop 或 company laptop，口语里不说 notebook。外接屏说 external monitor 或 second monitor。
+tip: 开会前设备出问题，先打个招呼：My battery is dying. / My Wi-Fi is unstable today. 对方会很理解。
+w: laptop | /ˈlæptɑːp/ | n. | 笔记本电脑 | work laptop / personal laptop。远程入职常见：My laptop hasn't arrived yet.（公司电脑还没寄到）。 | My company laptop hasn't arrived yet, so I'm using my personal one. | 公司的笔记本还没到，所以我先用自己的。
+w: monitor | /ˈmɑːnɪtər/ | n. | 显示器 | 口语里也常说 screen。monitor 作动词是「监控」：monitor the logs。 | I have a second monitor, so I can keep Slack open while I code. | 我有第二块显示器，写代码的时候可以一直开着 Slack。
+w: keyboard | /ˈkiːbɔːrd/ | n. | 键盘 | 程序员爱聊 mechanical keyboard（机械键盘）。开会时：Sorry, my keyboard is loud.（键盘声有点吵）。 | Sorry if my keyboard is loud. I'll mute when I'm not talking. | 如果我键盘声太吵请见谅，不说话的时候我会静音。
+w: battery | /ˈbætəri/ | n. | 电池；电量 | My battery is low / at 5%. 快没电：My battery is dying. 完全没电：My laptop died. | My battery is almost dead. Give me one minute to grab my charger. | 我快没电了，给我一分钟去拿充电器。
+w: charger | /ˈtʃɑːrdʒər/ | n. | 充电器 | 口语里「充电线」也常叫 charger 或 charging cable。Do you have a USB-C charger? | I left my charger at the coworking space. | 我把充电器落在共享办公室了。
+w: Wi-Fi | /ˈwaɪ faɪ/ | n. | 无线网 | 读 WHY-fy。网不好：My Wi-Fi is unstable. / The Wi-Fi keeps dropping.（老是断）。 | My Wi-Fi keeps dropping. I might switch to my phone's hotspot. | 我的 Wi-Fi 老是断，我可能要切到手机热点。
+
+=GROUP 🤝 | 会议与协作 | 开视频会：耳麦、麦克风、摄像头、共享屏幕
+tip: headset 是带麦克风的耳机，headphones 只是耳机。有回音时最有效的建议：Can you use a headset?
+tip: microphone 口语里几乎都说 mic（读 /maɪk/）：Your mic is off. webcam 口语也常说 camera：Can you turn on your camera?
+w: headset | /ˈhedset/ | n. | 耳麦 | 带麦克风的头戴式耳机。有回音时：There's an echo. Can you use a headset? | Let me grab my headset. There's an echo on my end. | 我去拿一下耳麦，我这边有回音。
+w: microphone | /ˈmaɪkrəfoʊn/ | n. | 麦克风 | 口语简称 mic：Can you check your mic? 正式场合和设置界面里写 microphone。 | I think my microphone isn't working. Can you hear me now? | 我的麦克风好像不好使。现在能听到我吗？
+w: webcam | /ˈwebkæm/ | n. | 摄像头 | 口语更常说 camera：Can you turn on your camera? 很多远程团队开不开摄像头是自愿的。 | My webcam isn't showing up in Zoom. Let me restart it. | 我的摄像头在 Zoom 里显示不出来，我重启一下。
+w: screen | /skriːn/ | n. | 屏幕 | My screen froze.（屏幕卡住了）/ on the screen（在屏幕上）。注意介词用 on。 | Sorry, my screen just froze for a second. | 抱歉，我屏幕刚刚卡了一下。
+w: share your screen | /ʃer jər ˈskriːn/ | phr. | 共享屏幕 | 请别人：Can you share your screen? 说自己：I'll share my screen. 共享前先关掉私人窗口和聊天！ | Can you share your screen? I want to see the error. | 你能共享一下屏幕吗？我想看看那个报错。
+w: video call | /ˈvɪdioʊ kɔːl/ | phr. | 视频通话 | jump on a video call / hop on a quick video call。打字说不清时，主动提议开个视频很常见。 | Do you want to jump on a quick video call instead? | 要不我们直接开个视频聊吧？
+
+=GROUP 🔐 | 安全 | 账号和权限：登录、密码、VPN
+tip: 「开权限」最地道的说法：Can you give me access to ...? / I don't have access to ... 不说 give me the permission of ...。
+tip: log in 是动词（两个词）：I can't log in. login 是名词或形容词（一个词）：the login page。
+fam: log in → login page；access → accessible；account → account settings
+w: password | /ˈpæswɜːrd/ | n. | 密码 | reset your password（重置密码）。永远别在 Slack 或邮件里直接发密码，用 password manager。 | Please don't share passwords in Slack. Use the password manager instead. | 请不要在 Slack 里发密码，用密码管理器。
+w: log in | /ˌlɔːɡ ˈɪn/ | phr. | 登录 | 动词两个词：I can't log in to Jira. 名词一个词：the login page。log out 是退出登录。 | I can't log in to Jira. Is it just me? | 我登不进 Jira，只有我这样吗？
+w: account | /əˈkaʊnt/ | n. | 账号 | create an account / my account is locked（账号被锁了）/ a work account（工作账号）。 | My GitHub account got locked after too many login attempts. | 我的 GitHub 账号因为登录尝试太多次被锁了。
+w: access | /ˈækses/ | n. / v. | 访问权限；访问 | give sb access to sth / I don't have access to ... 是入职第一周说得最多的话。重音在前 AC-cess。 | Can you give me access to the staging server? | 能给我开一下 staging 服务器的权限吗？
+w: VPN | /ˌviː piː ˈen/ | abbr. | 虚拟专用网络 | connect to the VPN / be on the VPN。公司内网资源常需要它；在国内访问部分海外服务也要用，跟团队直说就好。 | I need to connect to the VPN before I can see the internal dashboard. | 我得先连 VPN 才能看到内部仪表盘。
+
+=DIALOGUE
+#20 入职第一天：设备和账号 | 新同事 Chen 在深圳远程入职，Orbit Labs 的运维 Nina 在视频会上帮他把设备和账号都弄好。
+@ Nina, Chen
+A: Hi Chen! Can you hear me okay? | 嗨 Chen！能听清我说话吗？
+B: Yes, but you're {a bit quiet}. | 能，不过你声音有点小。
+A: Hmm, my microphone might be too far away. Is this better? | 嗯，可能我麦克风离得太远了。这样好点吗？
+B: Much better. Sorry, my webcam is off. It's not working yet. | 好多了。抱歉我摄像头没开，还不能用。
+A: {No worries}. Is that your company laptop? | 没事。你用的是公司的笔记本吗？
+B: No, it hasn't arrived yet. This one is mine. | 不是，公司的还没到，这台是我自己的。
+A: That's fine for today. Did you get the monitor and keyboard? | 今天先这样也行。显示器和键盘收到了吗？
+B: Yes, those came yesterday. And a headset. | 收到了，昨天到的，还有一个耳麦。
+A: Great. Use the headset for calls. It really helps with echo. | 好。开会就用耳麦，能明显减少回音。
+~ 账号和权限
+A: Okay, let's set up your accounts. Did you get the email from Google? | 好，我们来弄一下你的账号。收到 Google 发的邮件了吗？
+B: Yes. But I can't log in. It says my password is wrong. | 收到了。但是登不进去，提示密码错误。
+A: Ah, the temporary one expires after an hour. I'll reset it. | 啊，临时密码一小时就过期了，我给你重置一下。
+B: Thanks. And I don't have access to the GitHub repo yet. | 谢谢。还有，我还没有 GitHub 仓库的权限。
+A: {I'm on it}. Also, you'll need the VPN for the staging server. | 我来弄。另外，访问 staging 服务器需要连 VPN。
+B: Okay. Actually, I already use a VPN. Some sites are really slow from China. | 好的。其实我本来就在用 VPN，在国内有些网站特别慢。
+A: Right. Use ours for work stuff, though. {Just to be safe}. | 明白。不过工作上的东西还是用我们的 VPN，保险一点。
+~ 共享屏幕试一下
+A: Can you share your screen? Let's check the VPN setup together. | 你能共享一下屏幕吗？我们一起看看 VPN 配置。
+B: Sure. Can you see my screen? | 好。能看到我的屏幕吗？
+A: Yep. Click "Connect" and... oh, you froze. | 能。点 "Connect"，然后……哦，你卡住了。
+B: Sorry! My Wi-Fi dropped. And my battery is at 3%. | 抱歉！Wi-Fi 断了，而且电池只剩 3% 了。
+A: Ha, {one thing at a time}. Grab your charger, and let's start a new video call. | 哈，一件一件来。去拿充电器，我们重新开个视频。
+B: Deal. Give me two minutes. {Sorry about the chaos}! | 好，给我两分钟。不好意思，乱成一团了！
+A: {Totally fine}. Day one is always like this. | 完全没事，第一天都这样。
+* Can you hear me okay? / Can you see my screen? | 能听清我说话吗？/ 能看到我的屏幕吗？ | Can you see my screen? I'm on the second tab. | 能看到我的屏幕吗？我现在在第二个标签页。
+* I can't log in to ... | 我登不进…… | I can't log in to the admin panel. Is it down? | 我登不进管理后台，是挂了吗？
+* I don't have access to ... yet. | 我还没有……的权限 | I don't have access to the Figma file yet. Can you add me? | 我还没有那个 Figma 文件的权限，能把我加进去吗？
+* My ... keeps dropping / isn't working. | 我的……老是断 / 不好使 | My headset isn't working. Let me switch to the laptop mic. | 我耳麦不好使，我切到电脑自带的麦克风。
+* Give me ... minutes. | 给我……分钟 | Give me two minutes to restart my laptop. | 给我两分钟，我重启一下电脑。
+! 开会前 30 秒自检：laptop 插好 charger，battery 够用；戴上 headset，试一下 microphone 和 webcam；Wi-Fi 稳定，VPN 连好；要 share your screen 之前，先关掉私人窗口。出问题就说：Sorry, my Wi-Fi dropped. Give me two minutes.
