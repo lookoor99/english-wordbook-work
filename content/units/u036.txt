@@ -1,0 +1,64 @@
+=UNIT 36 | Code Review：给别人提意见
+
+=GROUP 🧑‍💻 | 编码与工具 | PR 和评审流程
+tip: 口语里 pull request 几乎都说 PR（P-R）：Can you take a look at my PR? GitLab 上叫 merge request（MR），意思一样。
+tip: 请人 review 的地道说法：Could you review my PR when you get a chance? / PR is up for review: 链接。 when you get a chance（你有空的时候）让请求听起来不催人。
+fam: review → reviewer → self-review → code review；PR → draft PR
+w: pull request | /ˈpʊl rɪˌkwest/ | phr. | 拉取请求；合并请求（PR） | 动词搭配：open a pull request、create a PR、submit a PR，不说 make a pull request（也能懂，但不常见）。 | I opened a pull request for the wallet login. Could you review it? | 我给钱包登录提了个 PR，你能帮忙看看吗？
+w: code review | /ˈkoʊd rɪˌvjuː/ | phr. | 代码评审 | do a code review、ask for a code review。口语常省略成 review：Thanks for the review! | All changes need a code review before they go to main. | 所有改动在进 main 之前都要做代码评审。
+w: reviewer | /rɪˈvjuːər/ | n. | 评审人 | add someone as a reviewer、request a reviewer。GitHub 上 Reviewers 一栏就是它。 | I added Priya and Tom as reviewers. | 我把 Priya 和 Tom 加为评审人了。
+w: self-review | /ˌself rɪˈvjuː/ | n. / v. | 自我评审（提交前自己先过一遍） | 在 GitHub 上看一遍自己的 diff，常能发现忘删的 console.log 和拼写错误。好习惯：I always do a self-review before I ask for reviewers. | Do a quick self-review before you request reviewers. | 请人评审之前先自己快速过一遍。
+w: diff | /dɪf/ | n. | 差异；改动内容 | difference 的简称，指 PR 里所有改动的行。常说 The diff is huge. / a 50-line diff / Can you look at the diff? | The diff is 800 lines. Can we split this PR? | 改动有 800 行，这个 PR 能拆一下吗？
+
+=GROUP 💬 | 沟通与表达 | 评审结论：通过、要求修改
+tip: GitHub 上 review 有三个结果：Comment（只评论）、Approve（通过）、Request changes（要求修改后才能合）。request changes 不是批评人，只是流程，不用紧张。
+tip: 好的评审会标明每条评论的分量：blocking（必须改）还是 non-blocking（可改可不改）。很多团队在评论前加前缀：nit:、question:、suggestion:、blocking:。
+w: approve | /əˈpruːv/ | v. | 批准；通过（PR） | approve a PR，不说 approve to a PR。通过后常说 Approved! Feel free to merge. | Add one test for the edge case, and I'll approve it. | 给那个边界情况加个测试，我就批准。
+w: request changes | /rɪˌkwest ˈtʃeɪndʒɪz/ | phr. | 要求修改 | GitHub 上的按钮名，也当动词短语用：She requested changes on my PR. 介词用 on。 | I requested changes because the allowance check runs too late. | 我要求修改，因为授权额度的检查放得太晚了。
+w: LGTM | /ˌel dʒiː tiː ˈem/ | abbr. | 看起来没问题（Looks Good To Me） | 评审通过时最常见的评论，常常就这四个字母，或加个 emoji。口语读成字母 L-G-T-M。 | LGTM! Just one small nit, but feel free to merge. | 看着没问题！就一个小细节，不过可以直接合了。
+w: blocking comment | /ˌblɑːkɪŋ ˈkɑːment/ | phr. | 阻塞性评论（必须改完才能合并） | 通常是 bug、安全问题、破坏性改动。写法：Blocking: this breaks the mobile app. 改完后对方会 resolve 这条评论。 | There's only one blocking comment. The rest are suggestions. | 只有一条是必须改的，其余都是建议。
+w: non-blocking | /ˌnɑːn ˈblɑːkɪŋ/ | adj. | 非阻塞的；不影响合并的 | 告诉对方「可以改，也可以不改」：Non-blocking, but maybe rename this? 也可以说 optional。 | This is non-blocking, so feel free to fix it in a follow-up PR. | 这个不影响合并，可以在后续 PR 里再改。
+
+=GROUP 💬 | 沟通与表达 | 写评论、回应评论
+tip: 地道的评审语气是「提问 + 建议」，而不是命令：What do you think about ...? / Could we ...? / Maybe ...? 比 You should ... 或 This is wrong 友好得多。
+tip: 回复评论的标准句：Good catch, fixed! / Done. / Addressed in the latest commit. / I kept it because ...（坚持自己的写法时说明原因）。
+w: nit | /nɪt/ | n. | 小问题；吹毛求疵的意见 | 来自 nitpick（挑刺）。评论前加 nit: 表示「很小的问题，不改也行」，比如命名、空格、拼写。 | Nit: this variable could have a clearer name. | 小问题：这个变量名可以更清楚一点。
+w: feedback | /ˈfiːdbæk/ | n. | 反馈；意见 | 不可数：some feedback、a lot of feedback，不说 a feedback 或 feedbacks。常说 Thanks for the feedback! / Any feedback is welcome. | Thanks for the feedback. I'll update the PR this afternoon. | 谢谢反馈，我下午更新 PR。
+w: address | /əˈdres/ | v. | 处理；回应（评论或问题） | 开发里非常高频：address the comments、address the feedback。不是「地址」的意思。动词重音在后：ad-DRESS。 | I think I've addressed all your comments. Can you take another look? | 我应该处理完你所有的评论了，能再看一下吗？
+w: readability | /ˌriːdəˈbɪləti/ | n. | 可读性 | 评审时的常见理由：for readability、It hurts readability. 形容代码好读说 This is very readable. | Can we split this function? It would really help readability. | 能把这个函数拆一下吗？会让可读性好很多。
+w: naming convention | /ˈneɪmɪŋ kənˌvenʃn/ | phr. | 命名规范 | 比如 camelCase、snake_case、PascalCase。常说 follow the naming convention、Our naming convention is ... | Our naming convention is camelCase for functions and PascalCase for components. | 我们的命名规范是函数用小驼峰，组件用大驼峰。
+w: refactor | /riˈfæktər/ | v. / n. | 重构 | 只改结构不改行为。常说 refactor it into smaller functions、a big refactor。拆 PR 时：Let's do the refactor in a separate PR. | Let's refactor this into smaller functions in a separate PR. | 我们另开一个 PR 把它重构成几个小函数吧。
+
+=DIALOGUE
+#36 第一次被 request changes | Jonas 在 Stackline（一家做链上支付 API 的公司）提了一个处理代币授权的 PR，资深工程师 Priya 留了二十条评论。两人开了个短会一起过。
+@ Jonas, Priya
+A: Hi Priya. Thanks for the {code review}. I saw you {requested changes} on my {pull request}. | 嗨 Priya，谢谢你帮我 review。我看到你在我的 PR 上点了要求修改。
+B: Yeah. Sorry, there are a lot of comments. Don't worry, most of them are small. | 对。不好意思评论有点多，别担心，大部分都是小问题。
+A: {No worries}. I'd rather hear it now than in production. | 没事。我宁愿现在听到，也不想上线后才发现。
+B: Ha, exactly. Only one is a {blocking comment}. The allowance check runs after the transfer, not before. | 哈，没错。只有一条是必须改的：授权额度检查是在转账之后跑的，不是之前。
+A: Oh no. You're right. That's a real bug. | 天哪，你说得对，这是个真 bug。
+B: Yeah. Everything else is {non-blocking}. Mostly {nits}. | 是的。其他都不影响合并，大部分是小细节。
+A: Like the variable names? | 比如变量名？
+B: Right. You have a few snake_case functions, but our {naming convention} is camelCase. | 对。你有几个函数用了下划线命名，但我们的规范是小驼峰。
+A: {Good catch}. I'll fix those. | 好眼力，我改掉。
+~ 太长的函数
+A: What about your comment on the big helper function? | 那你对那个大的工具函数的评论呢？
+B: That one's just a suggestion. It's 200 lines, so {readability} isn't great. Maybe {refactor} it into smaller functions? | 那条只是建议。它有 200 行，可读性不太好。要不要重构成几个小函数？
+A: Agreed. But can I do that in a {follow-up PR}? This one is already big. | 同意。不过能放到后续的 PR 里吗？这个已经够大了。
+B: {Totally fair}. The {diff} is already 800 lines. | 完全合理。这个 diff 已经 800 行了。
+A: {Lesson learned}. Next time I'll keep my PRs smaller. | 学到了。下次我把 PR 拆小一点。
+B: One tip: do a quick {self-review} before you add {reviewers}. You'll catch half of the nits yourself. | 给你个建议：加评审人之前先自己过一遍，一半的小问题你自己就能发现。
+~ 改完再看
+A: Okay, I pushed the changes. I think I {addressed} all your comments. | 好，我推了修改，应该处理完你所有的评论了。
+B: Let me look. Nice, the allowance check is fixed. | 我看看。不错，授权检查修好了。
+A: Should I also add a test for it? | 要不要也给它加个测试？
+B: Definitely. Add one test, and I'll {approve} it. | 一定要。加一个测试，我就批准。
+A: Done. Test added, and CI is green. | 好了，测试加上了，CI 也是绿的。
+B: {LGTM}! Approved. And thanks for {taking the feedback so well}. | 没问题！已批准。也谢谢你这么虚心接受意见。
+A: Thanks for the detailed review. It really helped. | 谢谢你这么仔细地评审，真的很有帮助。
+* Could you review my PR when you get a chance? | 你有空的时候能帮我看下 PR 吗？ | Could you review my PR when you get a chance? It's a small one. | 你有空的时候能帮我看下 PR 吗？改动不大。
+* Nit: ... | 小问题：…… | Nit: we usually put imports in alphabetical order. | 小问题：我们一般按字母顺序排 import。
+* What do you think about ...? | 你觉得……怎么样？（委婉建议） | What do you think about moving this logic into a hook? | 你觉得把这段逻辑挪到一个 hook 里怎么样？
+* Good catch, fixed in the latest commit. | 好眼力，最新的提交里已经修了。 | Good catch, fixed in the latest commit. Thanks! | 好眼力，最新提交里已经修了，谢谢！
+* This is non-blocking, so feel free to ... | 这个不影响合并，你可以…… | This is non-blocking, so feel free to ignore it for now. | 这个不影响合并，你可以先不管。
+! Code review 评论四件套，按分量从轻到重：「nit: 变量名可以更清楚」→「suggestion: 可以 refactor 一下，提高 readability」→「question: 这里为什么这样写？」→「blocking: 这里有 bug，必须改」。被评审时：先 self-review，收到 feedback 说 Good catch，改完说 I've addressed all your comments，最后等那句 LGTM。
