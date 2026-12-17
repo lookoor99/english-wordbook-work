@@ -1,0 +1,61 @@
+=UNIT 3 | 约会议、改时间
+
+=GROUP 🤝 | 会议与协作 | 约一个会
+tip: 约会议最常用的一句：Do you have time for a quick call this week? 对方给出时间，你觉得合适就回 That works for me.
+tip: meeting 偏正式、人多；call 是远程团队的日常说法，哪怕开视频也叫 call：hop on a call、a quick call。
+w: meeting | /ˈmiːtɪŋ/ | n. | 会议 | 「开会」说 have a meeting，不说 open a meeting（中式英语）。in a meeting 正在开会。 | Sorry, I was in a meeting. What's up? | 抱歉，刚才在开会。怎么了？
+w: call | /kɔːl/ | n. / v. | 电话；（线上）会议 | 远程团队里视频会也叫 call：jump on a call / a quick call / a client call。 | Do you have time for a quick call this afternoon? | 你今天下午有空简单开个会吗？
+w: set up | /ˌset ˈʌp/ | phr. | 安排；约（会议） | set up a meeting / call 约个会。名词 setup 连写，指「配置、环境」。 | Can we set up a call with the client next week? | 我们下周能和客户约个会吗？
+w: book | /bʊk/ | v. | 预订；占（时间） | book a meeting room 订会议室；book 30 minutes on someone's calendar 在别人日历上占半小时。 | I booked 30 minutes on your calendar for Friday. | 我在你周五的日历上占了 30 分钟。
+w: time slot | /ˈtaɪm slɑːt/ | phr. | 时间段 | 口语常省略成 slot：Any slot works for me. open slot 空闲时间段。 | The only free time slot I have is Tuesday at 4. | 我唯一有空的时间段是周二 4 点。
+w: agenda | /əˈdʒendə/ | n. | 议程 | 重音 a-JEN-da。What's on the agenda? 今天要聊什么？the first item on the agenda 议程第一项。 | I'll put the agenda in the invite so everyone can prepare. | 我会把议程放进会议邀请里，方便大家准备。
+w: sync | /sɪŋk/ | n. / v. | 同步会；对齐一下 | synchronize 的缩写，读音同 sink。a quick sync 简短的同步会；Let's sync tomorrow 明天对一下。 | Let's do a quick sync before the demo. | demo 之前我们简单对一下吧。
+w: catch up | /ˌkætʃ ˈʌp/ | phr. | 碰头聊聊；补上进度 | catch up on something 补上、了解某事的最新情况；名词 catch-up 指「碰头聊聊」。 | Let's catch up after the holidays and plan Q1. | 假期之后我们碰一下，规划一下第一季度。
+
+=GROUP 🗓️ | 时间与日程 | 改时间、取消和迟到
+tip: 改时间时先道歉、再给新选项：Sorry, something came up. Can we reschedule? Does Thursday work for you? 只说「不行」不给替代时间，会显得不专业。
+tip: works for me 是确认时间的万能回答，比 OK 地道。不行就说：That doesn't work for me, but how about Friday?
+w: reschedule | /ˌriːˈskedʒuːl/ | v. | 改时间；重新安排 | 最中性、最常用的改期词。Can we reschedule? 后面最好马上给一个新时间。 | Something came up. Can we reschedule to tomorrow? | 我临时有点事，能改到明天吗？
+w: postpone | /poʊstˈpoʊn/ | v. | 推迟；延期 | 比 push back 正式，常用于比较大的事：postpone the launch。后接名词或 -ing。 | We decided to postpone the launch until the audit is done. | 我们决定推迟上线，等审计做完再说。
+w: push back | /ˌpʊʃ ˈbæk/ | phr. | 往后推（时间） | push back the meeting by an hour 推迟一小时。注意它还有「反对、提出异议」的意思：The client pushed back on the price. | Can we push back the standup by 30 minutes today? | 今天的站会能往后推 30 分钟吗？
+w: cancel | /ˈkænsl/ | v. | 取消 | 美式过去式常写 canceled（一个 l），英式写 cancelled。 | Let's cancel today's sync. We can handle it in Slack. | 今天的同步会取消吧，在 Slack 上处理就行。
+w: confirm | /kənˈfɜːrm/ | v. | 确认 | Just to confirm, ...（我确认一下……）是很好用的开头。 | Just to confirm, we're meeting at 3 p.m. your time, right? | 确认一下，我们是在你那边下午 3 点开会，对吧？
+w: works for me | /ˌwɜːrks fər ˈmiː/ | phr. | 我可以；这个时间我行 | 回复时间提议最常用的说法，也可以只说 That works! 问对方：Does that work for you? | Tuesday at 10? Works for me. | 周二 10 点？我可以。
+w: running late | /ˌrʌnɪŋ ˈleɪt/ | phr. | 要迟到了；会晚一点 | 永远用进行时：I'm running late. 比 I will be late 自然。也可以加时间：running a few minutes late。 | Sorry, I'm running late. Give me five minutes! | 抱歉我要晚一点，给我五分钟！
+w: double-booked | /ˌdʌbl ˈbʊkt/ | adj. | 时间撞了；同一时间约了两个会 | I'm double-booked 是礼貌改期的好理由，比 I'm busy 具体。也可作动词 double-book。 | Sorry, I'm double-booked at 2. Could we move ours to 3? | 抱歉，我 2 点撞会了，我们的会能挪到 3 点吗？
+
+=DIALOGUE
+#3 约个会，结果改了两次 | 伦敦的产品经理 Priya 在 Slack 上找北京的后端开发 Leo，想约个会聊新 staking 页面的 API，结果时间一改再改。
+@ Priya, Leo
+A: Hey Leo, {got a minute}? I'd like to set up a quick call about the staking API. | 嗨 Leo，有空吗？我想约个短会聊聊 staking 的 API。
+B: Sure. What do you want to cover? | 可以。你想聊哪些？
+A: Mainly the response format. And I'd love to catch up on the rewards logic too. | 主要是返回格式。顺便也想了解一下奖励逻辑的最新情况。
+B: Okay. Could you send a short agenda? Just so I can prepare. | 好。你能发个简短的议程吗？我好提前准备。
+A: {Will do}. How about Wednesday at 9 a.m. London time? | 没问题。周三伦敦时间上午 9 点怎么样？
+B: That's 5 p.m. for me. Yeah, that {works for me}. | 那是我这边下午 5 点。可以，我没问题。
+A: Great. Any other time slot you'd like to avoid? | 好。还有哪些时间段你想避开吗？
+B: Just mornings in Beijing. Anything after 2 p.m. my time is fine. | 北京时间上午就行，我这边下午 2 点以后都可以。
+A: Perfect. I'll book 30 minutes and send the invite. | 好的，我订 30 分钟，然后发邀请。
+~ 撞会了，改时间
+B: Hey Priya, sorry. I just realized I'm double-booked on Wednesday. | 嗨 Priya，抱歉，我刚发现周三撞会了。
+A: Oh no. What's the other meeting? | 哦不。另一个是什么会？
+B: Our sprint demo got moved to the same time. Can we reschedule? | 我们的 sprint demo 被挪到了同一时间。能改个时间吗？
+A: {No worries}. Should we push back our meeting by a day? Thursday, same time? | 没事。要不往后推一天？周四同一时间？
+B: Thursday's good. Or we could postpone it to next week, if it's not urgent. | 周四可以。如果不急的话，推到下周也行。
+A: Hmm, I'd rather not. The designer needs the API answers by Friday. | 嗯，最好别。设计师周五之前就要 API 的结论。
+B: Got it. {Thursday it is}, then. | 明白，那就定周四。
+A: I'll update the invite. Can you confirm once you see it? | 我去改一下邀请。你看到了能确认一下吗？
+B: Done. Just accepted it. | 好了，刚接受了。
+~ 周四：又迟到了
+A: Leo, so sorry, I'm running late. My last call {ran over}. Give me five minutes? | Leo，真不好意思，我要晚一点。上一个会拖堂了。给我五分钟？
+B: {No rush}. I'll grab some tea. | 不着急，我去泡杯茶。
+A: Thanks. If it takes longer, we can just cancel and do it async. | 谢谢。如果拖太久，我们就取消，改成异步沟通。
+B: Let's not cancel. A live sync is faster for this one. | 别取消了，这件事当面对一下更快。
+A: Agreed. Okay, I'm here! Sorry again. Let's start with the response format. | 同意。好了，我来了！再次抱歉。我们先从返回格式开始。
+B: Sure. I'll share my screen. | 好的，我共享一下屏幕。
+* Do you have time for a quick call ...? | 你……有空简单开个会吗？ | Do you have time for a quick call before the standup tomorrow? | 明天站会前你有空简单开个会吗？
+* Sorry, I'm double-booked. Can we reschedule to ...? | 抱歉我撞会了，能改到……吗？ | Sorry, I'm double-booked at 3. Can we reschedule to Friday morning? | 抱歉我 3 点撞会了，能改到周五上午吗？
+* Does ... work for you? — That works for me. | ……你方便吗？——我可以。 | Does 4 p.m. my time work for you? | 我这边下午 4 点你方便吗？
+* Sorry, I'm running late. Give me ... minutes. | 抱歉我要晚一点，给我……分钟。 | Sorry, I'm running late. Give me ten minutes and I'll be there. | 抱歉我要晚一点，给我十分钟就到。
+* Just to confirm, ...? | 确认一下，……？ | Just to confirm, the demo is still on for Thursday? | 确认一下，demo 还是周四吧？
+! 改期消息模板，直接复制改一改就能用：Hi Priya, sorry, I just realized I'm double-booked on Wednesday. Can we reschedule? Thursday or Friday works for me, any time slot after 2 p.m. my time. If it's not urgent, we can also postpone it to next week. Just send a new invite and I'll confirm right away.
