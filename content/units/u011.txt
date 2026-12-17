@@ -1,0 +1,67 @@
+=UNIT 11 | 截止时间与时间点
+
+=GROUP 🗓️ | 时间与日程 | 截止时间和预计完成时间
+tip: 跨时区说截止时间，要讲清楚时间和时区：by EOD Friday, Berlin time。只说 Friday，对方可能理解成周五早上，也可能是周五深夜。
+tip: by 和 until 别搞混：by Friday = 周五之前完成（截止点）；until Friday = 一直持续到周五。
+w: deadline | /ˈdedlaɪn/ | n. | 截止日期 | meet a deadline 按时完成；miss a deadline 错过截止；a tight deadline 很紧的期限。 | The deadline is tight, but we can make it if we cut dark mode. | 时间很紧，但如果砍掉暗黑模式就能赶上。
+w: due | /duː/ | adj. | 到期的；应交的 | be due + 时间：The report is due Friday. 也常用 due date（截止日期）。 | The design review is due tomorrow morning. | 设计评审明天上午截止。
+w: by the end of | /baɪ ði ˈend əv/ | phr. | 在……结束之前 | by the end of the day / week / month / sprint。比只说 this week 更明确。 | I'll have the PR ready by the end of the week. | 这周结束前我会把 PR 准备好。
+w: EOD | /ˌiː oʊ ˈdiː/ | abbr. | 今天下班前 | end of day 的缩写。跨时区一定要说清楚是谁的 EOD：by EOD my time。类似的还有 EOW（本周结束前）。 | Can you send me the numbers by EOD? | 你能在今天下班前把数据发给我吗？
+w: ETA | /ˌiː tiː ˈeɪ/ | abbr. | 预计完成时间；预计到达时间 | estimated time of arrival。职场里常问 What's the ETA on this? 回答要给具体时间：ETA is Thursday. | What's the ETA on the bug fix? | 这个 bug 预计什么时候能修好？
+w: timeline | /ˈtaɪmlaɪn/ | n. | 时间表；时间线 | 指整个项目的时间安排：What's the timeline? / The timeline is tight. | Can you share a rough timeline for the migration? | 你能给个迁移的大致时间表吗？
+w: on time | /ɑːn ˈtaɪm/ | phr. | 按时；准时 | on time 指准时（按计划的时间点）；in time 指及时（赶得上）。 | We shipped the update on time, even with the holiday. | 就算中间有假期，我们还是按时发了更新。
+w: overdue | /ˌoʊvərˈduː/ | adj. | 逾期的；过了期限的 | 任务、发票都能用：an overdue invoice。long overdue 表示「早就该做了」。 | This ticket is two weeks overdue. Can someone pick it up? | 这个工单已经逾期两周了，有人能接一下吗？
+
+=GROUP 🗓️ | 时间与日程 | 早晚和先后
+tip: soon 很模糊。对方问 When? 你只说 Soon 会让人不放心，最好加上具体时间：soon, probably by Thursday。
+tip: right away 是「马上」，比 immediately 口语。meanwhile 用来说「在等的这段时间，我先做别的」。
+w: soon | /suːn/ | adv. | 很快；不久 | as soon as possible 尽快；sooner or later 迟早。做承诺时最好配上具体时间。 | I'll send the update soon, probably within an hour. | 我很快就发更新，大概一小时内。
+w: later | /ˈleɪtər/ | adv. | 晚点；稍后 | later today 今天晚些时候；Talk later! / Later! 是随意的告别。 | Let's discuss this later today. I'm in a meeting now. | 我们今天晚点再聊这个吧，我现在在开会。
+w: earlier | /ˈɜːrliər/ | adv. / adj. | 更早；早些时候 | 指过去：As I mentioned earlier（我之前提过）；指将来：Can we start earlier? | As I mentioned earlier, the API is still in beta. | 我之前提过，这个 API 还在测试阶段。
+w: right away | /ˌraɪt əˈweɪ/ | phr. | 马上；立刻 | I'll do it right away. 比 immediately 口语。英式也说 straight away。 | I'll look into it right away. | 我马上看一下。
+w: in advance | /ɪn ədˈvæns/ | phr. | 提前 | let me know in advance 提前告诉我；two weeks in advance 提前两周。不要写成 in advanced。 | Please request time off at least two weeks in advance. | 请至少提前两周申请休假。
+w: eventually | /ɪˈventʃuəli/ | adv. | 最终；终于 | 意思是「经过一段时间后最终」，不是「事实上」（那是 actually），中国人很容易混。 | We'll eventually move everything to a layer 2. | 我们最终会把所有东西都迁到 L2 上。
+w: meanwhile | /ˈmiːnwaɪl/ | adv. | 与此同时；在此期间 | 放句首加逗号：Meanwhile, ... 也可以说 In the meantime, ... | The fix is in review. Meanwhile, I'll update the docs. | 修复正在审核，这期间我先更新文档。
+
+=GROUP 🗓️ | 时间与日程 | 到目前为止、最近、即将到来
+tip: so far 和 recently 常和现在完成时一起用：So far, we've fixed ten bugs. / I've recently switched to Foundry.
+w: so far | /ˌsoʊ ˈfɑːr/ | phr. | 到目前为止 | 汇报进度的开头神句。So far, so good 意思是「目前一切顺利」。 | So far, we've onboarded about three hundred users. | 到目前为止，我们已经接入了大约三百个用户。
+w: recently | /ˈriːsntli/ | adv. | 最近 | 常配现在完成时或一般过去时：I recently joined ... / We've recently moved to ... | I recently switched our tests from Hardhat to Foundry. | 我最近把我们的测试从 Hardhat 换成了 Foundry。
+w: upcoming | /ˈʌpkʌmɪŋ/ | adj. | 即将到来的 | 只放在名词前：the upcoming release / upcoming events。 | Let's go over the plan for the upcoming release. | 我们过一下即将到来的版本计划。
+
+=DIALOGUE
+#11 这个功能什么时候能好？ | NFT 市场项目的项目经理 Rachel 在 Slack 语音里问厦门的开发 Hao 版税功能的进度，下周就要给合作方做演示了。
+@ Rachel, Hao
+A: Hey Hao, {got a sec}? I need a quick update on the royalty feature. | 嗨 Hao，有空吗？我想快速了解一下版税功能的进度。
+B: Sure. So far, the contract part is done and tested. | 好的。到目前为止，合约部分已经写完并测试过了。
+A: Great! What's the ETA for the frontend? | 太好了！前端预计什么时候好？
+B: I'm aiming for Thursday. By the end of Thursday, my time. | 我的目标是周四，我这边周四结束前。
+A: Okay. {Just so you know}, the deadline for the partner demo is next Tuesday. | 好。跟你说一下，给合作方演示的截止时间是下周二。
+B: Got it. That should be fine. Is the demo date fixed? | 明白，应该没问题。演示日期定死了吗？
+A: Yeah, it's {set in stone}. They booked it weeks in advance. | 嗯，板上钉钉了。他们好几周前就约好了。
+B: Okay. One thing, though. The audit report is still overdue. | 好。不过有一件事：审计报告还没交，已经过期了。
+A: Oh, really? It was due last Friday, right? | 啊，真的吗？应该是上周五交的吧？
+B: Yeah. The auditors said they'd send it soon, but nothing yet. | 对。审计方说很快就发，但到现在还没有。
+~ 处理延误
+A: Hmm. I'll email them right away. | 嗯，我马上给他们发邮件。
+B: Thanks. Meanwhile, I'll keep working on the UI. | 谢谢。这期间我继续做界面。
+A: Did they give you any timeline at all? | 他们有没有给过任何时间表？
+B: They recently said "early next week." Which isn't great. | 他们最近说「下周初」。这可不太妙。
+A: Not great at all. We can't launch without it, but we can still demo on testnet. | 确实不妙。没有审计报告不能上线，不过我们还是可以在测试网上演示。
+B: True. The demo doesn't need the audit. Only the mainnet launch does. | 对。演示不需要审计，只有主网上线才需要。
+A: Exactly. So the upcoming demo is safe. The launch might slip a little. | 没错。所以接下来的演示没问题，上线可能会往后拖一点。
+B: Makes sense. Should I tell the partner? | 有道理。要我去跟合作方说吗？
+A: No, {leave that to me}. Can you send me a short status note by EOD? | 不用，交给我。你能在今天下班前发我一个简短的进度说明吗？
+B: Sure. I'll send it later today. | 好的，我今天晚些时候发你。
+A: Actually, could you send it a bit earlier? I'm offline after 5. | 其实能早一点发吗？我 5 点以后就下线了。
+B: No problem. You'll have it by 3 your time. | 没问题，你那边 3 点之前给你。
+~ 收尾
+A: Thanks. And honestly, great work on the contract. You've been on time with everything. | 谢谢。说真的，合约做得很好，你每件事都很准时。
+B: Thanks! We'll get there eventually. Hopefully before the auditors do, ha. | 谢谢！我们最终会搞定的。希望比审计方快，哈。
+A: Ha! Okay, {talk later}. | 哈！好，回头聊。
+* What's the ETA on ...? — ETA is ... | ……预计什么时候好？——预计…… | What's the ETA on the new API? — ETA is Wednesday, my time. | 新 API 预计什么时候好？——预计我这边周三。
+* I'll have ... ready by the end of ... | 我会在……结束前把……准备好 | I'll have the test report ready by the end of the day. | 今天下班前我会把测试报告准备好。
+* ... was due ..., and it's now ... overdue. | ……本该在……交，现在已经逾期…… | The invoice was due last Monday, and it's now a week overdue. | 发票本该上周一付，现在已经逾期一周了。
+* So far, ... | 到目前为止，…… | So far, the contract is done and the tests are passing. | 到目前为止，合约写完了，测试也都通过了。
+* I'll ... right away. Meanwhile, ... | 我马上……。这期间，…… | I'll ping the auditors right away. Meanwhile, let's keep testing on testnet. | 我马上联系审计方。这期间我们继续在测试网上测试。
+! 一段可以直接背的进度汇报：So far, the contract part is done and tested. My ETA for the frontend is Thursday, by the end of the day my time. The audit report is overdue, so I'll follow up right away. Meanwhile, I'll keep working on the UI so we can hit the deadline.
