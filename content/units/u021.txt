@@ -1,0 +1,65 @@
+=UNIT 21 | 描述数据的变化和趋势
+
+=GROUP 📈 | 数字与趋势 | 涨和跌：上升、下降、激增
+tip: by 和 to 意思不一样：increased by 20%（增加了 20%，说差值）；increased to 20%（增加到 20%，说结果）。汇报数据时最容易说错。
+tip: 口语里 go up / go down 比 increase / decrease 更常用；drop 常带「突然掉下来」的感觉。
+fam: grow → grew → growth；increase ↔ decrease；go up ↔ go down
+w: increase | /ɪnˈkriːs/ | v. / n. | 增加；上升 | 动词重音在后 in-CREASE，名词重音在前 IN-crease。increase by（差值）/ increase to（结果）。 | Daily active users increased by 20% last week. | 上周日活涨了 20%。
+w: decrease | /dɪˈkriːs/ | v. / n. | 减少；下降 | 用法同 increase：from 3 to 1.2 seconds。口语里更常说 go down 或 drop。 | The average load time decreased from 3 seconds to 1.2 seconds. | 平均加载时间从 3 秒降到了 1.2 秒。
+w: grow | /ɡroʊ/ | v. | 增长 | 说用户、社区、收入最常用。过去式 grew，名词 growth：steady growth（稳步增长）。 | Our community grew from 2,000 to 15,000 members in six months. | 我们的社区六个月从 2000 人涨到了 15000 人。
+w: drop | /drɑːp/ | v. / n. | 下降；下跌 | 常表示突然下降：Sign-ups dropped after the update. 名词：a big drop in traffic。 | Sign-ups dropped by half after we added the KYC step. | 加了 KYC 步骤之后，注册量掉了一半。
+w: go up | /ˌɡoʊ ˈʌp/ | phr. | 上涨；上升 | 最口语的说法，过去式 went up。说价格、费用、数字都行。 | Gas fees went up a lot during the NFT mint. | NFT 铸造期间 gas 费涨了很多。
+w: go down | /ˌɡoʊ ˈdaʊn/ | phr. | 下降；（服务）挂掉 | 说数字是「下降」；说网站、服务是「挂了」：The site went down. 看上下文判断。 | Our cloud bill went down after we moved images to a CDN. | 我们把图片挪到 CDN 之后，云服务账单降下来了。
+w: spike | /spaɪk/ | n. / v. | 激增；尖峰 | 图表上突然冒起来的尖：a spike in errors / traffic spiked at 9 p.m. 多用于意外或异常情况。 | We saw a big spike in failed transactions around 2 a.m. | 凌晨两点左右，失败交易突然暴增。
+
+=GROUP 📈 | 数字与趋势 | 变化有多大、有多快
+tip: 幅度从小到大：slight → significant → sharp / dramatic。副词版：slightly、significantly、sharply、dramatically 都很常用。
+tip: stable 强调「不变、不出问题」；steady 强调「平稳、持续地变化」：steady growth 是「稳步增长」。
+w: sharp | /ʃɑːrp/ | adj. | 急剧的；陡的 | a sharp increase / a sharp drop。副词 sharply：Prices dropped sharply. | There was a sharp drop in volume after the airdrop ended. | 空投结束后，交易量急剧下降。
+w: slight | /slaɪt/ | adj. | 轻微的 | a slight increase / a slight delay。副词 slightly 更常用：slightly higher / slightly slower。 | We saw a slight increase in errors after the release, but nothing serious. | 发版后报错略有增加，不过不严重。
+w: significant | /sɪɡˈnɪfɪkənt/ | adj. | 显著的；大的 | 汇报里显得专业：a significant improvement / significantly faster。口语里可以直接说 big。 | The new caching layer made a significant difference in load time. | 新的缓存层让加载时间有了明显改善。
+w: gradually | /ˈɡrædʒuəli/ | adv. | 逐渐地；慢慢地 | 和发布搭配很常见：gradually roll it out（逐步放量）。反义词 suddenly。 | Traffic gradually went back to normal after the fix. | 修复之后，流量慢慢恢复了正常。
+w: dramatically | /drəˈmætɪkli/ | adv. | 大幅度地 | 表示变化非常大，不是「戏剧性地」：Costs dropped dramatically. 比 significantly 更强烈。 | Our RPC costs dropped dramatically after we added caching. | 加了缓存之后，我们的 RPC 费用大幅下降。
+w: stable | /ˈsteɪbl/ | adj. | 稳定的 | 说数值不变或系统不出问题：The numbers are stable. / The app has been stable all week. 名词 stability。 | Error rates have been stable since Monday. | 从周一开始错误率一直很稳定。
+w: steady | /ˈstedi/ | adj. | 平稳的；稳步的 | steady growth（稳步增长）；副词 steadily：Users are growing steadily. | We're seeing steady growth in weekly active wallets. | 每周活跃钱包数在稳步增长。
+
+=GROUP 📈 | 数字与趋势 | 总结趋势、做对比
+tip: 汇报数据三件套：先说总体（Overall, ...），再做对比（Compared to last month, ...），最后说趋势（The trend is ...）。
+w: trend | /trend/ | n. | 趋势 | an upward / downward trend；口语也说 trending up / trending down。 | The trend looks good, even with a few bad days. | 虽然有几天不太好，但整体趋势不错。
+w: compared to | /kəmˈperd tuː/ | phr. | 和……相比 | 汇报数据必备：Compared to last month, revenue is up 15%. 也可以说 compared with，基本通用。 | Compared to last month, revenue is up 15%. | 和上个月相比，收入涨了 15%。
+w: overall | /ˌoʊvərˈɔːl/ | adj. / adv. | 总体的；总的来说 | 句首做总结：Overall, it was a good month. 重音在后 over-ALL。 | Overall, the launch went better than expected. | 总的来说，这次上线比预期的顺利。
+
+=DIALOGUE
+#21 月度数据复盘 | DeFi 应用 Kite Finance 的产品经理 Lena 在月会上给创始人 Omar 讲上个月的数据。
+@ Omar, Lena
+A: Okay Lena, {the floor is yours}. How did we do last month? | 好 Lena，该你了。上个月我们表现怎么样？
+B: Overall, pretty good. Daily active users grew by 18%. | 总的来说挺好的。日活涨了 18%。
+A: Nice! Compared to the month before? | 不错！是跟再前一个月比吗？
+B: Yes. And it wasn't one big jump. It was steady growth, {week by week}. | 对。而且不是一下子跳上去的，是每周稳步增长。
+A: Even better. What about trading volume? | 那更好了。交易量呢？
+B: Volume went up too, but only a slight increase. About 3%. | 交易量也涨了，不过只涨了一点，大概 3%。
+A: Hmm. {Why so small}? | 嗯，怎么这么少？
+B: Mostly because of gas. Fees spiked in the second week, and volume dropped for a few days. | 主要是 gas 的原因。第二周手续费暴涨，交易量跌了好几天。
+~ 好消息和坏消息
+A: Okay. Any bad news? | 好。有坏消息吗？
+B: One. Mobile sign-ups had a sharp decrease after the app update. | 有一个。App 更新之后，手机端注册量大幅下降。
+A: Ouch. How bad? | 哎哟，多严重？
+B: About 30%. It was a significant drop, so we looked into it right away. | 大概 30%。下降很明显，所以我们马上去查了。
+A: And? | 结果呢？
+B: It was a bug in the Android signup form. We fixed it, and the numbers gradually recovered. | 安卓注册表单有个 bug。修好之后，数字慢慢恢复了。
+A: Are they stable now? | 现在稳定了吗？
+B: Yes, stable for ten days. {Back to normal}. | 稳定了，已经十天了，回到正常水平。
+~ 这个月的趋势
+A: Great. What's the trend for this month so far? | 好。这个月到目前为止趋势怎么样？
+B: {Looking good}. Our gas costs went down after we moved to Base. | 看着不错。我们迁到 Base 之后，gas 成本降下来了。
+A: How much? | 降了多少？
+B: They dropped dramatically. Users pay about 90% less per swap. | 大幅下降。用户每次兑换少付大约 90%。
+A: Wow. So can we increase our volume target? | 哇。那我们能把交易量目标调高吗？
+B: I think so. But {let's not get ahead of ourselves}. Let's see two more weeks of data. | 我觉得可以。不过先别太乐观，再看两周数据。
+A: {Fair enough}. Great work, Lena. | 有道理。干得好，Lena。
+* Compared to last ..., ... is up / down ...% | 和上个……相比，……涨了 / 跌了……% | Compared to last week, gas costs are down 40%. | 和上周相比，gas 成本降了 40%。
+* ... increased / dropped by ...% | ……涨了 / 跌了……%（by 表示差值） | Weekly sign-ups increased by 25% after the campaign. | 活动之后，每周注册量涨了 25%。
+* There was a slight / sharp ... in ... | ……出现了轻微的 / 急剧的…… | There was a slight drop in active users over the weekend. | 周末活跃用户略有下降。
+* ... has been stable since ... | 从……以来一直很稳定 | The API has been stable since we added the retry logic. | 自从加了重试逻辑，接口一直很稳定。
+* Overall, ... | 总的来说…… | Overall, it was a solid month for the team. | 总的来说，这个月团队表现很扎实。
+! 30 秒数据汇报模板：Overall, it was a good month. Users grew by 18% compared to last month, with steady growth week by week. Volume went up slightly. There was one sharp drop in mobile sign-ups because of a bug, but the numbers gradually recovered and are stable now. The trend for this month looks good.
