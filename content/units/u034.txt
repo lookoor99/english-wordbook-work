@@ -1,0 +1,66 @@
+=UNIT 34 | 工单管理（Jira / Linear）
+
+=GROUP 🧑‍💻 | 编码与工具 | 一张工单上的字段
+tip: 一张工单的常见字段：Title、Description、Assignee（负责人）、Reporter（提单人）、Labels（标签）、Priority / Severity（优先级 / 严重程度）、Due date（截止日期）。
+tip: 注意 -er 和 -ee 的区别：assigner 是「分配的人」，assignee 是「被分配的人」，同理 employer / employee、interviewer / interviewee。
+fam: assign → assignee → assignment；report → reporter；severe → severity
+w: assignee | /əˌsaɪˈniː/ | n. | 负责人；被指派的人 | 工单上「谁来做」。重音在最后：as-sign-EE。没人负责时说 It has no assignee. 或 It's unassigned. | Who's the assignee on this ticket? It's been open for two weeks. | 这个工单的负责人是谁？已经开了两周了。
+w: reporter | /rɪˈpɔːrtər/ | n. | 提单人；报告人 | 工单上「谁提的」，可能是 QA、客服或用户。问细节时说 Let's ask the reporter for more details. | The reporter says it only happens on Android. | 提单人说只有安卓上会出现。
+w: label | /ˈleɪbl/ | n. / v. | 标签；打标签 | add a label、label it as frontend。GitHub 上常见标签：bug、good first issue、needs review。 | I added the "frontend" label so the right people see it. | 我加了「frontend」标签，让对的人能看到。
+w: severity | /sɪˈverəti/ | n. | 严重程度 | 描述 bug 对用户的影响有多大；priority 是要多快处理。常见级别 low / medium / high / critical，事故里常说 SEV1、SEV2。 | Users can't send money, so the severity is critical. | 用户没法转账，所以严重程度是最高级。
+w: due date | /ˈduː deɪt/ | phr. | 截止日期 | 工单字段名。口语也可以说 When is this due? 注意 due 读 /duː/，美式不读 /djuː/。 | I set the due date to Friday because it's going into the release. | 我把截止日期设成了周五，因为要跟这次发布一起上。
+w: subtask | /ˈsʌbtæsk/ | n. | 子任务 | 把大工单拆小：break it into subtasks、split it into subtasks。Linear 里叫 sub-issue，意思一样。 | This ticket is too big. Let's split it into three subtasks. | 这个工单太大了，拆成三个子任务吧。
+
+=GROUP 🤝 | 会议与协作 | Bug 分诊会：分、关、指派
+tip: triage 原本是医院急诊的「分诊」，在开发团队里指定期过一遍新进来的 bug：是不是重复？严重吗？谁来修？
+tip: 不修也要礼貌地说明原因。在工单里留一句：Closing this as won't fix because ... Feel free to reopen if ... 对方就不会觉得被忽视。
+w: triage | /ˈtriːɑːʒ/ | n. / v. | 分诊；评估分类 | 读 TREE-ahzh，不读「踹阿哥」。常说 bug triage、triage new issues、It's still in triage. | We triage new bugs every Tuesday morning. | 我们每周二上午给新 bug 做分诊。
+w: assign | /əˈsaɪn/ | v. | 指派；分配 | assign something to someone：Assign it to me. g 不发音：a-SINE。被动：I was assigned to the payments team. | Can you assign the ticket to me? I'll look at it today. | 能把这个工单指派给我吗？我今天看。
+w: duplicate | /ˈduːplɪkət/ | n. / adj. | 重复的（工单） | 名词和形容词读 DOO-pli-kit，动词读 DOO-pli-kate。常说 It's a duplicate of LUM-341. 关单时：Closing as duplicate。口语简称 dupe。 | This looks like a duplicate of the ticket Yuki opened last week. | 这个看起来和 Yuki 上周提的那个重复了。
+w: won't fix | /ˌwoʊnt ˈfɪks/ | phr. | 不修复（工单关闭原因） | Jira 和 GitHub 里常见的关闭状态。说法：mark it as won't fix、close it as won't fix。不是不负责，而是确认问题存在但决定不处理。 | We're redesigning that page anyway, so let's close it as won't fix. | 反正那个页面要重做，这个就按「不修复」关掉吧。
+w: comment | /ˈkɑːment/ | n. / v. | 评论；留言 | leave a comment、add a comment。注意介词：comment on something，不说 comment about。重音在前：COM-ment。 | Can you leave a comment explaining why we closed it? | 你能留个评论说明一下为什么关掉吗？
+
+=GROUP 🧑‍💻 | 编码与工具 | 看板和工单状态
+tip: 看板上常见的列：To-Do → In Progress → In Review → Done。说一个工单的状态时用 in：It's in review. / It's still in to-do.
+tip: 修完 bug 别只改状态，留一句说明：Fixed in PR #482, deployed to staging. 测试的同事就知道去哪儿验证。
+w: board | /bɔːrd/ | n. | 看板 | Jira board、Kanban board、sprint board。常说 Let's look at the board. / Please keep the board up to date. 在板上用 on：It's on the board. | Please keep the board up to date before standup. | 站会前请把看板更新好。
+w: to-do | /ˈtuː duː/ | n. / adj. | 待办 | 看板上第一列，也写 To Do。日常也说 my to-do list（我的待办清单）。复数是 to-dos。 | There are still five tickets in the to-do column from March. | 待办那一列里还有五个三月份的工单。
+w: mark as | /ˈmɑːrk æz/ | phr. | 标记为…… | mark it as done、mark the ticket as resolved、mark as duplicate。Slack 也有 mark as read（标为已读）。 | The tickets you finished should be marked as done. | 你做完的工单应该标记为已完成。
+w: resolved | /rɪˈzɑːlvd/ | adj. | 已解决的 | 工单状态之一，表示开发认为修好了，常常还要等 QA 验证后才 closed。和 fixed 的区别：resolved 也可以是「问题已不存在」。 | LUM-298 is resolved. I deployed the fix yesterday. | LUM-298 已经解决了，修复昨天就部署了。
+w: reopen | /riˈoʊpən/ | v. | 重新打开 | bug 没修好或又出现时用。常说 Feel free to reopen if it happens again. 注意不需要连字符，也不写 re-open。 | It still happens on Android, so I reopened the ticket. | 安卓上还会出现，所以我重新打开了工单。
+
+=DIALOGUE
+#34 每周二的 Bug 分诊会 | Lumen 是一款手机加密钱包，QA 工程师 Yuki 和开发 Omar 每周二一起在 Linear 上过一遍新进来的 bug。
+@ Yuki, Omar
+A: Hi Omar. Ready for {triage}? We have twelve new tickets this week. | 嗨 Omar，准备好分诊了吗？这周进来了十二个新工单。
+B: Twelve? {Oh boy}. Okay, let's go. | 十二个？天哪。好吧，开始。
+A: First one: "Balance shows zero after app update." The {reporter} is someone from support. | 第一个：「更新 App 后余额显示为零。」提单的是客服那边的人。
+B: Hmm, I think we fixed that last week. Can you check if it's a {duplicate}? | 嗯，我记得上周修过了。你能看下是不是重复的吗？
+A: Yep, it's the same as LUM-341. I'll close it and link the two. | 对，和 LUM-341 是一样的。我关掉它，把两个关联起来。
+B: Great. Next? | 好，下一个？
+A: "Send button is hidden on small screens." I'd say the {severity} is high. People can't send money. | 「小屏幕上看不到发送按钮。」我觉得严重程度是高，用户没法转账。
+B: Agreed. {Assign} it to me. I'll look at it today. | 同意。指派给我，我今天看。
+A: Done. You're the {assignee}. I'll add the "iOS" {label} too. | 好了，你是负责人。我再加个「iOS」标签。
+B: Thanks. Should we set a {due date}? | 谢谢。要设个截止日期吗？
+A: Let's say Friday. It needs to go into the next release. | 就周五吧，它得跟下个版本一起发。
+~ 不修的和太大的
+A: Next one: "Dark mode colors look a bit off on the settings page." | 下一个：「设置页面的深色模式颜色有点不对。」
+B: Honestly, we're redesigning that page next month anyway. | 说实话，那个页面下个月反正要重做。
+A: So, {won't fix}? | 那就「不修复」？
+B: Yeah. Can you leave a {comment} explaining why? I don't want the reporter to {feel ignored}. | 对。你能留个评论说明原因吗？我不想让提单的人觉得被无视了。
+A: Sure. And this big one: "Add Ledger support." That's {way too much} for one ticket. | 好的。还有这个大的：「支持 Ledger 硬件钱包。」一个工单装不下这么多。
+B: Let's split it into {subtasks}: connection, signing, and UI. | 拆成几个子任务吧：连接、签名和界面。
+~ 整理看板
+A: By the way, the {board} is {a bit of a mess}. There are old tickets in the {to-do} column from March. | 对了，看板有点乱。待办那列里还有三月份的老工单。
+B: {My bad}. Some of those are actually done. I forgot to update them. | 我的锅。有几个其实做完了，我忘了更新。
+A: No worries. The ones you finished should be {marked as} done. | 没事。做完的那些标记成已完成就行。
+B: Will do. Oh, and LUM-298 is {resolved}. I deployed the fix yesterday. | 好的。哦对了，LUM-298 已经解决了，修复昨天部署了。
+A: Hmm, I tested it this morning. It still happens on Android. | 嗯，我今天早上测过，安卓上还会出现。
+B: Seriously? Okay, {reopen} it and assign it back to me. | 真的假的？好吧，重新打开，再指派给我。
+A: Will do. {That's a wrap} for today! | 好的。今天就到这儿！
+* Can you check if it's a duplicate of ...? | 你能看下它是不是和……重复了吗？ | Can you check if it's a duplicate of the login bug from last week? | 你能看下它是不是和上周那个登录 bug 重复了吗？
+* I'd say the severity is ..., because ... | 我觉得严重程度是……，因为…… | I'd say the severity is low, because there's an easy workaround. | 我觉得严重程度是低，因为有简单的绕过办法。
+* Closing this as ... because ... Feel free to reopen if ... | 因为……，按……关闭。如果……可以随时重新打开。 | Closing this as won't fix because we're removing this page. Feel free to reopen if you still need it. | 因为这个页面要下线了，按「不修复」关闭。如果你还需要可以随时重新打开。
+* Let's split it into subtasks: ..., ..., and ... | 拆成几个子任务吧：……、……和…… | Let's split it into subtasks: API, UI, and tests. | 拆成几个子任务吧：接口、界面和测试。
+* Fixed in ... Can you verify on ...? | 已在……中修复，你能在……上验证一下吗？ | Fixed in PR #482. Can you verify on staging? | 已在 PR #482 里修复，你能在 staging 上验证一下吗？
+! 关单留言模板（复制改改就能用）：Thanks for reporting this! It's a duplicate of LUM-341, so I'm closing it and adding a comment there. The assignee is Omar, the severity is high, and the due date is Friday. Once it's resolved, we'll mark it as done on the board. Feel free to reopen if it happens again.
