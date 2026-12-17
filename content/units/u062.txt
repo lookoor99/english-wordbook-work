@@ -1,0 +1,70 @@
+=UNIT 62 | 钱包和密钥
+
+=GROUP ⛓️ | 区块链基础 | 钱包、地址和签名
+tip: 钱包里其实不「装」币，币一直在链上。钱包保管的是私钥，用来证明「这个地址是我的」。给新手讲时可以说：Your wallet holds your keys, not your coins.
+tip: sign 是动词（签名），signature 是名词（签名本身）。别说 do a signature，要说 sign a message / sign a transaction。
+fam: sign → signed → signer → signature；connect → connection
+w: wallet | /ˈwɑːlɪt/ | n. | 钱包 | 常见搭配：a crypto wallet、a wallet app、open your wallet、the user's wallet。MetaMask、Rabby、Phantom 都是钱包。 | Open your wallet and check that you're on the right network. | 打开你的钱包，确认一下网络选对了。
+w: wallet address | /ˈwɑːlɪt əˈdres/ | phr. | 钱包地址 | 以太坊地址是 0x 开头的 42 位字符。口语里常直接说 address。分享时常说 Can you send me your wallet address? 一定提醒对方「复制粘贴，别手打」。 | Can you DM me your wallet address? I'll send the test tokens there. | 你能私信我你的钱包地址吗？我把测试代币发过去。
+w: connect wallet | /kəˌnekt ˈwɑːlɪt/ | phr. | 连接钱包 | dApp 右上角那个按钮通常就叫 Connect Wallet。连接只是把地址告诉网站，不会转走任何东西。也说 connect your wallet to the app。 | The Connect Wallet button doesn't work on Safari yet. | 「连接钱包」按钮在 Safari 上还用不了。
+w: sign | /saɪn/ | v. | 签名 | sign a message（签消息，用来登录或证明身份，不花 gas）和 sign a transaction（签交易，会改链上状态）要分清。提醒用户：Never sign something you don't understand. | Users sign a message to log in. It doesn't cost any gas. | 用户签一条消息来登录，不花任何 gas。
+w: signature | /ˈsɪɡnətʃər/ | n. | 签名 | 用私钥生成，别人用地址就能验证。常见搭配：verify the signature、an invalid signature、signature request（钱包弹出的签名请求）。重音在第一个音节：SIG-na-ture。 | The backend verifies the signature before it creates a session. | 后端先验证签名，再创建会话。
+
+=GROUP 🔐 | 安全 | 私钥、公钥和助记词
+tip: 三者关系：seed phrase（助记词）→ 生成 private key（私钥）→ 推出 public key（公钥）→ 得到 address（地址）。只能单向推，反过来推不出来。
+tip: back up 两个词是动词（I backed up my seed phrase），backup 一个词是名词（Do you have a backup?）。写邮件时很容易混。
+fam: back up (v.) → backup (n.)；recover → recovery → recovery phrase；access → accessible
+w: private key | /ˌpraɪvət ˈkiː/ | phr. | 私钥 | 谁有私钥谁就有资产。行业名言：Not your keys, not your coins. 绝对不能发给任何人，也不要写进代码仓库或 .env 提交上去。 | Never paste a private key into Slack, not even a test one. | 永远不要把私钥贴到 Slack 里，测试用的也不行。
+w: public key | /ˌpʌblɪk ˈkiː/ | phr. | 公钥 | 由私钥推出来，可以公开。以太坊地址就是公钥哈希后的后 20 字节。日常对话里大家更常说 address。 | Your address is derived from your public key. | 你的地址是由公钥推导出来的。
+w: seed phrase | /ˈsiːd freɪz/ | phr. | 助记词 | 12 或 24 个英文单词，能恢复整个钱包。也叫 recovery phrase、secret recovery phrase（MetaMask 的叫法）。正规团队绝不会向用户要助记词，要的都是骗子。 | We will never ask for your seed phrase. Anyone who does is a scammer. | 我们绝对不会向你要助记词。凡是要的都是骗子。
+w: back up | /ˌbæk ˈʌp/ | phr. | 备份 | 动词短语，可以分开说 back it up。写钱包引导文案常用：Back up your seed phrase on paper, not in a screenshot. | Please back up your seed phrase before you deposit any funds. | 存入资金之前，请先备份你的助记词。
+w: recover | /rɪˈkʌvər/ | v. | 恢复（钱包或账户） | recover a wallet / recover an account；名词 recovery。新钱包导入助记词的选项常叫 Import / Recover wallet。 | You can recover your wallet on any device with your seed phrase. | 有助记词，你在任何设备上都能恢复钱包。
+w: lose access | /ˌluːz ˈækses/ | phr. | 无法再访问；失去访问权 | lose access to + 账户 / 资金 / 钱包。过去式 lost access。比 can't open 更准确，客服和事故报告里常用。 | If you lose your seed phrase, you lose access to your funds forever. | 如果你弄丢了助记词，就永远无法再动用你的资金。
+
+=GROUP 🔐 | 安全 | 钱包类型和资产保管
+tip: hot 和 cold 指的是「是否联网」：hot wallet 一直在线、方便但风险高；cold wallet 离线存放，硬件钱包是最常见的 cold wallet。
+tip: custody 讲的是「谁保管私钥」。交易所替你保管是 custodial，自己保管是 self-custody 或 non-custodial。这是产品设计和合规上的大区别。
+fam: custody → custodial → non-custodial → self-custody
+w: hot wallet | /ˌhɑːt ˈwɑːlɪt/ | phr. | 热钱包 | 联网的钱包，比如浏览器插件、手机钱包。团队内部也常把放运营资金、随时要用的地址叫 the hot wallet。 | Keep only small amounts in your hot wallet. | 热钱包里只放少量资金。
+w: cold wallet | /ˌkoʊld ˈwɑːlɪt/ | phr. | 冷钱包 | 私钥从不接触联网设备。也叫 cold storage（冷存储），交易所常说 Most user funds are kept in cold storage。 | Most of the treasury sits in a cold wallet. | 金库的大部分资金都放在冷钱包里。
+w: hardware wallet | /ˌhɑːrdwer ˈwɑːlɪt/ | phr. | 硬件钱包 | 像 U 盘一样的设备，比如 Ledger、Trezor。签名在设备里完成，私钥不出设备。团队的部署账号和管理员账号应该用它。 | I sign every mainnet deployment with a hardware wallet. | 每次主网部署我都用硬件钱包签名。
+w: custody | /ˈkʌstədi/ | n. | 托管；保管 | take custody of funds（接管资金）、custody provider（托管服务商）。替用户保管资产通常需要牌照，所以创业公司常说 We never take custody of user funds. | We never take custody of user funds. Users keep their own keys. | 我们从不托管用户资金，私钥都在用户自己手里。
+w: self-custody | /ˌself ˈkʌstədi/ | n. | 自我托管 | 用户自己掌握私钥。好处是没人能冻结你的钱，坏处是丢了没人能帮你找回。常说 a self-custody wallet。 | Self-custody means freedom, but it also means responsibility. | 自我托管意味着自由，也意味着责任。
+
+=DIALOGUE
+#62 用户丢了助记词怎么办 | ChainPay 的客服负责人 Aisha 收到用户投诉：换了手机之后钱包打不开了。她在 Slack huddle 上找开发 Daniel 弄清楚情况，顺便讨论新手引导怎么改。
+@ Aisha, Daniel
+A: Hey Daniel, {got a minute}? A user says they lost access to their funds. | 嗨 Daniel，有空吗？有个用户说他的钱动不了了。
+B: Oh no. What happened? | 哎呀。怎么回事？
+A: They got a new phone and reinstalled our wallet app. Now it's asking for a seed phrase. | 他换了新手机，重装了我们的钱包 App。现在它要他输入助记词。
+B: Did they back up the seed phrase when they set it up? | 他当初设置的时候有没有备份助记词？
+A: They say no. Can we just reset it for them, like a password? | 他说没有。我们能不能像重置密码那样帮他重置一下？
+B: {Unfortunately, no}. We never see their private key. It only lives on their device. | 很遗憾，不行。我们根本看不到他的私钥，它只存在他的设备上。
+A: Wait, so we can't recover the account at all? | 等等，所以我们完全没办法恢复这个账户？
+B: Without the seed phrase, nobody can recover it. Not us, not anyone. | 没有助记词，谁都恢复不了。我们不行，任何人都不行。
+A: {That's rough}. They still have their wallet address, though. | 这也太惨了。不过他还记得自己的钱包地址。
+B: The address is public. It comes from the public key. Anyone can send money to it. | 地址是公开的，它是从公钥推出来的。谁都可以往里面转钱。
+A: But only the private key can move it out. | 但只有私钥才能把钱转出来。
+B: Exactly. {I wish I had better news}. | 没错。真希望我能告诉你个好消息。
+~ 签名到底安不安全
+A: Okay. Another user asked about the Connect Wallet button. Is that safe? | 好吧。还有个用户问「连接钱包」按钮安不安全。
+B: Yeah. Connecting just shares the address. Nothing moves. | 安全。连接只是把地址告诉我们，什么都不会转走。
+A: But then MetaMask asks them to sign something. | 但是之后 MetaMask 会让他们签个东西。
+B: Right. That proves they own the address. The wallet creates a signature with the private key. | 对。那是在证明地址是他们的。钱包用私钥生成一个签名。
+A: So the key never leaves the wallet? | 所以私钥从来不离开钱包？
+B: Never. We only get the signature, and we can verify it. {That said}, users should always read before they sign. | 从来不。我们只拿到签名，然后去验证它。话虽如此，用户签名之前一定要看清楚内容。
+~ 改进新手引导
+A: Got it. Should we tell people to buy a hardware wallet? | 明白了。我们要不要建议用户买个硬件钱包？
+B: For big amounts, yes. A hardware wallet is a cold wallet. The keys stay offline. | 金额大的话，要。硬件钱包是冷钱包，私钥一直离线。
+A: And our app is a hot wallet? | 那我们的 App 就是热钱包？
+B: Yep. Great for daily payments, but it's online, so it's riskier. | 对。日常付款很方便，但它联网，所以风险更高。
+A: Some users want us to just hold the keys for them. | 有些用户希望我们直接帮他们保管私钥。
+B: That's custody. It's a big legal responsibility. Our product is self-custody {by design}. | 那叫托管，法律责任很大。我们的产品从设计上就是自我托管。
+A: Then onboarding has to make the backup step impossible to skip. | 那新手引导就得让备份这一步没法跳过。
+B: Agreed. Let's add a quick check. Users re-enter three words from their phrase. | 同意。我们加个小测验，让用户重新输入助记词里的三个词。
+A: Love it. I'll {write up a ticket} and loop in design. | 好主意。我来写个工单，把设计也拉进来。
+* Unfortunately, we can't ... | 很遗憾，我们没法…… | Unfortunately, we can't reverse a transaction once it's confirmed. | 很遗憾，交易一旦确认我们就没法撤回。
+* Without ..., nobody can ... | 没有……，谁都没法…… | Without the private key, nobody can move these funds. | 没有私钥，谁都动不了这笔钱。
+* That's a big ... responsibility. | 这是很大的……责任 | Holding user funds is a big legal responsibility. | 替用户保管资金是很大的法律责任。
+* Let's make ... impossible to skip. | 我们让……没法跳过 | Let's make the security warning impossible to skip. | 我们让安全提示没法跳过。
+! 写钱包引导文案时直接用：Your wallet holds your keys, not your coins. Back up your seed phrase on paper. If you lose it, you lose access forever, and nobody can recover it. Never share your private key. Your wallet address and public key are safe to share. Before you sign anything, read it. For big amounts, use a hardware wallet (a cold wallet), not a hot wallet. This is self-custody: no custody, no middleman.
