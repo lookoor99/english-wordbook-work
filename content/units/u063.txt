@@ -1,0 +1,76 @@
+=UNIT 63 | 交易和 Gas
+
+=GROUP ⛓️ | 区块链基础 | 一笔交易的一生
+tip: 一笔交易的流程用英文这样说：You sign it, it gets broadcast, it waits in the mempool, it gets included in a block, then it gets more confirmations until it's final.
+tip: 口语里 transaction 常简写成 tx（读 T-X），复数 txs。在 Slack 里写 "Can you send me the tx?" 非常自然。
+fam: transact → transaction → tx；confirm → confirmation；send → sender；receive → recipient
+w: transaction | /trænˈzækʃn/ | n. | 交易 | 链上任何改变状态的操作都叫 transaction，不只是转账：部署合约、调用合约函数也是。常见搭配：send a transaction、a failed transaction、a pending transaction。 | The transaction failed because the contract reverted. | 交易失败了，因为合约回滚了。
+w: tx hash | /ˌtiː ˈeks hæʃ/ | phr. | 交易哈希 | 每笔交易唯一的 ID，0x 开头的 66 位字符。排查问题时第一句话往往就是 Can you send me the tx hash? 也叫 transaction hash、transaction ID。 | Can you send me the tx hash? I'll look it up on Etherscan. | 能把交易哈希发我吗？我去 Etherscan 上查一下。
+w: sender | /ˈsendər/ | n. | 发送方 | Solidity 里的 msg.sender 就是「调用者」。注意和 tx.origin 区别：前者是直接调用者，后者是最初发起交易的账户。 | The sender doesn't have enough ETH to cover the gas. | 发送方的 ETH 不够付 gas。
+w: recipient | /rɪˈsɪpiənt/ | n. | 接收方 | 比 receiver 更正式，转账界面和合约参数里都常见：the recipient address。重音在第二个音节：re-CIP-ient。 | Double-check the recipient address before you hit Send. | 点「发送」之前再检查一遍接收地址。
+w: broadcast | /ˈbrɔːdkæst/ | v. | 广播（交易） | 签好的交易发给节点、传遍网络，叫 broadcast a transaction。过去式和原形一样：it was broadcast。 | The transaction was broadcast, but no validator has picked it up yet. | 交易已经广播出去了，但还没有被打包。
+w: mempool | /ˈmempuːl/ | n. | 内存池；交易池 | memory pool 的缩写，交易被打包前排队等待的地方。常说 stuck in the mempool（卡在交易池里）。mempool 是公开的，所以有人能抢跑你的交易。 | Your transaction is still sitting in the mempool. | 你的交易还在交易池里排着。
+w: confirmation | /ˌkɑːnfərˈmeɪʃn/ | n. | 确认（数） | 交易所在的块后面每多一个块，就多一个确认。交易所常说 Deposits need 12 confirmations。注意它也有日常的「确认」意思，比如 confirmation email。 | We wait for 12 confirmations before we credit the deposit. | 我们等到 12 个确认之后才给充值入账。
+w: finality | /faɪˈnæləti/ | n. | 最终性 | 交易「再也不可能被回滚」的状态。以太坊大约 13 分钟（两个 epoch）达到最终性。常说 reach finality、time to finality。 | Ethereum reaches finality in about 13 minutes. | 以太坊大约 13 分钟达到最终性。
+
+=GROUP ⛓️ | 区块链基础 | Gas 和手续费
+tip: 以太坊 EIP-1559 之后，gas fee = 用掉的 gas × (base fee + priority fee)。base fee 被销毁，priority fee（小费）给验证者。跟新手讲可以简化成：gas is the fee you pay to use the network。
+tip: gas 是不可数名词：a lot of gas、high gas，不说 gases。说「gas 很贵」用 Gas is really high right now.
+fam: gas → gas fee → gas limit → gas price → gas optimization；congested → congestion
+w: gas | /ɡæs/ | n. | Gas（计算费用的单位） | 每个操作消耗一定量的 gas。常见搭配：pay gas、gas is high / low、run out of gas、gas-efficient。美国人日常 gas 也指汽油，所以有很多双关玩笑。 | Gas is super low on weekends. It's a good time to deploy. | 周末 gas 特别便宜，是部署的好时机。
+w: gas fee | /ˈɡæs fiː/ | phr. | Gas 费；手续费 | 用户实际付的钱。跟客户沟通时说 network fee 更好懂。常听到抱怨：The gas fees are killing us. | Our users complain about gas fees more than anything else. | 用户抱怨最多的就是 gas 费。
+w: gas limit | /ˈɡæs ˌlɪmɪt/ | phr. | Gas 上限 | 这笔交易最多愿意用多少 gas。设太低会 out of gas 失败，而且已经消耗的 gas 不退。没用完的部分会退回。 | The gas limit was too low, so the transaction ran out of gas. | Gas 上限设得太低，交易中途 gas 耗尽了。
+w: gwei | /ɡweɪ/ | n. | Gwei（gas 价格单位） | 1 gwei = 10⁻⁹ ETH。读作 /ɡweɪ/，和 way 押韵。说 gas 价格时常说 Gas is at 3 gwei right now。复数一般也是 gwei。 | Gas is only 2 gwei right now, so it's pretty cheap. | 现在 gas 只要 2 gwei，挺便宜的。
+w: network congestion | /ˈnetwɜːrk kənˌdʒestʃən/ | phr. | 网络拥堵 | 交易太多、块装不下，gas 价格就会上涨。热门 NFT 发售、市场暴跌时最常见。也可以简单说 the network is congested。 | Fees spiked because of network congestion during the token launch. | 代币发售期间网络拥堵，手续费暴涨。
+w: speed up | /ˌspiːd ˈʌp/ | phr. | 加速（交易） | 钱包里的 Speed Up 按钮：用同一个 nonce、更高的手续费重新发一笔交易，替换掉原来那笔。对应的还有 Cancel。 | If it's stuck, you can speed up the transaction in MetaMask. | 如果卡住了，你可以在 MetaMask 里给交易加速。
+w: nonce | /nɑːns/ | n. | Nonce（账户交易序号） | 每个账户发的第几笔交易，从 0 开始递增。前一笔卡住，后面的都会排队等着。常见报错：nonce too low。读音和 once 押韵。 | My next transactions are stuck because of a pending nonce. | 我后面的交易都卡住了，因为有一个 nonce 还在 pending。
+
+=GROUP ⛓️ | 区块链基础 | 链上和链下：去哪儿查、存在哪儿
+tip: on-chain / off-chain 放在名词前要加连字符（on-chain data），放在句末一般不加（the data is stored on chain），但现在很多人两种都写连字符，都可以。
+tip: block explorer 最常用的是 Etherscan，Base 有 Basescan，Arbitrum 有 Arbiscan。大家经常直接说 Check it on Etherscan。
+w: block explorer | /ˈblɑːk ɪkˌsplɔːrər/ | phr. | 区块浏览器 | 查交易、地址、合约的网站。排查问题的第一步：Paste the tx hash into the block explorer. | Paste the tx hash into the block explorer and check the status. | 把交易哈希贴到区块浏览器里看一下状态。
+w: on-chain | /ˌɑːn ˈtʃeɪn/ | adj. / adv. | 链上的 | 存在区块链上、公开可查的。on-chain data、on-chain voting。链上存储很贵，所以只放必要的数据。 | All payments are on-chain, so anyone can verify them. | 所有付款都在链上，任何人都可以验证。
+w: off-chain | /ˌɔːf ˈtʃeɪn/ | adj. / adv. | 链下的 | 不放在链上的数据或计算，比如我们自己的数据库、签名后再上链的订单。常说 store it off-chain。 | We store user profiles off-chain in Postgres. | 我们把用户资料存在链下的 Postgres 里。
+
+=DIALOGUE
+#63 付款一直卡在 Pending | 产品经理 Tom 在 Slack huddle 上找开发 Yuki：一个客户说半小时前付了款，后台还显示 pending。Tom 想搞清楚怎么回事，以后好跟客户解释。
+@ Tom, Yuki
+A: Hey Yuki, {quick one}. A customer paid 30 minutes ago, but it still shows pending. | 嗨 Yuki，问个事。有个客户半小时前付了款，但还显示 pending。
+B: Okay. Can you send me the tx hash? | 好。你能把交易哈希发我吗？
+A: The what? | 什么？
+B: The transaction hash. The long string that starts with 0x. It's in their wallet history. | 交易哈希。0x 开头的那串长字符，在他钱包的历史记录里。
+A: Here you go. | 给你。
+B: Thanks. Checking it on the block explorer now. Hmm, it's not in a block yet. | 谢谢。我在区块浏览器上查……嗯，它还没进块。
+A: So the money's gone? | 所以钱没了？
+B: No, no. {Don't panic}. It was broadcast, but it's still sitting in the mempool. | 没有没有，别慌。交易已经广播了，只是还在交易池里排队。
+A: Mempool? | 交易池？
+B: It's like a waiting room. Transactions wait there until they get picked. | 就像个候车室。交易在那儿等着被选中打包。
+~ 为什么会卡住
+A: Why is it taking so long? | 怎么这么久？
+B: Their gas fee is too low. There's a huge NFT mint right now, so there's a lot of network congestion. | 他给的 gas 费太低了。现在有个很火的 NFT 在发售，网络特别拥堵。
+A: So gas is basically a fee for using the network? | 所以 gas 基本上就是用网络的手续费？
+B: {Pretty much}. You pay for each unit of gas, and the price is in gwei. | 差不多。你为每一单位的 gas 付钱，价格用 gwei 计算。
+A: And right now the price {went through the roof}. | 然后现在价格涨疯了。
+B: Yep. Transactions that pay more go first. | 对。给钱多的交易先打包。
+A: Can the customer fix it? | 客户能自己解决吗？
+B: Yes. They can hit Speed Up in their wallet. It resends the same transaction with the same nonce and a higher fee. | 能。他在钱包里点「加速」就行。它会用同一个 nonce、更高的手续费重新发这笔交易。
+A: Why the same nonce? | 为什么要同一个 nonce？
+B: The nonce is a counter for each sender. Only one transaction per nonce can go through, so the new one replaces the old one. | Nonce 是每个发送方的计数器。一个 nonce 只能成功一笔交易，所以新的会替换掉旧的。
+A: Got it. And what if they set the gas limit too low? | 懂了。那要是 gas 上限设太低呢？
+B: Then it fails, and they still pay for the gas used. {That one hurts}. | 那交易会失败，而且已经用掉的 gas 照样要付。那才叫肉疼。
+~ 到账以后
+A: Okay, I told them to speed up the transaction. | 好，我让他给交易加速了。
+B: Nice, it's in a block now. One confirmation. | 不错，已经进块了。一个确认。
+A: Can we mark the order as paid? | 我们可以把订单标成已付款了吗？
+B: Let's wait for finality. That's about 13 minutes on Ethereum. After that, it can't be reversed. | 等到最终性吧。在以太坊上大概 13 分钟。过了那之后就不可能被回滚了。
+A: {Fair enough}. And the recipient is definitely us? | 有道理。接收方确定是我们吧？
+B: Yep, it's our treasury address. It's all on-chain, so anyone can check. | 对，是我们的金库地址。全都在链上，谁都能查。
+A: Should we put the order details on-chain too? | 订单详情也要上链吗？
+B: No, that would cost a fortune. We keep them off-chain in our database and just save the tx hash. | 不用，那得花一大笔钱。我们把它们放在链下的数据库里，只存交易哈希。
+A: {Makes sense}. Thanks, Yuki. {You saved my afternoon}. | 有道理。谢了 Yuki，你救了我一下午。
+* Can you send me the ...? I'll look into it. | 能把……发我吗？我来查一下 | Can you send me the contract address? I'll look into it. | 能把合约地址发我吗？我来查一下。
+* It's still ... , but ... | 它还在……，不过…… | It's still pending, but the funds are safe. | 还在 pending，不过资金是安全的。
+* Why is it taking so long? | 怎么这么久？ | Why is the deployment taking so long? | 部署怎么这么久？
+* Let's wait for ... before we ... | 我们等……之后再…… | Let's wait for three confirmations before we ship the order. | 我们等三个确认之后再发货。
+* That would cost a fortune. | 那得花一大笔钱 | Storing images on-chain would cost a fortune. | 把图片存在链上得花一大笔钱。
+! 给客户解释「为什么还 pending」的标准答复：Your transaction was broadcast, but it's still in the mempool because of network congestion. The gas fee was too low, so please speed up the transaction in your wallet. It uses the same nonce, so you won't pay twice. After a few confirmations and finality, we'll mark it as paid. You can check the tx hash, sender and recipient on the block explorer. Everything on-chain is public; your personal data stays off-chain.
