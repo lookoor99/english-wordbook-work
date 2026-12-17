@@ -1,0 +1,67 @@
+=UNIT 64 | 智能合约基础
+
+=GROUP 📜 | 智能合约 | 合约从源码到上链
+tip: 一句话讲清流程：You write Solidity, compile it to bytecode, deploy the bytecode, and the EVM runs it. The frontend uses the ABI to talk to it.
+tip: 发音提醒：Solidity 重音在第二个音节 so-LID-i-ty；EVM 读字母 E-V-M；ABI 也读字母 A-B-I，不读成一个词。
+fam: compile → compiler → compilation；interact → interaction
+w: smart contract | /ˌsmɑːrt ˈkɑːntrækt/ | phr. | 智能合约 | 部署在链上、按代码自动执行的程序。它不「智能」，也不是法律合同。团队内部经常只说 the contract。 | The smart contract holds the funds until both sides confirm. | 智能合约会一直锁着资金，直到双方都确认。
+w: Solidity | /səˈlɪdəti/ | n. | Solidity（合约语言） | 以太坊和所有 EVM 链上最主流的合约语言，语法有点像 JavaScript 和 C++。说版本时常说 We're on Solidity 0.8.28。 | Most of our contracts are written in Solidity. | 我们的大部分合约是用 Solidity 写的。
+w: EVM | /ˌiː viː ˈem/ | abbr. | 以太坊虚拟机 | Ethereum Virtual Machine，运行合约字节码的环境。很多链兼容 EVM，所以同一份合约可以部署到 Base、Arbitrum、Polygon 等。 | The EVM charges gas for every opcode. | EVM 对每一个操作码都收 gas。
+w: compile | /kəmˈpaɪl/ | v. | 编译 | compile the contracts；报错时说 It doesn't compile / It fails to compile。Foundry 用 forge build，Hardhat 用 npx hardhat compile。 | It won't compile. I think I'm using the wrong Solidity version. | 编译不过，我觉得是 Solidity 版本用错了。
+w: bytecode | /ˈbaɪtkoʊd/ | n. | 字节码 | 编译后真正部署上链、由 EVM 执行的代码。Etherscan 上没验证的合约只能看到 bytecode。 | The bytecode is too big. We hit the 24 KB contract size limit. | 字节码太大了，我们碰到了 24 KB 的合约大小上限。
+w: ABI | /ˌeɪ biː ˈaɪ/ | abbr. | 应用二进制接口 | Application Binary Interface，一份 JSON，描述合约有哪些函数、参数和事件。前端（ethers、viem）要靠它调用合约。常说 Can you share the ABI? | I updated the ABI in the frontend repo after the last deploy. | 上次部署之后，我更新了前端仓库里的 ABI。
+w: interact with | /ˌɪntərˈækt wɪð/ | phr. | 与……交互 | interact with a contract 和合约交互（读或写）。比 use 更技术化，文档里很常见。 | Users interact with the contract through our web app. | 用户通过我们的网页应用和合约交互。
+
+=GROUP 📜 | 智能合约 | 合约里面有什么：数据和结构
+tip: 合约里的数据分两种：state variable 存在链上，写入很贵；函数里的局部变量只在执行时存在。Code review 里常听到：Do we really need to store this on-chain?
+tip: mapping 读作 MAP-ing，不能遍历、不能取长度，这是 Web2 开发者最容易踩的坑。要遍历就另外存一个数组或者用事件。
+w: constructor | /kənˈstrʌktər/ | n. | 构造函数 | 只在部署时运行一次，常用来设置 owner 或初始参数。注意：可升级合约（代理）里不能用 constructor 初始化，要用 initializer。 | The constructor sets the owner and the initial price. | 构造函数设置了 owner 和初始价格。
+w: state variable | /ˈsteɪt ˌveriəbl/ | phr. | 状态变量 | 存在合约存储里、永久保存在链上的变量。每次写入都花不少 gas，所以能少存就少存。 | Every write to a state variable costs gas, so let's cache it in memory. | 每写一次状态变量都要花 gas，我们先把它缓存在 memory 里吧。
+w: mapping | /ˈmæpɪŋ/ | n. | 映射（Solidity 的键值类型） | 类似哈希表：mapping(address => uint256) balances。不能遍历，也没有长度。 | We use a mapping from address to balance. | 我们用了一个从地址到余额的映射。
+w: struct | /strʌkt/ | n. | 结构体 | 把多个字段打包成一个自定义类型，比如 struct Order { address buyer; uint256 amount; }。字段顺序会影响存储占用的槽位。 | I grouped the order fields into a struct to keep it clean. | 我把订单的字段归到一个结构体里，让代码更整洁。
+w: modifier | /ˈmɑːdɪfaɪər/ | n. | 修饰器 | 加在函数上的复用检查，最常见的是 onlyOwner。Code review 高频评论：This function is missing an access modifier. | Add the onlyOwner modifier to the withdraw function. | 给 withdraw 函数加上 onlyOwner 修饰器。
+
+=GROUP 📜 | 智能合约 | 函数、检查和事件
+tip: view 函数从外部（前端、脚本）调用是免费的，因为不改状态、不用发交易；但在别的合约的交易里被调用时，仍然会消耗 gas。
+tip: event 是名词，emit 是动词：We emit an event. 不说 send an event 或 trigger an event（后者也有人说，但 emit 最地道）。
+fam: emit → emitted；pay → payable → payment
+w: event | /ɪˈvent/ | n. | 事件 | 合约写进交易日志的记录，前端和索引服务（The Graph 等）靠它监听变化。读取比存储便宜得多。 | The frontend listens for the Transfer event to update the balance. | 前端监听 Transfer 事件来更新余额。
+w: emit | /iˈmɪt/ | v. | 发出（事件） | 固定搭配 emit an event；Solidity 里的关键字就是 emit。过去式 emitted。 | We should emit an event every time the price changes. | 每次价格变化，我们都应该发出一个事件。
+w: payable | /ˈpeɪəbl/ | adj. | 可接收 ETH 的 | 函数或地址要接收 ETH，必须标为 payable，不然交易会 revert。日常英语里 payable 是「应付的」，比如 accounts payable。 | The function isn't payable, so the deposit reverts. | 这个函数没标 payable，所以存款会回滚。
+w: view function | /ˈvjuː ˌfʌŋkʃn/ | phr. | 只读函数 | 只读不写的函数。还有 pure function（连状态都不读）。从前端调用不花 gas。 | getBalance is a view function, so calling it from the UI is free. | getBalance 是只读函数，所以从界面调用是免费的。
+w: require statement | /rɪˈkwaɪər ˌsteɪtmənt/ | phr. | require 检查语句 | require(condition, "message")，条件不满足就 revert。现在很多团队更喜欢 custom errors，更省 gas、信息更清晰。 | Add a require statement to make sure the amount isn't zero. | 加一条 require 语句，确保金额不是 0。
+
+=DIALOGUE
+#64 第一个 Solidity PR 的代码评审 | Kevin 写了他的第一个正式合约（一个会员订阅合约），资深合约工程师 Lena 在 Zoom 上共享屏幕，和他一起过这个 PR。
+@ Lena, Kevin
+A: Okay, I {pulled up} your PR. Nice work for a first smart contract! | 好，我把你的 PR 打开了。作为第一个智能合约，写得不错！
+B: Thanks! {Go easy on me}. It's my first time writing Solidity for real. | 谢谢！手下留情啊。这是我第一次正经写 Solidity。
+A: Ha, no worries. Let's start at the top. The constructor sets the owner. Good. | 哈，放心。我们从上往下看。构造函数里设置了 owner，很好。
+B: Yeah, it only runs once, when we deploy. | 对，它只在部署的时候运行一次。
+A: Right. Now, your state variables. Why is the price a constant? | 对。然后是状态变量。价格为什么是常量？
+B: Oh, the client might want to change it later. I'll make it a normal state variable. | 哦，客户以后可能想改价格。我把它改成普通的状态变量。
+A: Yep. And you used a mapping for members. That's the right call. | 嗯。会员用了 mapping，这个选对了。
+B: Address to expiry time. Lookups are cheap that way. | 地址对应到期时间，这样查起来很便宜。
+A: Do you really need the struct, though? It only has one field. | 不过你真的需要这个结构体吗？它只有一个字段。
+B: Hmm, {good point}. I'll remove it and keep things simple. | 嗯，有道理。我把它删掉，保持简单。
+~ 函数和权限
+A: Next, subscribe(). It takes ETH, so it has to be payable. | 接下来是 subscribe()。它要收 ETH，所以必须是 payable。
+B: It is. And I added a require statement to check the amount. | 已经是了。我还加了一条 require 语句检查金额。
+A: Nice. Maybe use a custom error instead. It's cheaper and clearer. | 不错。也可以改用自定义错误，更便宜也更清楚。
+B: {Will do}. What about withdraw()? | 好的。那 withdraw() 呢？
+A: Right now, anyone can call it. You need an onlyOwner modifier on it. | 现在谁都能调用它。你得给它加个 onlyOwner 修饰器。
+B: Oh no. {Good catch}. That's a big one. | 天哪。好眼力，这个问题可大了。
+A: It happens. Also, emit an event when someone subscribes. The frontend needs it. | 常有的事。另外，有人订阅的时候要发出一个事件，前端需要它。
+B: So the UI can listen for a Subscribed event? | 这样界面就能监听 Subscribed 事件？
+A: Exactly. And isMember() should be a view function. It only reads data, so it's free to call from the UI. | 没错。还有 isMember() 应该是只读函数。它只读数据，所以从界面调用是免费的。
+~ 编译和前端对接
+B: Got it. After the fixes, I compile and send the ABI to the frontend team? | 明白。改完之后，我编译一下，把 ABI 发给前端团队？
+A: Yep. The compiler gives you the bytecode and the ABI. The EVM runs the bytecode. | 对。编译器会产出字节码和 ABI，EVM 运行的是字节码。
+B: And the frontend uses the ABI to interact with the contract. | 前端用 ABI 来和合约交互。
+A: {You got it}. Push the fixes, and I'll {take another look} this afternoon. | 完全正确。把修改推上来，我下午再看一遍。
+B: Thanks, Lena. This was super helpful. | 谢谢 Lena，这对我帮助特别大。
+* That's the right call. | 这个决定是对的 | Using a mapping here is the right call. | 这里用 mapping 是对的。
+* Do we really need ...? | 我们真的需要……吗？ | Do we really need to store the name on-chain? | 我们真的需要把名字存在链上吗？
+* Right now, anyone can ... | 现在谁都可以……（指出问题） | Right now, anyone can change the price. | 现在谁都可以改价格。
+* After the fixes, I'll ... | 改完之后我会…… | After the fixes, I'll ping you for another review. | 改完之后我再找你看一遍。
+! Code review 速记口诀：constructor runs once; state variables cost gas; a mapping can't loop; a struct groups fields; a modifier guards the door; emit an event for the UI; payable takes ETH; a view function is free; a require statement says no. Compile Solidity into bytecode, the EVM runs it, and the ABI lets you interact with the smart contract.
