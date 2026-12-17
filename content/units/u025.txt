@@ -1,0 +1,67 @@
+=UNIT 25 | 请假和个人事务
+
+=GROUP 🏠 | 远程工作与生活 | 请假：说清楚哪天不在、谁来顶
+tip: 请假不用解释太多，也不用道歉。海外团队最常见的说法：I'd like to take Friday off. / I'm taking PTO next week. 说清楚时间和谁来顶就够了。
+tip: 美式说 vacation，英式说 holiday。跟美国同事说 public holiday 时，最好顺便解释一下是什么节日，他们通常不了解中国的假期。
+fam: day off → days off → take a day off；vacation → on vacation
+w: day off | /ˌdeɪ ˈɔːf/ | phr. | 休息日；请一天假 | take a day off 请一天假；也可以直接说 take Friday off。复数 days off。 | Can I take a day off next Friday? I'm moving apartments. | 下周五我能请一天假吗？我要搬家。
+w: vacation | /veɪˈkeɪʃn/ | n. | 假期；度假 | 美式用法。be on vacation 在休假，go on vacation 去度假。英式说 holiday。 | I'll be on vacation from March 3 to March 10. | 我 3 月 3 号到 10 号休假。
+w: PTO | /ˌpiː tiː ˈoʊ/ | abbr. | 带薪休假 | paid time off 的缩写，美国公司和 HR 系统里很常见：take PTO / I'm on PTO / How many PTO days do you get? | I'm taking PTO next week, so Marco will handle the deploys. | 我下周休带薪假，部署由 Marco 负责。
+w: public holiday | /ˌpʌblɪk ˈhɑːlədeɪ/ | phr. | 法定节假日 | 美国人也说 national holiday，英国人说 bank holiday。提前告诉海外同事：It's a public holiday in China. | Next Monday is a public holiday in China, so I'll be offline. | 下周一是中国的法定假日，所以我不在线。
+w: cover for | /ˈkʌvər fɔːr/ | phr. | 替（某人）顶班 | cover for someone 替某人处理工作；问别人：Can you cover for me...? 回答：Sure, I've got you covered. | Can you cover for me on the on-call rotation this weekend? | 这周末的值班你能替我顶一下吗？
+
+=GROUP 🏠 | 远程工作与生活 | 生病和急事
+tip: 同事说自己病了，标准回复就两句：Oh no, feel better soon! Take care. 不用问具体什么病，也不要说 Drink more hot water（多喝热水），老外会觉得奇怪。
+tip: 不想说原因时，用 for personal reasons 或 a family emergency 就够了，海外同事一般不会追问，这是对隐私的尊重。
+fam: sick → sick day → sick leave → call in sick
+w: sick | /sɪk/ | adj. | 生病的 | 美式 sick = 生病；call in sick 打电话请病假。注意 I feel sick 有时专指「想吐」，泛泛说不舒服用 I'm not feeling well 最稳。 | Priya called in sick today, so the demo is moved to tomorrow. | Priya 今天请病假了，所以演示改到明天。
+w: sick leave | /ˈsɪk liːv/ | phr. | 病假 | 指病假这个制度或较长的病假：be on sick leave。只请一天常说 take a sick day。 | Tom is on sick leave until Wednesday. | Tom 休病假到周三。
+w: appointment | /əˈpɔɪntmənt/ | n. | 预约（看医生、办事） | doctor's appointment / dentist appointment。注意：和同事约会议不说 appointment，说 meeting 或 call。 | I have a dentist appointment at 4, so I'll log off a bit early. | 我四点约了牙医，所以会早点下线。
+w: emergency | /ɪˈmɜːrdʒənsi/ | n. | 紧急情况 | a family emergency 家里有急事，说这一句就够了，不用解释细节。in case of emergency 万一有紧急情况。 | Sorry, I have a family emergency. I need to log off now. | 抱歉，我家里有急事，现在得下线了。
+w: personal reasons | /ˌpɜːrsənl ˈriːznz/ | phr. | 个人原因 | 常用 for personal reasons，是不想解释时的标准说法，体面又不失礼。 | I need to take Thursday off for personal reasons. | 我周四需要请一天假，个人原因。
+w: feel better | /fiːl ˈbetər/ | phr. | 身体好些 | 同事生病时说：Feel better soon! / Hope you feel better! 自己康复了说：I'm feeling much better, thanks. | Feel better soon! Don't worry about the release. | 早日康复！发布的事别担心。
+w: take care | /teɪk ˈker/ | phr. | 保重 | 既是告别语（相当于 bye），也是对生病的人说的「好好照顾自己」。完整说法 Take care of yourself。 | Take care, and please don't check Slack today. | 保重，今天就别看 Slack 了。
+w: rest | /rest/ | n. / v. | 休息 | get some rest 好好休息，比 relax 更指身体恢复。注意 the rest of 是「剩下的」，别混淆。 | Just get some rest. We'll handle the bug. | 你好好休息吧，bug 我们来处理。
+
+=GROUP 📝 | 邮件与写作 | 自动回复和 Slack 状态
+tip: 休假前做三件事：日历标 OOO、邮箱开自动回复、Slack 状态写上回来的日期和代理人。例如 Slack 状态：OOO until Feb 15. Ping Marco for anything urgent.
+fam: out of office → OOO；be back → be back online
+w: out of office | /ˌaʊt əv ˈɔːfɪs/ | phr. | 不在办公室；休假中 | 远程团队也照样用。邮件自动回复叫 out-of-office reply（作定语时带连字符）；口语也说 out of the office。 | I'll be out of office from Monday to Wednesday. | 我周一到周三不在。
+w: OOO | /ˌoʊ oʊ ˈoʊ/ | abbr. | 不在（out of office 的缩写） | Slack 状态、日历、消息里非常常见：OOO tomorrow / OOO until Monday。读三个字母 O-O-O。 | I'm OOO tomorrow, but I'll check Slack once in the evening. | 我明天不在，不过晚上会看一次 Slack。
+w: be back | /bi ˈbæk/ | phr. | 回来 | I'll be back on Monday. / When will you be back? 简洁地道，不用说 I will come back to work。 | I'll be back on Monday, February 15. | 我 2 月 15 号周一回来。
+
+=DIALOGUE
+#25 春节请假，然后发烧了 | Kevin 想在春节请一周假，和经理 Sarah 做 1 对 1 时提出来；两周后的一个早上，他发烧了。
+@ Kevin, Sarah
+A: Hi Sarah, {do you have a sec}? I want to ask about some time off. | 嗨 Sarah，有空吗？我想问一下请假的事。
+B: Sure, {go ahead}. | 当然，你说。
+A: Chinese New Year is coming up. It's a {public holiday} in China, and the whole country basically stops. | 春节快到了。在中国是法定假日，整个国家基本都停了。
+B: Oh right! When is it this year? | 对哦！今年是哪天？
+A: Early February. I'd like to take that whole week off. So five days of {PTO}. | 二月初。我想那一整周都请假，也就是五天带薪假。
+B: No problem. Just add it to the team calendar. Are you going on {vacation}? | 没问题。加到团队日历上就行。你要去度假吗？
+A: Not really. I'm going back to my hometown to see my parents. Five hours by train! | 不算是。我回老家看爸妈。坐火车五个小时！
+B: Nice. Who can {cover for} you while you're away? | 不错。你不在的时候谁能替你顶一下？
+A: I already asked Marco. He'll handle any wallet bugs. | 我已经问过 Marco 了，钱包相关的 bug 他来处理。
+~ 设置自动回复
+B: Great. And please set an {out of office} reply on your email. | 很好。另外请在邮箱设一下自动回复。
+A: Will do. I'll also put {OOO} in my Slack status. | 好的。我也会把 Slack 状态改成 OOO。
+B: Perfect. And when will you {be back}? | 完美。那你什么时候回来？
+A: On the 15th. {Fingers crossed} the trains are on time! | 15 号。祈祷火车别晚点！
+B: Ha. Anything else? | 哈。还有别的吗？
+A: Actually, yes. I need one more {day off} next Thursday, for {personal reasons}. | 其实还有。下周四我还需要请一天假，个人原因。
+B: {No need to explain}. Just block it on your calendar. | 不用解释。在日历上标出来就行。
+~ 两周后：发烧了
+A: Morning, Sarah. {Bad news}. I woke up with a fever. I'm pretty {sick}. | 早上好 Sarah。坏消息。我早上醒来发烧了，病得挺厉害。
+B: Oh no! Please don't work today. That's what {sick leave} is for. | 天哪！今天千万别工作了。病假就是干这个用的。
+A: Thanks. I have a doctor's {appointment} at 11. | 谢谢。我 11 点约了医生。
+B: Good. Is there anything urgent {on your plate}? | 好。你手上有什么急事吗？
+A: Just a PR review for Aisha. It's not an {emergency}, but she's waiting. | 就是 Aisha 的一个 PR 要 review。不算急事，但她在等。
+B: I'll ask Tom to review it. You just get some {rest}. | 我让 Tom 来 review。你好好休息。
+A: Thank you. {I really appreciate it}. | 谢谢你，真的很感激。
+B: Of course. {Feel better} soon, and {take care}! | 应该的。早日康复，保重！
+* I'd like to take ... off. | 我想请……的假 | I'd like to take next Friday off. | 我想请下周五的假。
+* I'll be OOO from ... to ... . ... will cover for me. | 我……到……不在，……替我顶着 | I'll be OOO from Monday to Wednesday. Marco will cover for me. | 我周一到周三不在，Marco 替我顶着。
+* Can you cover for me ...? | 你能帮我顶一下……吗？ | Can you cover for me at the client call on Thursday? | 周四的客户电话你能帮我顶一下吗？
+* I'm not feeling well today, so ... | 我今天不太舒服，所以…… | I'm not feeling well today, so I'll be offline this afternoon. | 我今天不太舒服，所以下午不在线。
+* Hope you feel better soon! | 希望你早日康复！ | Oh no, hope you feel better soon! Don't worry about the sprint. | 哎呀，希望你早日康复！sprint 的事别操心。
+! 请假 Slack 消息模板，改日期就能发：Hi team, just a heads-up: I'll be OOO next week for Chinese New Year. It's a public holiday in China. Marco will cover for me. I've set an out of office reply on email, and I'll be back on Monday, Feb 15. For anything urgent, please ping Marco. Thanks!
