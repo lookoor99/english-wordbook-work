@@ -1,0 +1,66 @@
+=UNIT 33 | 和产品经理讨论需求
+
+=GROUP 💬 | 沟通与表达 | 需求从哪来：spec、功能和使用场景
+tip: 拿到需求文档先问三个问题：Who is this for?（给谁用）What problem does it solve?（解决什么问题）What does done look like?（做到什么程度算完）。这三句能让你在会上显得很专业。
+tip: PM 是 product manager 的缩写，读 P-M。注意和 project manager（项目经理，管进度和资源）区分，不确定时直接说全称。
+fam: require → requirement；specify → specification → spec；stake → stakeholder
+w: requirement | /rɪˈkwaɪərmənt/ | n. | 需求；要求 | 常用复数：the requirements、gather requirements（收集需求）、requirements doc。需求变了说 The requirements changed. 别说 the demand changed。 | The requirements changed twice this week, so I'm a bit behind. | 这周需求改了两次，所以我进度有点落后。
+w: feature | /ˈfiːtʃər/ | n. | 功能；特性 | build a feature、ship a feature、feature request（功能请求）。开玩笑时常说 It's not a bug, it's a feature. | Ticket transfer is the most requested feature this year. | 门票转让是今年呼声最高的功能。
+w: spec | /spek/ | n. | 需求规格说明；需求文档 | specification 的简称，口语几乎都说 spec。常说 read the spec、write a spec、It's not in the spec.（文档里没写） | Did you get a chance to read the spec? | 你看过需求文档了吗？
+w: use case | /ˈjuːs keɪs/ | phr. | 使用场景；用例 | 这里 use 是名词，读 /juːs/（清音 s），不是动词的 /juːz/。常说 the main use case、a common use case。 | The main use case is sending a ticket to a friend. | 主要的使用场景是把票转给朋友。
+w: stakeholder | /ˈsteɪkhoʊldər/ | n. | 利益相关方；干系人 | 指所有关心这个项目结果的人：老板、客户、合作方、其他部门。常说 key stakeholders、keep stakeholders in the loop。 | We need to show the demo to the stakeholders on Friday. | 周五我们要给相关方演示 demo。
+w: product manager | /ˈprɑːdʌkt ˌmænɪdʒər/ | phr. | 产品经理 | 简称 PM。决定做什么、为什么做；开发决定怎么做。做优先级决定时常说 That's your call.（这个你定） | Our product manager decides what goes into each release. | 每个版本做什么由我们的产品经理决定。
+
+=GROUP 🏗️ | 架构与设计 | 设计稿、流程和边界情况
+tip: 设计稿的精细程度：wireframe（线框图，灰色方块，只看布局）→ mockup（视觉稿，有颜色和真实样式）→ prototype（能点的原型）。
+tip: 开发最有价值的提问是边界情况：What happens if ...? 比如 What happens if the user has no wallet? 一句话就能看出你考虑得很周全。
+w: mockup | /ˈmɑːkʌp/ | n. | 视觉稿；设计稿 | 也写 mock-up，口语常说 mocks：Can you share the mocks? 是高保真设计图，通常在 Figma 里。 | The mockups look great, but I only see the happy path. | 设计稿很好看，但我只看到了正常流程。
+w: wireframe | /ˈwaɪərfreɪm/ | n. | 线框图 | 低保真设计，只表达布局和结构，没有颜色。常说 rough wireframes、It's just a wireframe, not the final design. | Jenny only made rough wireframes for the error states. | Jenny 只给错误状态画了粗略的线框图。
+w: user flow | /ˈjuːzər floʊ/ | phr. | 用户流程 | 用户完成一件事要经过的步骤和页面。常说 walk through the user flow（过一遍用户流程）、the checkout flow。 | Can you walk me through the user flow from the email link? | 能带我过一遍从邮件链接进来的用户流程吗？
+w: edge case | /ˈedʒ keɪs/ | phr. | 边界情况；极端情况 | 不常见但可能发生的情况。和 happy path（一切正常的主流程）相对。常说 handle edge cases、That's an edge case we missed. | What if the event already started? That's an edge case we didn't cover. | 如果活动已经开始了呢？这个边界情况我们没考虑到。
+
+=GROUP 💬 | 沟通与表达 | 砍需求：MVP、优先级和取舍
+tip: 和 PM 谈「这个做不了」时，别直接说 No。用取舍来表达：We can do X by Friday, or X and Y by next Friday. It's a trade-off. 把选择权交给对方。
+tip: must-have 和 nice-to-have 也可以当名词用：That's a nice-to-have, not a must-have. 这是砍需求最常用的一句话。
+w: MVP | /ˌem viː ˈpiː/ | abbr. | 最小可行产品 | Minimum Viable Product 的缩写，用最少的功能验证想法。独立开发者必会：Let's ship the MVP first and get feedback. | For the MVP, we only support Ethereum and Base. | MVP 阶段我们只支持以太坊和 Base。
+w: must-have | /ˈmʌst hæv/ | n. / adj. | 必须有的（功能） | 作名词：It's a must-have. 作形容词：a must-have feature。复数 must-haves。 | Wallet login is a must-have. Email login can wait. | 钱包登录是必须有的，邮箱登录可以晚点。
+w: nice-to-have | /ˈnaɪs tə hæv/ | n. / adj. | 锦上添花的（功能） | 有了更好、没有也能上线的功能。委婉砍需求：That's a nice-to-have. Let's put it in the backlog. | Dark mode is a nice-to-have for the first release. | 深色模式对首个版本来说是锦上添花。
+w: out of scope | /ˌaʊt əv ˈskoʊp/ | phr. | 不在范围内 | 写文档和谈需求都常用：This is out of scope for v1. 自由职业接单时尤其重要，用来挡掉合同外的需求。反义是 in scope。 | Multi-language support is out of scope for this release. | 多语言支持不在这个版本的范围内。
+w: trade-off | /ˈtreɪdɔːf/ | n. | 取舍；权衡 | 也写 tradeoff。常说 It's a trade-off between speed and quality. / What are the trade-offs? 面试系统设计题时也是高频词。 | It's a trade-off: we ship on time, but some users need a wallet first. | 这是个取舍：我们能按时上线，但部分用户得先有钱包。
+w: constraint | /kənˈstreɪnt/ | n. | 限制条件；约束 | time constraint（时间限制）、budget constraint（预算限制）、technical constraint。重音在后：con-STRAINT。 | The biggest constraint is time. We launch in three weeks. | 最大的限制是时间，我们三周后就上线。
+w: assumption | /əˈsʌmpʃn/ | n. | 假设；默认前提 | make an assumption。需求里没写清时，把你的假设说出来：My assumption is that ... Is that right? 这能避免返工。 | My assumption is that users can't transfer after check-in opens. Is that right? | 我的理解是检票开始后用户就不能转让了，对吗？
+
+=DIALOGUE
+#33 门票转让功能的需求讨论 | Tixly 是一家做 NFT 电子门票的创业公司，前端开发 Marco 读完需求文档后，和产品经理 Hannah 开了个短会。
+@ Hannah, Marco
+A: Hey Marco, thanks for jumping on. Did you get a chance to read the {spec}? | 嗨 Marco，谢谢你抽空上线。需求文档你看了吗？
+B: Yeah, I went through it last night. I have a few questions. | 看了，昨晚过了一遍。我有几个问题。
+A: {Fire away}. | 你问吧。
+B: So the main {feature} is ticket transfer, right? A user sends their ticket to a friend. | 主要功能是门票转让，对吧？用户把票转给朋友。
+A: Exactly. That's the core {use case}. Our biggest {stakeholder}, the event organizer, really wants it. | 对，这是核心使用场景。我们最大的合作方，就是活动主办方，非常想要这个。
+B: Got it. The {mockups} look great. But what happens if the friend doesn't have a wallet? | 明白。设计稿很好看。不过如果朋友没有钱包怎么办？
+A: {Good catch}. That's an {edge case} we haven't covered yet. | 问得好，这个边界情况我们还没考虑。
+B: And what if the event already started? Can they still transfer? | 还有，如果活动已经开始了呢？还能转吗？
+A: Hmm. My {assumption} was no transfers after check-in opens. Let me double-check with the organizer. | 嗯，我原本的理解是检票开始后就不能转了。我跟主办方再确认一下。
+~ 先做 MVP
+B: One more thing. We launch in three weeks, right? That's a pretty tight {constraint}. | 还有一件事。我们三周后上线对吧？时间挺紧的。
+A: I know. So what can we {realistically} ship? | 我知道。那我们实际能上线什么？
+B: For the {MVP}, I'd focus on the {must-haves}: transfer by wallet address and a clear confirmation step. | MVP 的话，我会专注在必须有的功能：按钱包地址转让，加一个清楚的确认步骤。
+A: What about transfer by email? Sales really wants it. | 那用邮箱转让呢？销售那边特别想要。
+B: Honestly, that's a {nice-to-have}. It needs embedded wallets, which is a whole new project. | 说实话，那个算锦上添花。它需要内嵌钱包，那是一个全新的项目了。
+A: So you think it's {out of scope} for this release? | 所以你觉得它不在这个版本的范围内？
+B: I'd say so. It's a {trade-off}. We ship on time, but some users need a wallet first. | 我觉得是。这是个取舍：我们能按时上线，但有些用户得先装个钱包。
+A: Hmm, okay. {I can live with that}. | 嗯，好吧，我能接受。
+B: Cool. You're the {product manager}, so {it's your call}. | 好。你是产品经理，你来定。
+~ 下一步
+A: Okay, my call is: email transfer goes to the backlog. | 好，我的决定是：邮箱转让放进需求池。
+B: {Sounds good}. Can we also get designs for the error states? | 好的。错误状态也能出个设计吗？
+A: Sure. Jenny made rough {wireframes} last week. I'll ask her to finish them. | 可以。Jenny 上周画了粗略的线框图，我让她做完。
+B: Great. Once the {user flow} is final, I'll break it into tickets. | 好。用户流程定下来以后，我就拆成工单。
+A: Perfect. And I'll update the {requirements} doc with everything we agreed today. | 完美。我也会把今天定下来的都更新到需求文档里。
+* What happens if ...? | 如果……会怎么样？ | What happens if the user closes the tab during payment? | 如果用户在付款时关掉了页面会怎么样？
+* My assumption is that ... Is that right? | 我的理解是……，对吗？ | My assumption is that admins can see all orders. Is that right? | 我的理解是管理员能看到所有订单，对吗？
+* For the MVP, I'd focus on ... | MVP 阶段我会专注于…… | For the MVP, I'd focus on login and payments. | MVP 阶段我会专注在登录和支付上。
+* That's a nice-to-have, not a must-have. | 那是锦上添花，不是必须的。 | Animations are a nice-to-have, not a must-have. | 动画是锦上添花，不是必须的。
+* It's a trade-off: we ..., but ... | 这是个取舍：我们能……，但…… | It's a trade-off: we save two weeks, but the first version is less flexible. | 这是个取舍：我们能省两周，但第一版没那么灵活。
+! 接需求时背这段，能帮你挡掉一半的返工：I read the spec. The main feature is clear, and I understand the use case. I have a few questions about edge cases. My assumption is that ... Is that right? Given our time constraint, for the MVP I'd focus on the must-haves. The rest is a nice-to-have, so let's call it out of scope for now. It's a trade-off, but it's your call.
