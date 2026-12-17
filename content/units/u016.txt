@@ -1,0 +1,68 @@
+=UNIT 16 | 把话说得有条理：连接词
+
+=GROUP 🔗 | 逻辑与连接 | 讲顺序和补充：首先、然后、最后、而且
+tip: 讲步骤的骨架：First of all, ... Then, ... Finally, ... 口语里 First of all 也常说成 First, 或 First off,。
+tip: 补充理由，口语里用 Plus, ... 比 Moreover / Furthermore 自然得多；后两个基本只在书面里出现。
+w: first of all | /ˌfɜːrst əv ˈɔːl/ | phr. | 首先 | 列点时开头用；别和 at first（起初，后来变了）混：At first I thought it was a cache issue. | First of all, thanks for the detailed bug report. | 首先，谢谢你写了这么详细的 bug 报告。
+w: then | /ðen/ | adv. | 然后 | 讲步骤：First ..., then ...。连两个完整句子时用 and then，或者用句号断开。 | Pull the latest main, and then run npm install again. | 拉一下最新的 main，然后重新跑一次 npm install。
+w: finally | /ˈfaɪnəli/ | adv. | 最后；终于 | 两个意思：列点时的「最后一点」；表达「终于」：It finally works!（终于跑通了）。 | It finally works! I've been debugging this all morning. | 终于跑通了！我调了一上午。
+w: also | /ˈɔːlsoʊ/ | adv. | 也；另外 | 放在动词前、be 后面：I also checked the logs. 补充一件事时用 Also, ... 开头，Slack 里非常常见。 | Also, can you add me to the GitHub repo? | 另外，能把我加到 GitHub 仓库里吗？
+w: plus | /plʌs/ | conj. | 而且；再加上 | 口语补充理由：It's cheaper. Plus, it's faster. 比 moreover 自然得多。 | Base has lower fees. Plus, most of our users are already there. | Base 的手续费更低。而且我们大部分用户已经在那边了。
+
+=GROUP 🔗 | 逻辑与连接 | 讲原因、结果和例子
+tip: 中文「因为……所以……」，英语只能二选一：Because it's slow, we cache it. 或 It's slow, so we cache it. 不要 because 和 so 连用。
+tip: which means 是口语里解释「后果」的神器：The RPC is down, which means users can't swap.
+w: because | /bɪˈkɔːz/ | conj. | 因为 | 不和 so 连用。口语里常缩成 'cause。回答 why 时可以直接用 Because ... 开头。 | I'm late because my internet went down. | 我迟到了，因为家里网断了。
+w: so | /soʊ/ | conj. | 所以 | 讲结果：..., so ...。句首的 So, ... 是开启话题或总结的口头禅：So, what are the options? | The API was down, so I used mock data for the demo. | 接口挂了，所以演示我用的是假数据。
+w: which means | /wɪtʃ ˈmiːnz/ | phr. | 这就意味着 | 接在逗号后面解释后果，开会时特别好用，不用重新组织句子。 | The audit is delayed, which means we can't launch next week. | 审计推迟了，这就意味着我们下周上不了线。
+w: for example | /fər ɪɡˈzæmpəl/ | phr. | 例如；比如 | 书面缩写 e.g.；口语里也常用 like：some wallets, like Rabby。 | Some wallets, for example Rabby, show a warning before you sign. | 有些钱包，比如 Rabby，会在你签名前弹出警告。
+w: basically | /ˈbeɪsɪkli/ | adv. | 基本上；说白了 | 解释复杂概念前的口头禅：Basically, it's ... 读 BAY-sik-lee。别每句话都用，会显得啰嗦。 | Basically, a rollup is a cheaper lane on top of Ethereum. | 说白了，rollup 就是以太坊上面一条更便宜的车道。
+
+=GROUP 🔗 | 逻辑与连接 | 讲转折和条件：但是、除非、只要、万一
+tip: 「虽然……但是……」英语也只能二选一：Although it's slow, it works. 不说 Although ..., but ...。
+tip: unless = if not，后面别再加 not：Don't merge unless CI is green.
+w: but | /bʌt/ | conj. | 但是 | 最常用的转折。不要和 although 连用。It works, but ... 是 Code Review 里最常见的句型。 | The fix works, but it's a bit hacky. | 这个修复能用，但是有点取巧。
+w: although | /ɔːlˈðoʊ/ | conj. | 虽然 | 比 but 稍正式。口语里放句尾说 though：It works, though.（不过能用）。 | Although the UI looks done, the API isn't ready yet. | 虽然界面看起来做完了，但接口还没好。
+w: on the other hand | /ɑːn ði ˈʌðər hænd/ | phr. | 另一方面 | 对比两个方案最好用。不一定要先说 on the one hand，直接用就行。 | Option A is faster to build. On the other hand, option B is easier to maintain. | 方案 A 做起来更快。另一方面，方案 B 更好维护。
+w: instead | /ɪnˈsted/ | adv. | 代替；改为 | 放句尾：Let's use Postgres instead. instead of + 名词 / -ing：instead of writing our own。 | Let's use an existing library instead of writing our own. | 用现成的库吧，别自己写了。
+w: otherwise | /ˈʌðərwaɪz/ | adv. | 否则；除此之外 | 两个意思都高频：「否则」Back up your seed phrase, otherwise you'll lose access.；「其他方面」Code Review 常写 Otherwise, LGTM. | One small nit on line 12. Otherwise, it looks good to me! | 第 12 行有个小问题，其他都没问题！
+w: unless | /ənˈles/ | conj. | 除非 | unless = if not，后面不再加否定。开会收尾常用：Unless anyone objects, let's go with A. | Don't merge unless CI is green. | 除非 CI 全绿，否则别合并。
+w: as long as | /æz ˈlɔːŋ æz/ | phr. | 只要 | 表示条件：As long as it works on mobile, I'm happy.（只要……就行），很适合表达灵活但有底线。 | I'm fine with any library, as long as it's well maintained. | 用什么库我都行，只要维护得好。
+w: in case | /ɪn ˈkeɪs/ | phr. | 以防；万一 | in case 是「预防」，不等于 if。句尾的 just in case 是「以防万一」，非常常用。 | I'll keep the old version running, just in case. | 我先让旧版本继续跑着，以防万一。
+
+=DIALOGUE
+#16 给产品经理讲清楚两个方案 | Lumen Wallet 的产品经理 Lena 要决定交易记录页怎么改。后端开发 Marco 在 Zoom 上给她讲两个技术方案。
+@ Lena, Marco
+A: Okay Marco, I read your doc, but I'm a bit lost. Can you {walk me through} it? | 好 Marco，你的文档我看了，但有点没看懂。能带我过一遍吗？
+B: Sure. First of all, the problem. The history page is slow because we read everything from the chain. | 好的。首先说问题。交易记录页很慢，因为我们所有数据都是直接从链上读的。
+A: {How slow are we talking}? | 有多慢？
+B: For example, a busy wallet takes about twelve seconds to load. | 比如说，一个交易多的钱包要加载大概十二秒。
+A: Ouch. So what are the options? | 哎哟。那有哪些方案？
+B: Two. Basically, we build our own indexer, or we use a hosted one. | 两个。说白了，要么我们自己做索引服务，要么用别人托管的。
+A: Sorry, what's an indexer? | 不好意思，索引服务是什么？
+B: It reads data from the chain and then saves it in our database, which means the page loads fast. | 它从链上读数据，然后存进我们的数据库，这样页面就能很快加载。
+~ 两个方案对比
+A: Got it. What's good about the hosted one? | 明白了。托管的有什么好处？
+B: It's fast to set up. Plus, we don't have to run any servers. | 搭起来快。而且我们不用自己维护服务器。
+A: Sounds good. Any downside? | 听着不错。有什么缺点吗？
+B: It costs money every month. On the other hand, our own indexer is cheaper {in the long run}. | 每个月都要花钱。另一方面，自己做的索引服务长期来看更便宜。
+A: So why not build our own? | 那为什么不自己做？
+B: Although it's cheaper, it takes about four weeks to build. | 虽然便宜，但要大概四周才能做出来。
+A: Four weeks? That's a lot. What if we use the hosted one now, instead of building our own? | 四周？太久了。要不我们现在先用托管的，不自己做了？
+B: That's exactly what I'd suggest. As long as our code stays flexible, we can switch later. | 我正想这么建议。只要我们的代码保持灵活，以后随时能换。
+~ 风险和决定
+A: Any risks I should know about? | 有什么风险是我需要知道的吗？
+B: One. If their service goes down, our history page goes down too. | 有一个。如果他们的服务挂了，我们的交易记录页也会挂。
+A: Hmm. Can we have a backup, just in case? | 嗯。能不能留个备用方案，以防万一？
+B: Yes. We'll {fall back to} reading from the chain. It's slow, but it works. | 可以。到时候退回到直接读链。慢是慢，但能用。
+A: Okay, {I'm convinced}. Let's go with the hosted one. | 好，你说服我了。就用托管的吧。
+B: Great. Unless anyone objects, I'll start on Monday. | 好。如果没人反对，我周一就开始做。
+A: Perfect. Also, can you add a short summary to the doc? Otherwise, the team will be as lost as I was. | 完美。另外，你能在文档里加个简短的总结吗？不然大家会跟我一样看不懂。
+B: Ha, {fair enough}. {Will do}. | 哈，有道理。我来加。
+A: Thanks, Marco. Finally, a tech decision I actually understand! | 谢谢 Marco。终于有一个我真正听懂了的技术决策！
+* First of all, ... Then, ... Finally, ... | 首先……然后……最后…… | First of all, clone the repo. Then, copy the env file. Finally, run the dev server. | 首先克隆仓库，然后复制 env 文件，最后启动开发服务器。
+* ..., which means ... | ……，这就意味着…… | The RPC is rate-limited, which means some users will see errors. | RPC 被限流了，这就意味着有些用户会看到报错。
+* Although ..., ... | 虽然……，（但）…… | Although the fix is small, it touches the payment flow. | 虽然修复很小，但它碰到了支付流程。
+* As long as ..., ... | 只要……，就…… | As long as the tests pass, you can merge it. | 只要测试通过，你就可以合并。
+* ..., just in case. | ……，以防万一 | I'll back up the database first, just in case. | 我先备份一下数据库，以防万一。
+! 讲方案的万能骨架：First of all, the problem is ... because ... Basically, we have two options. Option A is fast. Plus, it's cheap. On the other hand, option B is more flexible. So I suggest A, as long as ... Otherwise, ...
