@@ -1,0 +1,66 @@
+=UNIT 53 | 技术债和重构
+
+=GROUP 🏗️ | 架构与设计 | 技术债从哪来
+tip: 技术债（technical debt）是个比喻：为了赶进度欠下的「债」，以后要连本带利还。和产品经理沟通时，这个比喻特别好用：We're paying interest on this debt every sprint.
+tip: 吐槽烂代码的常用词：legacy code（历史遗留代码）、spaghetti code（一团乱麻）、dead code（没人调用的死代码）、code smell（坏味道）。语气上 spaghetti code 最口语。
+fam: debt → technical debt / tech debt；maintain → maintenance → maintainer
+w: technical debt | /ˌteknɪkl ˈdet/ | phr. | 技术债 | debt 里的 b 不发音，读 /det/。口语多说 tech debt。搭配：take on tech debt（欠债）、pay down / pay off tech debt（还债）。 | We took on a lot of technical debt to hit the launch date. | 为了赶上线日期，我们欠了很多技术债。
+w: legacy code | /ˈleɡəsi koʊd/ | phr. | 遗留代码；老代码 | 指老旧、没人敢动、往往没测试的代码。legacy system 老系统。语气中性偏吐槽。 | Nobody wants to touch the legacy code in the billing service. | 计费服务里的老代码，谁都不想碰。
+w: code smell | /ˈkoʊd smel/ | phr. | 代码坏味道 | 指「不一定是 bug，但暗示设计有问题」的写法，比如超长函数、到处复制粘贴。Code Review 里常说：This feels like a code smell. | A function with eight arguments is usually a code smell. | 一个函数有八个参数，通常说明代码有坏味道。
+w: dead code | /ˌded ˈkoʊd/ | phr. | 死代码；无用代码 | 指永远不会被执行或没人调用的代码。常说 remove / delete dead code。 | I removed about 2,000 lines of dead code from the old dashboard. | 我从旧的仪表盘里删掉了大约两千行死代码。
+w: spaghetti code | /spəˈɡeti koʊd/ | phr. | 意大利面条式代码（一团乱麻） | 形容逻辑缠在一起、跳来跳去、改一处坏三处的代码。很口语，吐槽时用，正式文档里少用。 | This file is pure spaghetti code. Every function calls every other function. | 这个文件就是一团乱麻，每个函数都在互相调用。
+w: maintenance | /ˈmeɪntənəns/ | n. | 维护 | 注意拼写和读音：main-te-nance，不是 maintainance。常说 maintenance cost、hard to maintain、in maintenance mode（只修 bug 不加功能）。 | We spend almost a third of every sprint on maintenance. | 我们每个 Sprint 差不多三分之一的时间都花在维护上。
+
+=GROUP 🙂 | 情绪与评价 | 临时方案还是长久之计
+tip: 承认自己写了个临时方案，母语者常这样说：It's a bit hacky, but it works for now. 坦白比掩饰更让人信任。
+tip: band-aid（创可贴）比喻治标不治本的修复；反义的说法是 a proper fix / a permanent fix / fix the root cause。
+w: hacky | /ˈhæki/ | adj. | 取巧的；凑合的 | 形容不优雅、绕路的写法，语气轻松，常带点自嘲：a hacky workaround。注意和 hacker（黑客）的感情色彩不同。 | It's a bit hacky, but it unblocks the release. | 这个写法有点取巧，但能让这次发布不卡住。
+w: quick and dirty | /ˌkwɪk ən ˈdɜːrti/ | phr. | 快速粗糙的 | 形容「先快速搞定，不讲究质量」。可以放名词前：a quick and dirty script。语序固定，不说 dirty and quick。 | I wrote a quick and dirty script to clean up the test data. | 我写了一个快速粗糙的脚本来清理测试数据。
+w: band-aid | /ˈbændeɪd/ | n. | 临时补救；治标不治本的办法 | 原意是创可贴（品牌名）。常说 a band-aid fix、put a band-aid on it。 | Restarting the server every night is just a band-aid. | 每晚重启服务器只是治标不治本。
+w: temporary | /ˈtempəreri/ | adj. | 临时的 | 美式读音 TEM-po-rer-y，四个音节。常说 a temporary fix / workaround。代码里常见 TODO: temporary, remove after v2。 | This is a temporary fix until the API team ships the new endpoint. | 这是个临时方案，等 API 组上线新接口就换掉。
+w: permanent | /ˈpɜːrmənənt/ | adj. | 永久的；长期的 | 和 temporary 成对：a permanent fix。小心一句老话：Nothing is more permanent than a temporary fix.（没有什么比临时方案更长久） | We need a permanent fix before the next audit. | 下次审计之前，我们需要一个彻底的修复。
+
+=GROUP 🧑‍💻 | 编码与工具 | 怎么还债：清理、废弃、逐步重构
+tip: 说服团队还技术债，最稳的套路是：先摘 low-hanging fruit（容易的、收益大的），再做 incremental refactoring（一点点重构），避免 big rewrite（推倒重写）。
+tip: deprecate（标记为废弃）和 depreciate（贬值）长得很像，别写错。deprecate 之后通常还会保留一段时间，再 remove。
+w: clean up | /ˌkliːn ˈʌp/ | phr. | 清理；整理（代码） | 动词两个词 clean up；名词写一个词 cleanup：a quick cleanup PR。宾语可以放中间：clean it up。 | I'll clean up the old feature flags after the release. | 发布之后我来清理那些旧的功能开关。
+w: rewrite | /ˌriːˈraɪt/ | v. / n. | 重写 | 动词重音在后 re-WRITE，名词重音在前 RE-write。过去式 rewrote，过去分词 rewritten。a full rewrite 推倒重写。 | We rewrote the whole checkout in TypeScript last year. | 我们去年用 TypeScript 把整个结账流程重写了一遍。
+w: deprecate | /ˈdeprəkeɪt/ | v. | 弃用；标记为废弃 | 指「还能用，但不建议用，以后会删」。常见：This endpoint is deprecated. / deprecated in v3, removed in v4。 | We're going to deprecate the v1 API at the end of the year. | 我们会在年底弃用 v1 版本的 API。
+w: incremental | /ˌɪŋkrəˈmentl/ | adj. | 逐步的；渐进的 | incremental changes / an incremental approach。和 big bang（一次性大改）相对。副词 incrementally。 | Let's take an incremental approach and move one endpoint at a time. | 我们一步一步来，一次迁一个接口。
+w: low-hanging fruit | /ˌloʊ hæŋɪŋ ˈfruːt/ | phr. | 容易摘的果子；容易做又见效的事 | 职场高频比喻。fruit 一般不加 s。常说 Let's start with the low-hanging fruit. | Deleting the unused packages is low-hanging fruit. It takes ten minutes. | 删掉没用的依赖包是最容易见效的事，十分钟就搞定。
+
+=DIALOGUE
+#53 重写还是慢慢改？ | 开发 Tom 被支付服务的老代码折磨了两天，他找工程经理 Lena 聊，想推倒重写。Lena 有不同的想法。
+@ Tom, Lena
+A: Lena, {can I be honest}? The payments service is a nightmare. | Lena，我能说实话吗？支付服务简直是噩梦。
+B: Ha. {Tell me how you really feel}. | 哈，别憋着，说说你的真实感受。
+A: It's legacy code from 2019. One file, three thousand lines. Pure spaghetti code. | 那是 2019 年的老代码，一个文件三千行，纯纯的一团乱麻。
+B: Yeah, I know. We have a lot of technical debt there. | 是啊，我知道。那里欠了很多技术债。
+A: Yesterday's bug took me two days. The actual change was one line. | 昨天那个 bug 花了我两天，实际改动只有一行。
+B: Ouch. So how did you fix it? | 惨。那你最后怎么修的？
+A: {To be fair}, it's a bit hacky. I wrapped the call in a try-catch and retried three times. | 说句公道话，有点取巧。我把调用包在 try-catch 里，重试三次。
+B: So it's a band-aid. | 所以是治标不治本。
+A: Totally. It's quick and dirty, but it {stops the bleeding} for now. | 完全是。又快又糙，但至少先止血了。
+B: Okay. As long as we both agree it's temporary. | 行，只要我们都同意这是临时的。
+~ 推倒重写，还是一点点改？
+A: Honestly, I think we should rewrite the whole thing in TypeScript. | 说真的，我觉得应该用 TypeScript 把整个服务重写。
+B: Hmm. {I've seen that movie before}. Big rewrites take six months and ship nothing. | 嗯……这种剧情我见过。大重写一搞就是半年，啥也上不了线。
+A: Fair point. So what do you suggest? | 有道理。那你有什么建议？
+B: Let's go incremental. Move one endpoint at a time to a new service. | 我们一点点来，一次把一个接口挪到新服务里。
+A: And once an endpoint is moved, we deprecate the old one? | 每挪完一个接口，就把旧的标记为废弃？
+B: Exactly. Add a warning log, wait two releases, then delete it. | 对。加一条警告日志，等两个版本，然后删掉。
+A: There's also a lot of dead code. Whole functions nobody calls. | 里面还有很多死代码，整个函数都没人调用。
+B: That's low-hanging fruit. Delete it this sprint. | 这个最容易见效，这个 Sprint 就删掉。
+~ 怎么说服产品经理
+A: But how do we sell this to product? They only care about features. | 可是我们怎么说服产品那边？他们只关心功能。
+B: Show them the numbers. How much time goes into maintenance every sprint? | 拿数据给他们看。每个 Sprint 有多少时间花在维护上？
+A: Around thirty percent, I'd say. | 我估计三成左右。
+B: That's our pitch. Every time we clean up one part, new features get faster. | 这就是我们的说辞。每清理好一块，新功能就能做得更快。
+A: Should I list the worst code smells too? Long functions, magic numbers, copy-paste everywhere. | 要不要把最严重的代码坏味道也列出来？超长函数、魔法数字、到处复制粘贴。
+B: Yes, but keep it short. And replace your retry hack with a permanent fix by the end of the month. | 要，但要简短。还有，月底前把你那个重试的临时方案换成彻底的修复。
+A: {Deal}. I'll put it all in a doc today. | 成交。我今天就整理成文档。
+* It's a bit hacky, but it works for now. | 有点取巧，但目前能用 | It's a bit hacky, but it works for now. I'll clean it up next sprint. | 有点取巧，但目前能用。下个 Sprint 我再整理。
+* This is a temporary fix until ... | 这是个临时方案，等……之后再换掉 | This is a temporary fix until we upgrade the library. | 这是个临时方案，等我们升级这个库之后再换掉。
+* Let's start with the low-hanging fruit, like ... | 先从最容易见效的事做起，比如…… | Let's start with the low-hanging fruit, like removing unused dependencies. | 先从最容易见效的做起，比如删掉没用的依赖。
+* Instead of a full rewrite, let's ... | 与其推倒重写，不如…… | Instead of a full rewrite, let's add tests and refactor one module at a time. | 与其推倒重写，不如先补测试，再一次重构一个模块。
+! 跟经理或产品经理申请时间还技术债，可以这样说：We have a lot of technical debt in the payments service. It's mostly legacy code and spaghetti code, and we spend 30% of every sprint on maintenance. I don't want a big rewrite. I suggest an incremental plan: first the low-hanging fruit, like deleting dead code. Then we clean up one module at a time and deprecate the old endpoints. No more band-aid fixes. Let's make it permanent.
