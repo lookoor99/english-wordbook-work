@@ -1,0 +1,72 @@
+=UNIT 70 | 合约安全和审计
+
+=GROUP 🔐 | 安全 | 审计流程：报告、问题和赏金
+tip: 审计报告里的问题按严重程度分级：critical、high、medium、low、informational（或 gas）。开会时常说 We have one critical and two highs，high 在这里当名词用，复数 highs。
+tip: 审计不等于安全保证。业内常说 An audit is not a guarantee. 上线前审计，上线后 bug bounty，两者都要。
+fam: audit → auditor → audited；find → finding；verify → verification
+w: audit | /ˈɔːdɪt/ | n. / v. | 审计 | 名词：get an audit、an audit report；动词：audit the contracts。形容词 audited：The code is audited by two firms. | We can't launch until the audit is done. | 审计没做完我们不能上线。
+w: auditor | /ˈɔːdɪtər/ | n. | 审计师；审计方 | 指个人或审计公司都行。和审计方沟通常说 The auditors flagged this as high。 | The auditor flagged two issues in the vault contract. | 审计师在金库合约里标出了两个问题。
+w: finding | /ˈfaɪndɪŋ/ | n. | （审计中发现的）问题 | 审计报告里的每一条问题叫 a finding。常说 address a finding（处理一个问题）、a critical finding、acknowledge a finding（确认但不修）。 | We fixed every high finding before launch. | 上线前我们修完了所有高危问题。
+w: bug bounty | /ˈbʌɡ ˌbaʊnti/ | phr. | 漏洞赏金 | 悬赏白帽黑客找漏洞，Web3 里常用 Immunefi 平台，最高奖金常按可能损失的 10% 设定。常说 launch a bug bounty、a bug bounty program。 | We're launching a bug bounty with a top reward of $250k. | 我们要上线一个漏洞赏金计划，最高奖励 25 万美元。
+w: formal verification | /ˌfɔːrml ˌverɪfɪˈkeɪʃn/ | phr. | 形式化验证 | 用数学方法证明代码在所有情况下都满足某些规则，比测试更彻底，但贵而慢。常用工具如 Certora、Halmos。 | We used formal verification on the core math, not the whole codebase. | 我们只对核心数学逻辑做了形式化验证，没有覆盖整个代码库。
+
+=GROUP 🔐 | 安全 | 常见攻击方式
+tip: 攻击类的词常这样连用：The attacker exploited a reentrancy bug and drained the pool with a flash loan. 记住这个句子，读事故报告（post-mortem）时会反复见到。
+tip: Solidity 0.8 起默认检查整数溢出，溢出会直接 revert。但 unchecked 代码块、内联汇编和老版本合约里仍然可能出问题。
+fam: exploit → exploiter；run → front-run → front-running；drain → drained
+w: exploit | /ɪkˈsplɔɪt/ | n. / v. | 漏洞利用；攻击 | 名词重音在前 EX-ploit（an exploit 一次攻击事件），动词重音在后 ex-PLOIT。新闻常说 The protocol was exploited for $20M。 | The exploit happened at 3 a.m., and the team paused the contract in ten minutes. | 攻击发生在凌晨 3 点，团队十分钟内就暂停了合约。
+w: reentrancy | /riˈentrənsi/ | n. | 重入 | 外部调用把执行权交给对方，对方在状态更新前「回调」进来再执行一次。防法：先改状态再转账（checks-effects-interactions），或加 ReentrancyGuard。 | This is a classic reentrancy bug. You send ETH before you update the balance. | 这是典型的重入漏洞，你在更新余额之前就转了 ETH。
+w: integer overflow | /ˌɪntɪdʒər ˈoʊvərfloʊ/ | phr. | 整数溢出 | 数字超过类型上限后「绕回」变小。Solidity 0.8 之后默认会检查；用 unchecked 省 gas 时要证明它不会溢出。 | Solidity 0.8 checks for integer overflow by default. | Solidity 0.8 默认就会检查整数溢出。
+w: access control | /ˈækses kənˌtroʊl/ | phr. | 访问控制；权限控制 | 谁能调用哪个函数。很多大额损失都来自缺少或写错的访问控制。常用 OpenZeppelin 的 Ownable 或 AccessControl。 | The bug was missing access control on the mint function. | 问题出在 mint 函数缺少权限控制。
+w: front-running | /ˌfrʌnt ˈrʌnɪŋ/ | n. | 抢跑；抢先交易 | 有人在 mempool 里看到你的交易，出更高的费用抢在你前面执行。动词 front-run。常见形式是 sandwich attack（夹子）。 | Add a minimum amount out to protect users from front-running. | 加一个最小输出数量，保护用户不被抢跑。
+w: MEV | /ˌem iː ˈviː/ | abbr. | 最大可提取价值 | Maximal Extractable Value，通过调整交易顺序能赚到的利润，套利、清算、夹子都算。专门干这个的叫 MEV bots。可以用 Flashbots Protect 之类的私有 RPC 减少影响。 | MEV bots sandwiched our users' swaps all week. | MEV 机器人整整一周都在夹我们用户的兑换交易。
+w: flash loan | /ˈflæʃ loʊn/ | phr. | 闪电贷 | 无需抵押、但必须在同一笔交易里还清的贷款。本身是正常工具，但常被用来放大攻击，比如操纵价格。 | The attacker used a flash loan to push the price on a small pool. | 攻击者用闪电贷在一个小池子里拉高了价格。
+w: attack vector | /əˈtæk ˌvektər/ | phr. | 攻击途径；攻击面 | 攻击者可能利用的路径。审计和威胁建模时常问 What are the possible attack vectors here? | Using a single DEX pool as a price source is a known attack vector. | 用单个 DEX 池子当价格来源是已知的攻击途径。
+w: drain | /dreɪn/ | v. | 掏空；（资金）被盗光 | drain a pool / a wallet / a contract，事故报告里非常常见。也说 a wallet drainer（钓鱼盗币程序）。 | The attacker drained $4 million from the pool. | 攻击者从池子里掏走了 400 万美元。
+
+=GROUP 🔐 | 安全 | 防护措施和危险信号
+tip: 投资人和用户看项目安不安全，常看三点：Is it audited? Are the admin keys in a multisig? Is there a timelock? 这三条都有，就不太像跑路项目。
+tip: rug pull 也可以只说 rug，动词用 get rugged（被跑路了）。这是社区口语，正式文档里写 rug pull。
+w: multisig | /ˈmʌltisɪɡ/ | n. | 多签钱包 | multi-signature wallet，需要多个人签名才能执行，比如 3-of-5（五人中三人签）。最常用的是 Safe。 | All admin functions are behind a 3-of-5 multisig. | 所有管理员功能都需要 5 个人里 3 个人签名的多签才能执行。
+w: timelock | /ˈtaɪmlɑːk/ | n. | 时间锁 | 管理操作要等一段时间（比如 48 小时）才生效，给用户留出反应和退出的时间。常说 put upgrades behind a timelock。 | Every upgrade goes through a 48-hour timelock. | 每次升级都要经过 48 小时的时间锁。
+w: rug pull | /ˈrʌɡ pʊl/ | phr. | 跑路；卷款跑路 | 项目方突然撤走资金或砸盘消失。字面意思是「把地毯从你脚下抽走」。 | No timelock and an anonymous team? It looks like a rug pull waiting to happen. | 没有时间锁，团队还是匿名的？看起来就是迟早要跑路的项目。
+
+=DIALOGUE
+#70 审计报告电话会 | 审计公司的 Rachel 刚交了初版审计报告。协议负责人 Hiro 和她开会，逐条过一遍发现的问题，商量修复方案和上线前还要做什么。
+@ Hiro, Rachel
+A: Hi Rachel. Thanks for the report. {I'll admit}, the first page made me a bit nervous. | 嗨 Rachel，谢谢你的报告。说实话，第一页看得我有点紧张。
+B: Ha, that's normal. Overall, the code is solid. We have one critical finding, two highs, and a few lows. | 哈，很正常。总体来说代码质量不错。有一个严重问题、两个高危，还有几个低危。
+A: Okay, {let's start with the bad news}. | 好，先说坏消息吧。
+B: The critical one is reentrancy in withdraw(). You send ETH before you update the balance. | 严重的那个是 withdraw() 里的重入。你在更新余额之前就转了 ETH。
+A: So an attacker could call back in and withdraw again? | 所以攻击者可以回调进来再提一次？
+B: Exactly. They could drain the whole vault in one transaction. | 没错。他们能在一笔交易里把整个金库掏空。
+A: {Yikes}. How do we fix it? | 天哪。怎么修？
+B: Update the balance first, then send. And add a reentrancy guard to be safe. | 先更新余额，再转账。为了保险，再加一个重入锁。
+~ 两个高危问题
+A: Got it. What are the highs? | 明白。那两个高危呢？
+B: First, access control. Anyone can call setFeeRecipient(). There's no owner check. | 第一个是权限控制。谁都能调用 setFeeRecipient()，没有 owner 检查。
+A: Ugh, {that's on me}. I removed it while testing and forgot to put it back. | 唉，这怪我。我测试的时候删掉了，忘了加回去。
+B: It happens. The second is your price source. You read the price from a single DEX pool. | 常有的事。第二个是你的价格来源，你从单个 DEX 池子读价格。
+A: And someone could move that price with a flash loan? | 有人可以用闪电贷操纵那个价格？
+B: Right. Borrow millions, push the price, exploit the contract, repay. All in one block. It's a classic attack vector. | 对。借几百万、拉价格、攻击合约、还钱，全在一个区块里完成。这是典型的攻击途径。
+A: So we switch to Chainlink? | 那我们换成 Chainlink？
+B: Yes, or a time-weighted price. We also flagged front-running on the swap function. | 对，或者用时间加权价格。我们还标出了 swap 函数的抢跑问题。
+A: Because of MEV bots? | 是因为 MEV 机器人吗？
+B: Yep. They watch the mempool and jump in front of users. Add a deadline and a minimum amount out. | 对。它们盯着交易池，插到用户前面。加一个截止时间和最小输出数量就行。
+A: And the integer overflow note? It's about an unchecked block, right? | 那个整数溢出的备注呢？是关于一个 unchecked 代码块的吧？
+B: Yeah, that's a low. Solidity 0.8 checks by default, but unchecked skips it. Just add a comment explaining why it's safe. | 对，那是个低危。Solidity 0.8 默认会检查，但 unchecked 会跳过。加个注释说明为什么安全就行。
+~ 上线前的最后防线
+A: Anything else before mainnet? | 上主网之前还有别的吗？
+B: Put the admin keys in a multisig. Three of five signers is pretty standard. | 把管理员密钥放进多签钱包。五个签名人里要三个，这是很常见的配置。
+A: We planned to. And a timelock? | 我们本来就打算这么做。时间锁呢？
+B: Definitely. Give users 48 hours to see any upgrade coming. Otherwise, people will {worry about} a rug pull. | 一定要。给用户 48 小时看到即将到来的升级。不然大家会担心你们跑路。
+A: Fair. Should we also pay for formal verification? | 有道理。我们还要花钱做形式化验证吗？
+B: For the vault math, yes. And launch a bug bounty after the fixes. {Audits don't catch everything}. | 金库的数学逻辑值得做。修完之后再上一个漏洞赏金计划。审计没法发现所有问题。
+A: Makes sense. Honestly, you're the most helpful auditor we've worked with. | 有道理。说真的，你是我们合作过的最给力的审计师。
+B: Ha, thanks! Send me the commit hashes when you're done, and we'll {do a fix review}. | 哈，谢谢！改完把 commit 哈希发我，我们做一次修复复查。
+* Let's start with the bad news. | 先说坏消息吧 | Okay, let's start with the bad news. The launch will slip a week. | 好，先说坏消息：上线要推迟一周。
+* That's on me. | 这是我的锅 | The broken build? That's on me. I'll fix it now. | 构建挂了？是我的锅，我马上修。
+* ... to be safe. | 为了保险起见…… | Let's add a pause function to be safe. | 为了保险起见，我们加个暂停功能吧。
+* Otherwise, people will ... | 不然大家会…… | Add a timelock. Otherwise, people will think you can change the rules overnight. | 加个时间锁，不然大家会觉得你们一夜之间就能改规则。
+* Send me ... when you're done. | 你弄完把……发我 | Send me the PR link when you're done. | 你弄完把 PR 链接发我。
+! 审计电话会上可以直接用的总结发言：Thanks for the audit. We'll address every finding. The critical one is reentrancy, and the highs are access control and a flash loan attack vector. Front-running and MEV are covered with a deadline and a minimum amount out. Integer overflow is low. Before mainnet: a multisig, a 48-hour timelock, formal verification on the vault math, and a bug bounty. We don't want anyone to drain the pool or call it a rug pull. Can the auditor do a fix review next week? Good security means no exploit.
