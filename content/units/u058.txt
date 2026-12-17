@@ -1,0 +1,66 @@
+=UNIT 58 | 一对一和职业发展
+
+=GROUP 💼 | 求职与面试 | 一对一和绩效评估
+tip: 海外团队几乎都有每周或每两周一次的 one-on-one（写作 1:1）。这是你的时间，不是经理的：提前准备两三个话题，比如卡点、反馈、职业规划。
+tip: 绩效评估里很少直接说 weakness，更常用委婉的说法：area for improvement / growth area。听到 Your growth area is... 就是在说你的短板。
+fam: perform → performance → performance review；expect → expectation
+w: one-on-one | /ˌwʌn ɑːn ˈwʌn/ | n. | 一对一会议 | 写作 1:1，读 one-on-one。常说 have a one-on-one with my manager、our weekly one-on-one。 | Let's talk about it in our one-on-one on Thursday. | 这个我们周四一对一的时候再聊。
+w: manager | /ˈmænɪdʒər/ | n. | 经理；直属上级 | 重音在前：MAN-a-ger。直属上级常说 my manager 或 my direct manager；engineering manager 简称 EM。 | My manager is in Berlin, so we meet at 4 p.m. my time. | 我的经理在柏林，所以我们在我这边下午 4 点开会。
+w: performance review | /pərˈfɔːrməns rɪˌvjuː/ | phr. | 绩效评估 | 常说 my performance review is next month；半年或一年一次。口语也说 perf review。自评叫 self-review。 | My performance review is next month, so I'm writing my self-review now. | 我下个月绩效评估，所以现在在写自评。
+w: strength | /streŋθ/ | n. | 优势；长处 | 结尾 -ngth 发音要到位，别读成 strenth。常说 What are my strengths? / play to your strengths（发挥长处）。 | One of your strengths is that you write really clean, readable code. | 你的长处之一是代码写得特别干净、易读。
+w: weakness | /ˈwiːknəs/ | n. | 弱点；短板 | 面试经典题：What's your biggest weakness? 回答时要说一个真实的弱点，再加上你正在怎么改进。 | My biggest weakness is speaking up in meetings, so I'm practicing every week. | 我最大的短板是开会时不敢发言，所以我每周都在练。
+w: expectation | /ˌekspekˈteɪʃn/ | n. | 期望；预期 | 常说 set clear expectations、meet expectations（达到预期）、exceed expectations（超出预期）。绩效评级里经常出现这几个词。 | Can we set clear expectations for what "senior" means on this team? | 我们能把这个团队里「高级」的标准说清楚吗？
+
+=GROUP 💼 | 求职与面试 | 升职、加薪和职业路线
+tip: 海外科技公司一般有两条路：management track（走管理）和 IC track（individual contributor，走技术专家路线）。不想带人也能一路升到 Staff / Principal Engineer。
+tip: 要求加薪别绕弯子：Can we talk about my compensation? / I'd like to discuss a raise. 先讲你做到了什么，再提要求。
+w: career growth | /kəˈrɪr ɡroʊθ/ | phr. | 职业发展；职业成长 | career 重音在后：ca-REER，别读成 Korea。面试时也常问：What does career growth look like here? | I want to talk about my career growth for the next year. | 我想聊聊我明年的职业发展。
+w: promotion | /prəˈmoʊʃn/ | n. | 升职；晋升 | get a promotion / get promoted to senior。注意说 promoted to + 职位。 | She got a promotion to senior engineer after only eighteen months. | 她才十八个月就升到了高级工程师。
+w: raise | /reɪz/ | n. | 加薪 | 美式说 a raise，英式说 a pay rise。ask for a raise / get a raise。 | I'd like to discuss a raise, since my role has grown a lot this year. | 我想谈谈加薪的事，因为今年我的职责扩大了很多。
+w: senior | /ˈsiːniər/ | adj. | 高级的；资深的 | senior engineer / senior developer。也可以当名词说级别：She's a senior now. 反义 junior。 | To become a senior engineer, you need to lead projects, not just finish tickets. | 要当上高级工程师，你得能带项目，而不只是完成任务单。
+w: tech lead | /ˈtek liːd/ | phr. | 技术负责人 | 负责一个团队的技术方向和代码质量，通常还写代码，不一定管人。缩写 TL。 | As tech lead, she reviews every design doc before we start building. | 作为技术负责人，她会在开工前评审每一份设计文档。
+w: individual contributor | /ˌɪndɪˌvɪdʒuəl kənˈtrɪbjətər/ | phr. | 个人贡献者（不带人的技术岗） | 简称 IC，读 I-C。I want to stay an IC. 表示「我想继续做技术，不想转管理」。 | I want to grow as an individual contributor. I'm not ready to manage people. | 我想走技术专家路线，还没准备好带人。
+
+=GROUP 💼 | 求职与面试 | 主动成长：多担当、带新人
+tip: 经理最爱听到的三种表现：take initiative（主动做事）、step up（关键时刻站出来）、mentor others（带人）。这三个词也是写自评时的好词。
+w: mentor | /ˈmentɔːr/ | n. / v. | 导师；指导 | 名词：She's my mentor. 动词：mentor a junior developer。被指导的人叫 mentee。 | Can you mentor our new junior dev for the next three months? | 接下来三个月，你能带一下我们新来的初级开发吗？
+w: skill set | /ˈskɪl set/ | phr. | 技能组合；一套能力 | 也写作 skillset。常说 broaden my skill set（拓宽技能面）、a rare skill set。 | Learning Solidity really expanded my skill set. | 学 Solidity 真的拓宽了我的技能面。
+w: step up | /ˌstep ˈʌp/ | phr. | 站出来；承担更多 | 关键时刻主动承担：step up and lead the project。经理常用来鼓励人：I'd love to see you step up in meetings. | When Marco was out, Kevin really stepped up and led the release. | Marco 不在的时候，Kevin 真的站了出来，主导了这次发布。
+w: take initiative | /ˌteɪk ɪˈnɪʃətɪv/ | phr. | 主动做事 | 也说 take the initiative to do something。绩效评语常见：He always takes initiative. 注意 initiative 的读音：i-NI-sha-tive。 | You don't need permission to fix the docs. Just take initiative. | 改文档不需要谁批准，主动去做就行。
+
+=DIALOGUE
+#58 关于升职和加薪的一对一 | Kevin 加入团队已经半年。今天和经理 Sarah 的一对一，他准备好好聊聊自己的职业发展，还鼓起勇气提了加薪。
+@ Sarah, Kevin
+A: Hey Kevin! {How's it going}? Anything on your mind for our one-on-one today? | 嘿 Kevin！最近怎么样？今天一对一想聊点什么？
+B: Hi Sarah. Actually, yes. I'd like to talk about my career growth. | 嗨 Sarah。其实有，我想聊聊我的职业发展。
+A: {Love that}. {Go for it}. | 太好了，你说。
+B: I've been here six months now. What do I need to do to get to the next level? | 我来了半年了。我要怎么做才能升到下一级？
+A: Good question. And your performance review is next month, so {perfect timing}. | 好问题。而且你下个月就要绩效评估了，时机正好。
+B: Great. So, what do you see as my strengths? | 好。那你觉得我的长处是什么？
+A: Your frontend work is excellent. The wallet flow had zero bugs after launch. And you always take initiative. | 你的前端做得非常好，钱包流程上线后零 bug。而且你总是主动做事。
+B: Thanks. And my weaknesses? Please be honest. | 谢谢。那我的短板呢？请直说。
+A: Honestly? Meetings. You often stay quiet, even when you have the best idea in the room. | 说实话？开会。你经常不说话，哪怕你的想法是全场最好的。
+B: Yeah, that's fair. My English is the main reason. | 是，这么说很公平。主要是因为我的英语。
+~ 晋升路线
+A: It's getting better fast, though. So, do you want to be a manager one day, or stay technical? | 不过你的英语进步很快。那你以后想做管理，还是继续做技术？
+B: Technical, for sure. I want to become a senior engineer, and maybe a tech lead later. | 肯定是技术。我想先当高级工程师，以后也许做技术负责人。
+A: Makes sense. Here, you can grow as an individual contributor without managing people. | 有道理。在我们这里，你不用带人也能走技术专家路线往上走。
+B: So what does a promotion to senior need, exactly? | 那升高级具体需要什么？
+A: Mainly scope. Lead one project end to end, and help others grow their skill set. | 主要是职责范围。独立带一个项目从头到尾，并且帮别人提升能力。
+B: Like, mentor the new junior dev? | 比如带一带新来的初级开发？
+A: Exactly. Dmitri {could really use} some help with Solidity testing. | 对。Dmitri 在 Solidity 测试方面正需要人帮。
+B: Happy to. And I'll step up in meetings. At least one comment per call. | 乐意。我开会时也会更主动，每次至少发言一次。
+~ 谈加薪
+A: Perfect. Anything else on your list? | 很好。你清单上还有别的吗？
+B: One more thing. {It's a bit awkward}, but can we talk about a raise? | 还有一件事。有点不好意思，不过我们能聊聊加薪吗？
+A: Not awkward at all. That's what these meetings are for. | 一点都不尴尬，一对一本来就是聊这些的。
+B: Okay. I'm doing more than my original role now, so I think it's fair to ask. | 好。我现在做的已经超出原来的职责了，所以我觉得提一下是合理的。
+A: Agreed. I'll write down clear expectations for senior, and we'll review them in your performance review. | 同意。我会把升高级的标准写清楚，绩效评估时我们一起对照。
+B: That sounds fair. Thanks, Sarah. This was really helpful. | 很公平。谢谢 Sarah，这次聊得很有帮助。
+A: Anytime. {Keep it up}. | 随时找我。继续加油。
+* I'd like to talk about ... | 我想聊聊…… | I'd like to talk about my goals for next quarter. | 我想聊聊我下个季度的目标。
+* What do I need to do to ...? | 我需要怎么做才能……？ | What do I need to do to lead a project on my own? | 我需要怎么做才能独立带一个项目？
+* I want to grow as ... | 我想往……方向发展 | I want to grow as a backend engineer, especially in system design. | 我想往后端工程师方向发展，尤其是系统设计。
+* I'm doing more than ..., so I think it's fair to ... | 我现在做的超出了……，所以我觉得……是合理的 | I'm doing more than my job description, so I think it's fair to ask for a raise. | 我现在做的超出了岗位职责，所以我觉得提加薪是合理的。
+* Can we set clear expectations for ...? | 我们能把……的标准说清楚吗？ | Can we set clear expectations for this project? | 我们能把这个项目的预期说清楚吗？
+! 一对一谈职业发展的开场白，可以直接背：I'd like to talk about my career growth. I want to stay an individual contributor and grow into a senior engineer, maybe a tech lead later. What are my strengths, and what's my biggest weakness right now? What do you expect from a senior here? I'm happy to step up, take initiative, and mentor new people. And when the time is right, I'd like to discuss a promotion and a raise.
