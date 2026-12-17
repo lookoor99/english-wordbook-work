@@ -1,0 +1,65 @@
+=UNIT 1 | 第一次自我介绍：加入新团队
+
+=GROUP 👋 | 自我介绍与社交 | 开场：我是谁、我在哪
+tip: 远程团队的自我介绍三句话就够：Hi, I'm Kevin. Nice to meet you all. I'm based in Hangzhou. 第一次见面说 nice to MEET you，以后再见面说 nice to SEE you。
+tip: 说城市时，be based in 比 I live in 更像职场用语，意思是「常驻在、工作地点在」。
+w: introduce | /ˌɪntrəˈduːs/ | v. | 介绍 | introduce myself 介绍自己；别说 introduce me。开场常用：Let me quickly introduce myself. | Let me quickly introduce myself before we start. | 开始之前我先简单介绍一下自己。
+w: nice to meet you | /ˌnaɪs tə ˈmiːt juː/ | phr. | 很高兴认识你 | 只用于第一次见面；回答说 Nice to meet you too。再次见面说 Nice to see you。 | Hi Sarah, I'm Kevin. Nice to meet you. | 你好 Sarah，我是 Kevin，很高兴认识你。
+w: be based in | /bi ˈbeɪst ɪn/ | phr. | 常驻在；工作地点在 | 远程团队最常用的说法：Where are you based? — I'm based in Shanghai. | I'm based in Hangzhou, but most of my team is in Berlin. | 我在杭州，但我们团队大部分人在柏林。
+w: currently | /ˈkɜːrəntli/ | adv. | 目前；现在 | 比 now 更正式，常放在动词前：I'm currently working on... | I'm currently learning Solidity in my free time. | 我目前在业余时间学 Solidity。
+w: join | /dʒɔɪn/ | v. | 加入 | join a team / a company / a call；直接加宾语，不说 join in a team。 | I joined the company in March. | 我是三月份加入公司的。
+w: colleague | /ˈkɑːliːɡ/ | n. | 同事 | 偏正式；口语里更常说 teammate 或 coworker。重音在前：COL-league。 | My colleagues in Berlin are really easy to work with. | 我柏林的同事都特别好合作。
+
+=GROUP 🧑‍💻 | 编码与工具 | 我做什么：职位和方向
+tip: 问别人做什么，职场里说 What's your role? 比 What's your job? 更自然。回答：I'm a full-stack developer. / My role is mostly frontend.
+tip: engineer 和 developer 在软件行业基本通用；重音不同：en-gi-NEER，de-VEL-op-er。
+w: role | /roʊl/ | n. | 职位；角色 | What's your role on the team? 也可以说 take on a new role（承担新角色）。 | My role is mainly frontend, but I help with the backend too. | 我主要负责前端，不过后端我也会帮忙。
+w: engineer | /ˌendʒɪˈnɪr/ | n. | 工程师 | software engineer 软件工程师，senior engineer 高级工程师。 | She's a senior software engineer at a fintech company. | 她是一家金融科技公司的高级软件工程师。
+w: developer | /dɪˈveləpər/ | n. | 开发者；开发人员 | web developer、blockchain developer；口语常简称 dev。 | We're hiring two more developers this year. | 我们今年还要再招两个开发。
+w: frontend | /ˈfrʌntˌend/ | n. / adj. | 前端 | 也写 front-end；frontend developer 前端开发。 | I do most of the frontend in React and TypeScript. | 前端大部分是我用 React 和 TypeScript 写的。
+w: backend | /ˈbækˌend/ | n. / adj. | 后端 | 也写 back-end；backend service 后端服务。 | Our backend is written in Go. | 我们的后端是用 Go 写的。
+w: full-stack | /ˌfʊl ˈstæk/ | adj. | 全栈的 | 放在名词前：a full-stack developer。 | We need a full-stack developer who can also write smart contracts. | 我们需要一个也会写智能合约的全栈开发。
+
+=GROUP 👋 | 自我介绍与社交 | 我的经历和擅长
+tip: 介绍经历的公式：My background is in ___（行业或方向）. I have ___ years of experience in ___. I specialize in ___.
+tip: look forward to 里的 to 是介词，后面接名词或 -ing：I'm looking forward to working with you，不是 to work。
+w: background | /ˈbækɡraʊnd/ | n. | 背景；经历 | What's your background? — My background is in e-commerce.（我以前做电商） | My background is in e-commerce and payment systems. | 我以前主要做电商和支付系统。
+w: experience | /ɪkˈspɪriəns/ | n. | 经验 | 表示「经验」时不可数：ten years of experience；a great experience 指「一次经历」。 | I have over ten years of experience in web development. | 我有十多年的 Web 开发经验。
+w: specialize in | /ˈspeʃəlaɪz ɪn/ | phr. | 专攻；擅长 | 后接名词或 -ing。英式拼写 specialise。 | I specialize in building fast, data-heavy dashboards. | 我擅长做速度快、数据量大的仪表盘。
+w: be responsible for | /bi rɪˈspɑːnsəbl fɔːr/ | phr. | 负责…… | 面试和简历高频；后接名词或 -ing。 | I was responsible for the whole checkout flow. | 整个结账流程都是我负责的。
+w: work on | /ˈwɜːrk ɑːn/ | phr. | 做（某个项目或功能） | 同事之间最常问：What are you working on? | What are you working on this week? | 你这周在做什么？
+w: look forward to | /lʊk ˈfɔːrwərd tuː/ | phr. | 期待 | to 后接名词或 -ing；邮件结尾常用 I look forward to hearing from you。 | I'm looking forward to the team offsite next month. | 我很期待下个月的团队线下聚会。
+
+=DIALOGUE
+#1 新团队的第一次视频会 | 你刚加入一个总部在柏林的远程团队，经理 Sarah 在周会开头请你做自我介绍。
+@ Sarah, Kevin
+A: Okay, before we {jump in}, I'd like to {introduce} someone. Kevin {joined} us this week. Kevin, {do you want to say hi}? | 好，开始之前我想介绍一个人。Kevin 这周加入了我们。Kevin，要不要跟大家打个招呼？
+B: Sure. Hi everyone, I'm Kevin. {Nice to meet you} all! | 好的。大家好，我是 Kevin。很高兴认识大家！
+A: {Great to have you here}. So, where are you based? | 欢迎欢迎。你在哪个城市？
+B: I'm {based in} Hangzhou, China, so it's evening for me right now. | 我在中国杭州，所以我这边现在是晚上。
+A: Thanks for staying late! Can you tell us {a bit about} your {background}? | 谢谢你这么晚还在！能简单说说你的背景吗？
+B: Of course. I've been a web {developer} for about twelve years, mostly {frontend} and {backend} work with JavaScript and Java. | 当然。我做了大概十二年 Web 开发，主要用 JavaScript 和 Java 做前端和后端。
+A: So you're basically {full-stack}. | 所以你基本上是全栈。
+B: Yeah, {pretty much}. I {specialize in} dashboards and internal tools, you know, complex forms and lots of data. | 对，差不多。我擅长做仪表盘和内部工具，就是那种复杂表单、数据量很大的。
+A: That's exactly what we need. Do you have any {experience} with Web3? | 这正是我们需要的。你有 Web3 方面的经验吗？
+B: A little. I'm {currently} learning Solidity, and I built a small NFT project {on the side}. | 有一点。我目前在学 Solidity，业余时间做过一个小的 NFT 项目。
+~ 说说新角色
+A: Nice. So, {just so everyone knows}, Kevin's {role} is senior frontend {engineer}. | 不错。跟大家说一下，Kevin 的职位是高级前端工程师。
+B: Right. I'll {be responsible for} the wallet connection flow and the new trading page. | 对。我会负责钱包连接流程和新的交易页面。
+A: And you'll {work on} it with Marco, our backend lead. He's in Lisbon, but he's {super easy to work with}. | 你会和我们的后端负责人 Marco 一起做。他在里斯本，不过特别好合作。
+B: Great. Who should I {talk to} if I have questions about the API? | 好的。如果我对 API 有疑问，应该找谁？
+A: Marco, or any of your {colleagues} in the dev channel. {Nobody bites}! | 找 Marco，或者在 dev 频道里问任何同事都行。没人会咬你的！
+B: Ha, good to know. {Just a heads-up}, my English is still {a work in progress}, so {feel free to} correct me. | 哈，那就好。先提个醒，我的英语还在练，所以随时可以纠正我。
+A: {Don't worry about it}. Your English is great. And honestly, half of us aren't native speakers either. | 别担心，你的英语很好。说实话，我们一半人也不是母语者。
+~ 会议收尾
+A: Okay, anything else you want to share? Hobbies, {fun facts}? | 好，还有什么想分享的吗？爱好、趣事？
+B: Hmm, I have a two-year-old daughter, so my hobby is sleeping! | 嗯，我有个两岁的女儿，所以我的爱好是睡觉！
+A: Ha! {Been there}. Welcome again, Kevin. We're really glad you're here. | 哈！我懂。再次欢迎你，Kevin。你能来我们真的很高兴。
+B: Thanks, Sarah. I'm really {looking forward to} working with everyone. | 谢谢 Sarah。我真的很期待和大家一起工作。
+A: Same here. Okay, {let's get into it}. First thing on the agenda... | 我们也是。好，那我们开始吧。议程第一项……
+* I'm based in ..., so ... | 我在……，所以…… | I'm based in Shenzhen, so I'm usually online until 11 p.m. your time. | 我在深圳，所以一般在线到你们那边的晚上 11 点。
+* I've been a ... for (about) ... years. | 我做……已经（大约）……年了 | I've been a backend developer for about ten years. | 我做后端开发大约十年了。
+* I specialize in ... | 我擅长 / 专攻…… | I specialize in React and data-heavy dashboards. | 我专攻 React 和数据量大的仪表盘。
+* I'll be responsible for ... | 我会负责…… | I'll be responsible for the smart contract integration. | 我会负责智能合约的集成。
+* I'm really looking forward to + -ing | 我很期待…… | I'm really looking forward to meeting you all in person. | 我很期待和大家线下见面。
+! 背熟这段 30 秒自我介绍，每次进新团队、见新客户都能用：Hi, I'm Kevin. Nice to meet you all. I'm based in Hangzhou. My background is in e-commerce, and I have twelve years of experience as a full-stack developer. I specialize in dashboards. I'm currently learning Web3. In my new role, I'll be responsible for the trading page. I'm looking forward to working with you!
