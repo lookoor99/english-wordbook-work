@@ -1,0 +1,63 @@
+=UNIT 12 | 工作常用动词（一）：推进工作
+
+=GROUP 🤝 | 会议与协作 | 同步进度：做完了、在做、在等
+tip: 站会和 Slack 同步进度，三个动词就够：I finished ... / I'm focusing on ... / I'm waiting for ...。说「做完了」口语多用 finish 和 done，complete 偏正式。
+tip: update 名词重音在前（UP-date），动词重音在后（up-DATE）。问进度最常用：Any updates on ...?
+fam: finish → finished → I'm done；complete → completed → mark as complete
+w: update | /ˈʌpdeɪt/ | n. / v. | 进展；更新 | 问进度：Any updates on the bug? 主动同步：Quick update from my side. 名词 UP-date，动词 up-DATE。 | Any updates on the login bug? | 登录那个 bug 有进展吗？
+w: share | /ʃer/ | v. | 分享；共享（给别人看） | share sth with sb，不说 share to you（中式英语）。常用：share my screen、share the doc、share an update。 | I'll share the Figma link with you after the call. | 会后我把 Figma 链接发给你。
+w: finish | /ˈfɪnɪʃ/ | v. | 做完；完成 | finish 后接 -ing：finish writing the tests，不说 finish to write。口语也常说 I'm almost finished / I'm done。 | I'll finish the API integration by Thursday. | 我周四前把接口对接做完。
+w: complete | /kəmˈpliːt/ | v. / adj. | 完成；已完成的 | 比 finish 正式，多出现在 Jira 状态、邮件和文档里：mark the task as complete。口语聊天时说 done 更自然。 | Once you complete the onboarding checklist, ping me in Slack. | 入职清单做完以后，在 Slack 上戳我一下。
+w: continue | /kənˈtɪnjuː/ | v. | 继续 | continue + -ing 或 continue with sth。会上没聊完常说：Let's continue this in Slack.（剩下的去 Slack 聊）。 | Let's continue this discussion in Slack after the meeting. | 会后我们在 Slack 上接着聊。
+w: wait for | /ˈweɪt fɔːr/ | phr. | 等待 | 一定要带 for：wait for the review，不说 wait the review。职场里 I'm waiting on ... 也很常见，意思是「卡在等某人」。 | I'm still waiting for the design team to send the final mockups. | 我还在等设计那边发最终的设计稿。
+
+=GROUP 🧾 | 自由职业与商务 | 给客户交东西：准备、提供、交付
+tip: deliver 在职场里不是「送快递」，而是「按时把成果交出去」。客户最看重的一句话：We delivered on time.
+tip: require 比 need 正式，常见于需求文档：This feature requires a wallet connection. 日常聊天用 need 就好。
+fam: deliver → delivery → deliverable；require → requirement；provide → provider
+w: prepare | /prɪˈper/ | v. | 准备 | prepare a demo / slides（准备具体东西）；prepare for the meeting（为某事做准备，要加 for）。 | Can you prepare a short demo for Friday's client call? | 你能为周五的客户电话准备一个简短的演示吗？
+w: provide | /prəˈvaɪd/ | v. | 提供 | provide sb with sth 或 provide sth to sb。偏书面，口语里常换成 give 或 send。请对方补充信息：Could you provide more context? | Could you provide a bit more context on this ticket? | 这个工单你能再多给一点背景信息吗？
+w: include | /ɪnˈkluːd/ | v. | 包含；附上 | include sth in sth：include screenshots in the PR。邮件常用 I've included the link below.（链接放在下面了）。 | Please include screenshots in your PR description. | PR 描述里请附上截图。
+w: require | /rɪˈkwaɪər/ | v. | 需要；要求 | 比 need 正式，文档和需求里常用；被动语态很常见：Login is required. / A wallet is required. | This feature requires users to connect a wallet first. | 这个功能要求用户先连接钱包。
+w: need | /niːd/ | v. | 需要 | need to + 动词；need sth from sb。主动问配合：Do you need anything from me?（你需要我这边做什么吗）——远程团队里非常加分的一句话。 | Do you need anything from me before the release? | 发版之前你需要我这边配合什么吗？
+w: deliver | /dɪˈlɪvər/ | v. | 交付 | deliver the feature / the MVP / on time。deliver on a promise 是「兑现承诺」。名词 delivery、deliverable（交付物）。 | We need to deliver the MVP to the client by the end of the month. | 我们月底前要把 MVP 交付给客户。
+
+=GROUP 🤝 | 会议与协作 | 分工：谁来负责、谁来支持
+tip: 「交给我吧」最地道的说法：I'll handle it. / I can take care of it. 比 I will be responsible for it 轻松得多。
+tip: manage to + 动词 = 「（费了点劲）终于搞定了」：I managed to fix it. 这个用法比「管理」更常用。
+w: handle | /ˈhændl/ | v. | 处理；负责 | 口语超高频：I'll handle it.（交给我）/ Can you handle the deploy?。代码里 handle errors 是「处理异常」。 | Don't worry, I'll handle the deployment tonight. | 别担心，今晚的部署我来搞定。
+w: support | /səˈpɔːrt/ | v. / n. | 支持；帮忙 | 两种意思：帮人 support the team；产品兼容 The app supports MetaMask。客服团队也叫 support。 | Our app now supports MetaMask and Coinbase Wallet. | 我们的应用现在支持 MetaMask 和 Coinbase Wallet 了。
+w: focus on | /ˈfoʊkəs ɑːn/ | phr. | 专注于；重点做 | 站会常用：Today I'm focusing on ...。介词是 on，不说 focus in。讨论优先级：Let's focus on the must-haves first. | This week I'm focusing on the checkout page. | 这周我主要在做结账页面。
+w: manage | /ˈmænɪdʒ/ | v. | 设法做到；管理 | manage to + 动词 =（不容易地）搞定了：I managed to fix it.；manage a team / a project 是「管理」。 | I managed to fix the build, but two tests are still failing. | 我总算把构建修好了，但还有两个测试没过。
+
+=DIALOGUE
+#12 演示前一天的进度同步 | 客户演示定在明天。技术负责人 Daniel 和前端开发 Aisha 开了个 15 分钟的 Zoom，对一下还剩什么、谁来做。
+@ Daniel, Aisha
+A: Hey Aisha, {thanks for jumping on}. Can you give me a quick update on the dashboard? | 嘿 Aisha，谢谢你上线。能简单同步一下仪表盘的进度吗？
+B: Sure. I managed to finish the charts yesterday. Today I'm focusing on the filters. | 好。图表昨天总算做完了。今天在弄筛选功能。
+A: Nice. Will the filters be ready for tomorrow's demo? | 不错。筛选明天演示之前能好吗？
+B: Mostly. I'm still waiting for the new API from Marco. | 基本可以。我还在等 Marco 的新接口。
+A: Got it. The client requires date filters, so that one is a must. | 明白。客户要求必须有日期筛选，这个一定得有。
+B: I know. If Marco can provide a mock response today, I can continue without him. | 我知道。如果 Marco 今天能给我一份 mock 的返回数据，我不用等他也能接着做。
+A: {Good call}. I'll ask him right now. | 好主意，我现在就去找他。
+~ 谁来准备演示
+A: Okay, next thing. Who's going to prepare the demo? | 好，下一件事。演示谁来准备？
+B: I can handle it. Should I include the mobile view too? | 我来吧。手机端的界面要不要也放进去？
+A: Yes, please. They asked about mobile support last week. | 要的。他们上周问过支不支持手机端。
+B: Okay. I'll share my screen and walk them through it. | 好。那我共享屏幕，带他们过一遍。
+A: Perfect. Do you need anything from me? | 完美。你需要我这边配合什么吗？
+B: Just one thing. Can you take the questions about the timeline? I'm not sure what to promise. | 就一件事。时间线的问题能不能你来回答？我不确定能承诺到什么程度。
+A: {Sure thing}. I'll take those. | 没问题，那些我来接。
+~ 什么时候能交付
+A: So when do you think we can deliver the full version? | 那你觉得完整版大概什么时候能交付？
+B: If the API is ready today, I can have everything complete by Friday. | 如果接口今天能好，周五前我能全部做完。
+A: Great. Let's say Friday internally, but I'll tell the client early next week, {just to be safe}. | 好。内部就定周五，但跟客户说下周初，留点余地。
+B: Smart. {Better safe than sorry}. | 聪明。稳一点总没错。
+A: Exactly. Okay, {I'll let you get back to it}. Thanks, Aisha! | 对。好了，不耽误你干活了。谢谢 Aisha！
+B: Thanks, Daniel. {I'll keep you posted}. | 谢谢 Daniel，有进展随时跟你说。
+* Quick update: I finished ..., and today I'm focusing on ... | 简单同步一下：……做完了，今天在弄…… | Quick update: I finished the login page, and today I'm focusing on the tests. | 简单同步一下：登录页做完了，今天在写测试。
+* I'm still waiting for ... | 我还在等…… | I'm still waiting for access to the staging server. | 我还在等 staging 服务器的权限。
+* I can handle ... | ……我来搞定 | I can handle the release notes if you're busy. | 你要是忙，发版说明我来写。
+* Do you need anything from me? | 你需要我这边配合什么吗？ | We're shipping on Monday. Do you need anything from me before then? | 我们周一上线。在那之前你需要我配合什么吗？
+* If ..., I can ... by ... | 如果……，我……之前就能…… | If I get the designs today, I can finish the page by Wednesday. | 如果今天能拿到设计稿，我周三前就能把页面做完。
+! 站会三句话模板，每天都能套：Yesterday I managed to finish the charts. Today I'm focusing on the filters. I'm still waiting for the API, so I might need some help. 再加一句主动的：Do you need anything from me? 进度就说清楚了。
