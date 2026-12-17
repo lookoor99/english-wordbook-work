@@ -1,0 +1,68 @@
+=UNIT 35 | Git 日常操作
+
+=GROUP 🧑‍💻 | 编码与工具 | 仓库和分支
+tip: 口语里 repository 几乎都说 repo：Can you add me to the repo? 分支名直接读出来，斜杠读 slash：feature/wallet-login 读作 feature slash wallet login。
+tip: 给开源项目贡献代码的固定流程：fork → clone → 新建 branch → commit → push → 开 PR 到 upstream。
+fam: repository → repo；branch → branch off → feature branch；fork → forked
+w: repository | /rɪˈpɑːzətɔːri/ | n. | 代码仓库 | 口语说 repo（读 REE-po）。常说 clone the repo、the frontend repo、Is this repo public or private? | Can you add me to the repository? I only have read access. | 能把我加到仓库里吗？我只有读权限。
+w: clone | /kloʊn/ | v. | 克隆（把远程仓库复制到本地） | clone the repo。注意和 fork 区分：clone 是复制到你的电脑，fork 是在 GitHub 上复制到你的账号下。 | First, clone the repo and run npm install. | 先把仓库克隆下来，然后运行 npm install。
+w: fork | /fɔːrk/ | n. / v. | 复刻（把别人的仓库复制到自己账号下） | 给开源项目提 PR 前一般要先 fork。Web3 里 fork 还指「分叉」：a hard fork、a fork of Uniswap（基于 Uniswap 代码改的项目）。 | Fork the repo, make your changes, and open a PR. | 先 fork 仓库，改完再提 PR。
+w: upstream | /ˈʌpstriːm/ | n. / adj. | 上游（原始仓库或远程分支） | fork 以后，原始仓库通常叫 upstream，你自己的叫 origin。常说 sync with upstream、send a fix upstream（把修复提交给原项目）。 | Add the original repo as upstream so you can stay in sync. | 把原始仓库加为 upstream，这样你就能保持同步。
+w: branch | /bræntʃ/ | n. / v. | 分支 | create a branch、switch branches、branch off main（从 main 拉分支）。注意介词 on：I'm on the feature branch. | I'm on the wrong branch. Give me a second. | 我切错分支了，稍等一下。
+w: main branch | /ˌmeɪn ˈbræntʃ/ | phr. | 主分支 | 现在大多数仓库的主分支叫 main，老项目叫 master。口语直接说 main：Merge it into main. / Is it on main yet? | Never push directly to the main branch. Always open a PR. | 不要直接推到主分支，一律提 PR。
+
+=GROUP 🧑‍💻 | 编码与工具 | 提交、推送和拉取
+tip: commit 当名词时，「提交一次」说 make a commit，「这个提交」说 this commit。当动词：commit your changes。写 commit message 用祈使句：Fix login bug，不写 Fixed 或 Fixes。
+tip: push 和 pull 是相对远程仓库说的：push 推上去，pull 拉下来。别说 upload my code，要说 push my changes。
+w: commit | /kəˈmɪt/ | n. / v. | 提交 | 重音在后：com-MIT。常说 commit your changes、a small commit、the last commit。tiny commits 太多时常被要求 squash。 | I made a few small commits, so it's easy to review. | 我分成了几个小提交，方便 review。
+w: push | /pʊʃ/ | v. / n. | 推送（到远程） | push to the branch、push your changes。危险操作 force push 要说清楚：I'm going to force push. Don't pull for a minute. | I just pushed the fix. Can you pull and try again? | 我刚推了修复，你能拉一下再试试吗？
+w: pull | /pʊl/ | v. / n. | 拉取（远程的最新代码） | pull the latest main、pull before you start。注意别和 pull request 混淆，pull 是 Git 命令，pull request 是 GitHub 上的合并请求。 | Always pull the latest main before you start a new branch. | 开新分支前一定先拉最新的 main。
+w: stash | /stæʃ/ | v. / n. | 暂存（还没提交的改动） | 改到一半要切分支时用：stash your changes，之后用 git stash pop 拿回来。日常英语里 stash 是「藏起来」。 | Stash your changes first, then switch to the hotfix branch. | 先把改动暂存起来，再切到热修复分支。
+w: tag | /tæɡ/ | n. / v. | 标签（标记版本） | 发版时打 tag：tag the release、v2.3.1 tag。注意它和 Slack 里 tag someone（@某人）是两个意思。 | Once the release is merged, I'll tag it as v2.3.1. | 发布合进去以后，我打个 v2.3.1 的标签。
+
+=GROUP 🧑‍💻 | 编码与工具 | 合并、冲突和回滚
+tip: merge 保留完整历史，rebase 让历史变成一条直线。经验法则：不要 rebase 别人也在用的分支（Don't rebase a shared branch）。rebase 后要 force push，最好用 --force-with-lease。
+tip: 线上出问题时，revert 比删提交安全：它新建一个提交来撤销改动，不改写历史。说法：Let's revert it first and fix it properly later.
+fam: merge → merged → merge conflict → resolve a conflict
+w: merge | /mɜːrdʒ/ | v. / n. | 合并 | merge A into B：merge my branch into main。PR 被合了说 It's merged. / It got merged. 别说 combine。 | Your PR is approved. Feel free to merge it. | 你的 PR 已经通过了，直接合吧。
+w: merge conflict | /ˈmɜːrdʒ ˌkɑːnflɪkt/ | phr. | 合并冲突 | 动词搭配：have a merge conflict、resolve a merge conflict（不说 solve）。也可以只说 conflicts：I have conflicts in three files. | I have a merge conflict in package.json. Can you help me resolve it? | 我在 package.json 里有个合并冲突，你能帮我解决一下吗？
+w: rebase | /ˌriːˈbeɪs/ | v. / n. | 变基 | rebase on top of main（基于最新的 main 变基）。会改写提交历史，所以共享分支上慎用。读 ree-BASE。 | Please rebase on top of main before I review it. | 我 review 之前请先基于 main 变基。
+w: squash | /skwɑːʃ/ | v. | 压缩（多个提交合成一个） | 常说 squash and merge（GitHub 的合并按钮之一）、squash your commits。日常英语里 squash 是「压扁」。 | Let's squash these commits. Nobody needs to see "fix typo" five times. | 把这些提交压成一个吧，没人需要看五次「修错字」。
+w: cherry-pick | /ˈtʃeri pɪk/ | v. | 挑选（单个提交应用到另一个分支） | 常用于把某个修复单独带到发布分支：cherry-pick that commit onto the release branch。日常英语里也指「挑对自己有利的」。 | Can you cherry-pick the fix onto the release branch? | 你能把这个修复单独挑到发布分支上吗？
+w: revert | /rɪˈvɜːrt/ | v. / n. | 回退（撤销某个提交） | revert a commit、revert the PR。它会新建一个反向提交，比 reset 安全。注意不要说 revert back，revert 本身就有 back 的意思。 | The deploy broke checkout, so we reverted the PR. | 部署把结账弄坏了，所以我们回退了那个 PR。
+
+=DIALOGUE
+#35 救命，我的分支冲突了 | Kevin 在 Orbit Labs 做前端，早上合并 main 时一下子出了三个文件的冲突，他在 Slack 上叫了资深开发 Sam 来帮忙看。
+@ Kevin, Sam
+A: Hey Sam, {got a minute}? I think I {messed up} my {branch}. | 嗨 Sam，有空吗？我好像把我的分支搞砸了。
+B: Sure. {Share your screen}. What happened? | 有。共享一下屏幕，怎么了？
+A: I tried to {merge} main into my feature branch. Now I have a {merge conflict} in three files. | 我想把 main 合到我的功能分支，结果三个文件冲突了。
+B: Ah, classic. The {main branch} moved a lot this morning. Two big PRs went in. | 啊，经典问题。main 今天早上变了很多，合进去两个大 PR。
+A: Should I just delete everything and {clone} the {repository} again? | 我要不要干脆全删了，重新克隆仓库？
+B: Ha, no! {Don't panic}. First, abort the merge with git merge --abort. | 哈，别！别慌。先用 git merge --abort 把合并中止掉。
+A: Done. But I also have some changes I haven't committed yet. | 好了。不过我还有一些没提交的改动。
+B: Then {stash} them for now. We'll get them back later. | 那先暂存起来，等会儿再拿回来。
+~ 用 rebase 理顺历史
+B: Okay. This time, let's {rebase} on top of main. It keeps the history clean. | 好。这次我们基于 main 做变基，历史会更干净。
+A: Got it. Hmm, I still get a conflict in the same file. | 明白。嗯，同一个文件还是冲突了。
+B: That's expected. Fix it, then git add and rebase --continue. | 正常。改好以后，git add，然后 rebase --continue。
+A: Done. Should I {push} now? Git says my branch has diverged. | 好了。现在推吗？Git 说我的分支已经分叉了。
+B: Right. Rebase rewrites history, so use force-with-lease. Just never do that on a shared branch. | 对，变基改写了历史，所以用 force-with-lease 推。只是千万别在共享分支上这么干。
+A: Pushed! Oh, I also have nine tiny {commits} like "fix typo". | 推上去了！哦，我还有九个小提交，都是「修错字」这种。
+B: {No big deal}. We'll {squash} them when we merge the PR. | 没关系，合 PR 的时候压成一个就行。
+~ 带上线的修复
+A: One more question. Product wants my payment fix in today's release. | 还有个问题。产品想让我的支付修复跟今天的版本一起上。
+B: Then {cherry-pick} that commit onto the release branch. Don't merge the whole feature. | 那就把那个提交单独挑到发布分支上，别把整个功能都合进去。
+A: And if it breaks something? | 那要是出问题了呢？
+B: We just {revert} it. That's the safe way, because it doesn't rewrite history. | 直接回退就行。这是最安全的办法，因为它不改写历史。
+A: {Makes sense}. And after that, we {tag} the release? | 有道理。然后给这个版本打标签？
+B: Yep, v2.3.1. Oh, and {pull} the latest main before you start anything new. | 对，v2.3.1。哦对了，开始新活之前先拉一下最新的 main。
+A: Will do. By the way, I want to contribute to that open-source wallet library too. | 好的。对了，我还想给那个开源钱包库贡献代码。
+B: Nice! {Fork} it first, and add the original repo as {upstream} so you can stay in sync. | 不错！先 fork，再把原仓库加成 upstream，这样能保持同步。
+A: Thanks, Sam. {You're a lifesaver}. | 谢谢你 Sam，你真是救星。
+* I have a merge conflict in ... Can you help me resolve it? | 我在……里有合并冲突，你能帮我解决一下吗？ | I have a merge conflict in the config file. Can you help me resolve it? | 我在配置文件里有合并冲突，你能帮我解决一下吗？
+* I'm going to force push to ..., so don't pull for a minute. | 我要强推到……，先别拉代码。 | I'm going to force push to the feature branch, so don't pull for a minute. | 我要强推到功能分支，先别拉代码。
+* Can you cherry-pick ... onto ...? | 你能把……挑到……上吗？ | Can you cherry-pick the gas fix onto the release branch? | 你能把那个 gas 修复挑到发布分支上吗？
+* Let's revert it first and fix it properly later. | 先回退，之后再好好修。 | Checkout is down. Let's revert it first and fix it properly later. | 结账挂了，先回退，之后再好好修。
+* Please rebase on top of main before ... | ……之前请先基于 main 变基。 | Please rebase on top of main before you merge. | 合并之前请先基于 main 变基。
+! Git 一天的工作流，边念边想画面：pull the latest main → create a branch → commit your changes → push → open a PR. 冲突了？stash 你的改动，rebase on top of main，resolve the merge conflict. 合并时 squash. 线上要急修？cherry-pick 到发布分支，然后 tag 一个新版本。出了问题？revert，别慌。开源项目：fork → clone the repository → sync with upstream.
