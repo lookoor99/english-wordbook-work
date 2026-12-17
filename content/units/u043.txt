@@ -1,0 +1,67 @@
+=UNIT 43 | 线上事故和值班
+
+=GROUP 🚀 | 部署与运维 | 告警和值班：半夜被叫醒
+tip: page 在这里是动词，意思是「通过 PagerDuty 之类的工具呼叫值班的人」。I got paged at 3 a.m. = 我凌晨三点被告警叫醒了。
+tip: on-call 可以当形容词或名词：I'm on-call this week.（我这周值班）/ the on-call engineer（值班工程师）/ on-call rotation（值班轮换表）。
+fam: monitor → monitoring；alert → alerting；page → paged → pager
+w: on-call | /ˌɑːn ˈkɔːl/ | adj. / n. | 值班的；值班 | I'm on-call this week. / Who's on-call tonight? 值班轮换叫 on-call rotation。 | I'm on-call this weekend, so I'll keep my laptop with me. | 我这周末值班，所以会随身带着电脑。
+w: alert | /əˈlɜːrt/ | n. / v. | 告警 | 告警「响了」说 an alert fired / went off。告警太多叫 alert fatigue（告警疲劳）。 | The first alert fired at 2:47, and I joined a few minutes later. | 第一个告警是 2:47 响的，我几分钟后就上线了。
+w: page | /peɪdʒ/ | v. | 呼叫（值班人员） | 来自老式寻呼机 pager。被叫醒说 I got paged；叫别人说 page the database team。 | If the error rate goes over five percent, the system pages whoever is on-call. | 如果错误率超过百分之五，系统就会呼叫当前值班的人。
+w: monitoring | /ˈmɑːnɪtərɪŋ/ | n. | 监控 | 不可数：set up monitoring、We need better monitoring。也常说 keep monitoring（继续观察）。 | We didn't have monitoring on that service, so nobody noticed it was down. | 那个服务我们没加监控，所以没人发现它挂了。
+w: dashboard | /ˈdæʃbɔːrd/ | n. | 监控面板；仪表盘 | 常说 check the dashboard、the latency dashboard、Grafana dashboard。重音在前：DASH-board。 | Can you share the dashboard link in the channel? | 你能把监控面板的链接发到频道里吗？
+
+=GROUP 🚀 | 部署与运维 | 事故处理：先止血，再找原因
+tip: 事故处理的顺序：先 mitigate（止血，让用户能用），再 fix（彻底修好）。会上常说：Let's mitigate first and find the root cause later.
+tip: 「服务挂了」最地道的说法是 X is down，不用说 X is broken down。恢复说 X is back up。
+w: incident | /ˈɪnsɪdənt/ | n. | 事故；线上故障 | 常按级别叫：a SEV1 incident（最高级）。open an incident（发起事故处理）、incident channel（事故频道）。 | We opened an incident and moved the discussion to the incident channel. | 我们发起了事故流程，把讨论挪到了事故频道。
+w: outage | /ˈaʊtɪdʒ/ | n. | 服务中断；宕机 | a full outage（完全不可用）、a partial outage（部分不可用）。比 incident 更具体，指「用不了」。 | The outage lasted about forty minutes. | 这次宕机持续了大约四十分钟。
+w: down | /daʊn/ | adj. | 挂了；不可用 | The site is down. / Is Slack down for you too? 恢复了说 It's back up。 | Checkout is down for everyone in Europe. | 欧洲的所有用户都用不了结账功能了。
+w: customer-facing | /ˈkʌstəmər ˌfeɪsɪŋ/ | adj. | 面向客户的；用户能直接感受到的 | 判断事故级别时很关键：Is it customer-facing? 内部工具出问题叫 internal。 | It's a customer-facing bug, so it has the highest priority. | 这是用户能直接看到的 bug，所以优先级最高。
+w: escalate | /ˈeskəleɪt/ | v. | 升级（上报给更高层或更多人） | escalate to the database team / escalate to my manager。处理不了不丢人，及时 escalate 是专业的表现。 | I couldn't find the cause in fifteen minutes, so I escalated it to the backend lead. | 十五分钟我找不到原因，就升级给了后端负责人。
+w: mitigate | /ˈmɪtɪɡeɪt/ | v. | 缓解；止血 | 名词 mitigation。事故状态更新常写 The issue has been mitigated（问题已缓解），意思是用户能用了，但根因还没修。 | We mitigated the issue by switching traffic to the backup server. | 我们把流量切到了备用服务器，先把问题缓解了。
+w: all hands on deck | /ˌɔːl ˌhændz ɑːn ˈdek/ | phr. | 全员上阵 | 来自航海用语，意思是「所有人都来帮忙」。事故、大促、截止日前常说。 | It's all hands on deck until the payment issue is fixed. | 支付问题修好之前，全员上阵。
+w: war room | /ˈwɔːr ruːm/ | phr. | 作战室；事故处理会议 | 远程团队里一般是一个一直开着的 Zoom 会或 Slack 频道：I'm opening a war room. | Join the war room on Zoom if you can help. | 能帮忙的话，请加入 Zoom 上的作战室。
+
+=GROUP 🤝 | 会议与协作 | 复盘：SLA、可用率和不甩锅
+tip: postmortem 读 post-MOR-tem。好的复盘是 blameless（不追究个人）：问「流程哪里让这个错误能发生」，而不是「是谁干的」。
+tip: 可用率的读法：99.9% 读 three nines，99.99% 读 four nines。We're aiming for four nines.（我们目标是四个九）
+w: postmortem | /ˌpoʊstˈmɔːrtəm/ | n. | 事故复盘（报告） | 也写 post-mortem，也叫 incident review / retro。write a postmortem、the postmortem meeting。 | I'll write the postmortem and share it by Wednesday. | 我来写事故复盘，周三前发出来。
+w: blameless | /ˈbleɪmləs/ | adj. | 不追责的；不甩锅的 | 几乎只用在 a blameless postmortem / blameless culture。重点是改流程，不是找人背锅。 | We keep our postmortems blameless, so people aren't afraid to share their mistakes. | 我们的复盘不追责，所以大家不怕讲出自己的失误。
+w: SLA | /ˌes el ˈeɪ/ | abbr. | 服务等级协议 | service level agreement，写在合同里的可用率承诺，达不到可能要赔钱：breach the SLA / meet the SLA。 | Our SLA promises 99.9% uptime for enterprise customers. | 我们的 SLA 向企业客户承诺 99.9% 的可用率。
+w: uptime | /ˈʌptaɪm/ | n. | 正常运行时间；可用率 | 不可数，常带百分比：99.95% uptime。反义是 downtime。 | Our uptime last quarter was 99.98%. | 我们上季度的可用率是 99.98%。
+
+=DIALOGUE
+#43 凌晨三点，结账挂了 | 本周值班的 Daniel 半夜被告警叫醒，结账服务全挂了。他打电话叫醒工程负责人 Yuki，两人一起处理，第二天再做复盘。
+@ Daniel, Yuki
+A: Yuki, sorry to wake you. I just got {paged}. Checkout is {down}. | Yuki，抱歉把你吵醒。我刚被告警叫起来，结账挂了。
+B: {No worries}, I'm up. How bad is it? | 没事，我醒了。多严重？
+A: Pretty bad. It's a full {outage}. Every payment request is failing. | 挺严重的，完全不可用。所有支付请求都在失败。
+B: When did the first {alert} fire? | 第一个告警什么时候响的？
+A: About ten minutes ago. The error rate on the {dashboard} jumped to a hundred percent. | 大概十分钟前。监控面板上的错误率一下跳到了百分之百。
+B: Okay. This is {customer-facing}, so let's treat it as a SEV1 {incident}. | 好。这是用户能直接感受到的，按 SEV1 级事故处理。
+A: Agreed. I'm {on-call} this week, but I can't fix this alone. Should I {escalate}? | 同意。我这周值班，但我一个人搞不定。要不要升级？
+B: Yes. Page the database team too. {All hands on deck}. | 要。把数据库团队也叫起来，全员上阵。
+A: {On it}. I'm opening a {war room} on Zoom. I'll post the link in the incident channel. | 马上办。我在 Zoom 上开个作战室，链接发到事故频道。
+~ 先止血
+B: Okay, I'm in. What changed in the last hour? | 好，我进来了。过去一小时改了什么？
+A: A database migration ran at 2:50. The timing {lines up}. | 2:50 跑了一个数据库迁移，时间对得上。
+B: Can we {mitigate} first and debug later? Let's just get payments working again. | 能不能先止血、后排查？先让支付能用起来。
+A: Yeah. I can fail over to the replica. It should take two minutes. | 行。我可以切到副本库，大概两分钟。
+B: Do it. I'll update the status page. | 切吧。我去更新状态页。
+A: Done. Payments are going through. Errors are {back to normal}. | 好了。支付能走通了，错误率恢复正常了。
+B: {Great work}. Let's keep {monitoring} for thirty minutes before we {call it}. | 干得好。我们再观察三十分钟，然后再收工。
+~ 第二天的复盘
+B: Morning, Daniel. Did you get any sleep? | 早，Daniel。你睡了没？
+A: A little, ha. I'm writing the {postmortem} now. | 睡了一点，哈。我正在写复盘。
+B: Thanks. Remember, it's {blameless}. We focus on the process, not on who ran the migration. | 谢谢。记住，是不追责的。我们关注流程，不关注是谁跑的迁移。
+A: Got it. So the root cause is that we never tested the migration with real data size. | 明白。所以根本原因是我们从没用真实数据量测过这个迁移。
+B: Right. And how long were we down in total? | 对。我们总共挂了多久？
+A: Forty-two minutes. That brings our {uptime} this month to about 99.9%. | 四十二分钟。这样我们这个月的可用率大概是 99.9%。
+B: Hmm, our {SLA} with two enterprise clients is 99.95%. I'll {give them a heads-up} today. | 嗯，我们和两个企业客户的 SLA 是 99.95%。我今天先跟他们打个招呼。
+A: Should I add the action items to the doc? | 我要把待办事项加到文档里吗？
+B: Yes, and give each one an owner. {Nice job} last night, really. | 要，每一项都指定负责人。昨晚干得真不错。
+* We're seeing ... since ... | 从……开始我们看到…… | We're seeing a lot of timeouts since the last deploy. | 从上次部署之后，我们看到大量超时。
+* Can we mitigate first and debug later? | 能不能先止血、后排查？ | Users can't log in. Can we mitigate first and debug later? | 用户登录不了。能不能先止血、后排查？
+* I'm escalating this to ... because ... | 我要把这个升级给……，因为…… | I'm escalating this to the security team because it might be an attack. | 我要把这个升级给安全团队，因为可能是攻击。
+* The root cause is that ... | 根本原因是…… | The root cause is that the certificate expired and nobody got an alert. | 根本原因是证书过期了，却没有人收到告警。
+! 背下这条事故状态更新，出事时可以直接发到频道或状态页：Update: we're aware of an outage affecting checkout. The on-call engineer has escalated it, and the team is working on it in a war room. We have mitigated the issue, and payments are working again. We're still monitoring. A blameless postmortem will follow.
