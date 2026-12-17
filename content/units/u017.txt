@@ -1,0 +1,63 @@
+=UNIT 17 | 提问和追问
+
+=GROUP 💬 | 沟通与表达 | 礼貌地提问
+tip: 最礼貌的提问开头：I was wondering if ... 用过去进行时，比 Can you ...? 客气很多，问客户、问领导都合适。
+tip: 「问问题」是 ask a question，不说 ask a problem。question 是要问的，problem 是要解决的。
+fam: question → follow-up question → open question；curious → curiosity
+w: question | /ˈkwestʃən/ | n. | 问题；疑问 | ask a question。Slack 开口最常用：Quick question: ...（让对方知道很快就能回答）。 | Quick question: which branch should I base this on? | 问个小问题：我应该基于哪个分支来做？
+w: answer | /ˈænsər/ | n. / v. | 回答；答案 | 动词直接加宾语：answer a question；名词要用 to：the answer to my question。w 不发音：AN-ser。 | Thanks, that answers my question. | 谢谢，这就解答了我的问题。
+w: wonder | /ˈwʌndər/ | v. | 想知道 | I was wondering if you could ...（请求）/ I wonder why ...（自言自语式的疑问）。读 WUN-der，别读成 wander。 | I was wondering if you could review my PR today. | 不知道你今天能不能帮我 review 一下 PR？
+w: curious | /ˈkjʊriəs/ | adj. | 好奇的 | Just curious, ... 放在问题前面，让对方知道你是好奇不是质疑，问「为什么这么设计」时特别有用。 | Just curious, why did we go with Postgres instead of MongoDB? | 只是好奇，我们为什么选了 Postgres 而不是 MongoDB？
+w: whether | /ˈweðər/ | conj. | 是否 | 间接提问：I'm not sure whether ... / I was wondering whether ...，口语里也常用 if。和 weather（天气）同音。 | I'm not sure whether this is a bug or expected behavior. | 我不确定这是个 bug 还是本来就这样设计的。
+w: follow-up question | /ˈfɑːloʊ ʌp ˈkwestʃən/ | phr. | 追问；后续问题 | 会上想追问：Can I ask a quick follow-up question? 名词 follow-up 带连字符，动词 follow up 不带。 | Can I ask a quick follow-up question on that? | 关于这个我能追问一个小问题吗？
+
+=GROUP 💬 | 沟通与表达 | 口语里的快问短句
+tip: How come ...? 是口语版的 Why，但后面用陈述语序：How come it works on staging?（不说 How come does it work）。语气更像好奇，不像质问。
+tip: How about ...? 是提建议，What if ...? 可以提建议也可以提担心。
+w: any idea | /ˌeni aɪˈdiːə/ | phr. | 你知道……吗 | Do you have any idea ...? 的口语简写。Slack 里超常用：Any idea why ...? / Any idea when ...? | Any idea why the staging build is failing? | 你知道 staging 的构建为什么挂了吗？
+w: how come | /ˌhaʊ ˈkʌm/ | phr. | 怎么会；为什么 | 后面接陈述句语序。比 why 柔和，适合问「奇怪的现象」。 | How come it works on staging but not in production? | 怎么在 staging 上好好的，到生产环境就不行了？
+w: what if | /ˌwʌt ˈɪf/ | phr. | 要是……怎么办；……会怎样 | 提出担心：What if the user closes the tab? 提出建议：What if we cache it?（要不我们缓存一下？） | What if the user closes the tab before the transaction is confirmed? | 要是交易确认前用户把页面关了怎么办？
+w: how about | /ˌhaʊ əˈbaʊt/ | phr. | ……怎么样 | 提建议，后接名词或 -ing：How about Thursday? / How about using a queue? 口语也可以接句子：How about we ...? | How about we hop on a quick call instead of typing? | 要不我们直接开个短会，别打字了？
+w: how long | /ˌhaʊ ˈlɔːŋ/ | phr. | 多久（时长） | 问时长：How long will it take? 问频率要用 how often，别混。 | How long will the migration take? | 这次迁移要多长时间？
+w: how often | /ˌhaʊ ˈɔːfn/ | phr. | 多久一次 | 排查 bug 必问：How often does it happen? 回答：Every time / About once a day / Only sometimes。 | How often does the error happen? Every time, or just sometimes? | 这个错多久出现一次？每次都有，还是偶尔？
+
+=GROUP 🤝 | 会议与协作 | 不确定的时候：假设、猜测、再确认
+tip: 提问前先把自己的假设说出来，显得很专业：I'm assuming ..., right?
+tip: 答不上来不要硬答，说 Let me double-check and get back to you. 比 I don't know 专业得多。
+w: open question | /ˌoʊpən ˈkwestʃən/ | phr. | 待定问题；还没结论的事 | 会议和设计文档里很常见：We still have a few open questions. 文档里经常专门有一节 Open questions。 | There are still two open questions in the design doc. | 设计文档里还有两个问题没定下来。
+w: assume | /əˈsuːm/ | v. | 假设；默认 | I'm assuming ..., right? 是确认需求的好句型。名词 assumption：That's a big assumption.（这个假设有点大）。 | I'm assuming all amounts are in USDC. Is that right? | 我默认所有金额都是 USDC，对吗？
+w: guess | /ɡes/ | v. | 猜；觉得 | 口语里 I guess 很多时候只是「我觉得 / 应该吧」，语气偏弱。My best guess is ... 是「我最可能的猜测是……」。 | I'd guess it's a caching issue, but I haven't checked yet. | 我猜是缓存的问题，不过还没查。
+w: double-check | /ˌdʌbl ˈtʃek/ | v. | 再确认一下 | 带连字符。Let me double-check. 是最安全的「我先确认一下」。也可以请别人：Can you double-check the address? | Let me double-check with the backend team and get back to you. | 我跟后端团队再确认一下，然后回复你。
+
+=DIALOGUE
+#17 接需求时把问题问清楚 | 自由职业开发者 Kevin 刚接了 TicketDrop 的活。创始人 Ana 打电话讲一个新功能，Kevin 边听边追问。
+@ Ana, Kevin
+A: So that's the idea. Users can resell their tickets inside the app. Any questions? | 想法就是这样：用户可以在应用里转卖门票。有什么问题吗？
+B: Yes, a few. First, can users set any price they want? | 有几个。第一，用户可以随便定价吗？
+A: Hmm, {good question}. I guess there should be a limit. | 嗯，好问题。我觉得应该有个上限。
+B: Okay. I was wondering whether the limit is the same for every event. | 好。我想确认一下，每个活动的上限都一样吗？
+A: Probably not. Big concerts might be different. | 应该不一样，大型演唱会可能不同。
+B: Got it. I'll add that as an open question in the doc. | 明白。我把这个作为待定问题记到文档里。
+A: Sounds good. | 好的。
+B: Can I ask a follow-up question? How come you want resale inside the app? People already sell on other sites. | 我能追问一个吗？为什么想在应用里做转卖？大家已经在别的网站上卖了。
+A: Because we can't control prices there. Fans {get ripped off}. | 因为那边的价格我们管不了，粉丝老被坑。
+B: That makes sense. {Just curious}, do you take a fee on each resale? | 有道理。只是好奇，每次转卖你们抽成吗？
+A: Yes, five percent. | 抽，百分之五。
+~ 边界情况
+B: Okay. I'm assuming the payment is in USDC, right? | 好。我默认是用 USDC 支付，对吧？
+A: Right. | 对。
+B: And what if the event is cancelled after someone buys a resale ticket? | 那要是有人买了转卖票以后，活动取消了怎么办？
+A: Oh. {Honestly, no idea}. Any idea how other platforms handle it? | 哦。说实话，我也不知道。你知道别的平台是怎么处理的吗？
+B: {Not off the top of my head}. Let me double-check and {get back to you}. | 一下子想不起来。我查一下再回复你。
+~ 要做多久
+A: Thanks. So how long will this take? | 谢谢。那这个要做多久？
+B: {Hard to say} yet. It depends on traffic. How often do you have big events? | 现在还不好说，要看流量。你们多久办一次大型活动？
+A: Maybe twice a month. | 大概一个月两次。
+B: Okay. How about I send you an estimate by Friday, with all the answers in one doc? | 好。要不我周五前给你一个估时，把所有问题的答案整理在一个文档里？
+A: Perfect. Thanks for all the questions, Kevin. Really helpful. | 完美。谢谢你问了这么多问题，Kevin，真的很有帮助。
+* I was wondering if / whether ... | 我想问一下……（很礼貌） | I was wondering if you have time for a quick call today. | 不知道你今天有没有时间开个短会？
+* Any idea why / when / how ...? | 你知道为什么 / 什么时候 / 怎么……吗？ | Any idea when the new API will be ready? | 你知道新接口什么时候能好吗？
+* I'm assuming ..., right? | 我默认……，对吧？ | I'm assuming we need to support mobile too, right? | 我默认手机端也要支持，对吧？
+* What if ...? | 要是……怎么办？ | What if the user has no ETH for gas? | 要是用户没有 ETH 付 gas 怎么办？
+* Let me double-check and get back to you. | 我确认一下再回复你 | Good question. Let me double-check and get back to you by tomorrow. | 好问题。我确认一下，明天之前回复你。
+! 接需求时提问三步走：1）先说假设：I'm assuming ..., right? 2）再追问：Can I ask a follow-up question? How come ...? What if ...? 3）答不上来别慌：Let me double-check and get back to you. 会后把 open questions 整理成文档发给对方。
