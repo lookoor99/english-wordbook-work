@@ -1,0 +1,95 @@
+# 课程大纲：单元号 | 单元标题 | 本单元词条（; 分隔，可以是单词或固定短语）
+# 阶段 1 职场基础（1–30）：远程团队里每天都要用的通用词，全部放在工作场景里学
+1 | 第一次自我介绍：加入新团队 | introduce; background; be based in; currently; role; engineer; developer; frontend; backend; full-stack; experience; specialize in; be responsible for; join; colleague; nice to meet you; work on; look forward to
+2 | 时区与工作时间 | time zone; schedule; available; overlap; early; late; convenient; calendar; invite; working hours; weekday; night owl; flexible; ahead of; behind; local time; UTC; offline
+3 | 约会议、改时间 | meeting; call; book; set up; reschedule; postpone; cancel; confirm; time slot; agenda; sync; catch up; push back; works for me; running late; double-booked
+4 | 没听懂怎么办：请对方重复和解释 | repeat; slowly; clarify; mean; understand; follow; catch; confused; explain; example; spell; rephrase; specific; break up; mute; unmute; echo; connection
+5 | Slack 日常消息 | message; channel; thread; reply; mention; ping; DM; emoji; react; status; notification; heads-up; FYI; ASAP; quick question; no worries; thanks in advance; got it
+6 | 请别人帮忙、主动帮忙 | favor; give someone a hand; take a look; check; figure out; stuck; appreciate; happy to; no problem; mind; owe; help out; try; hint; point someone in the right direction; walk through
+7 | 礼貌地同意和反对 | agree; disagree; fair point; opinion; suggest; suggestion; concern; however; actually; exactly; make sense; I see what you mean; on the same page; prefer; alternative; compromise; valid
+8 | 说说工作状态和情绪 | busy; tired; excited; worried; nervous; frustrated; proud; relieved; overwhelmed; burned out; motivated; confident; calm; stressed; take a break; energy; swamped
+9 | 周一早上的闲聊 | small talk; weekend; hang out; relax; hobby; hiking; trip; weather; sunny; rainy; chill; how's it going; not bad; by the way; anyway; fun; long weekend; go out
+10 | 数字、金额和比例怎么读 | hundred; thousand; million; billion; percent; half; double; quarter; decimal; roughly; approximately; at least; at most; total; average; number; digit
+11 | 截止时间与时间点 | deadline; due; by the end of; EOD; ETA; timeline; soon; later; earlier; on time; overdue; in advance; right away; eventually; so far; recently; upcoming; meanwhile
+12 | 工作常用动词（一）：推进工作 | share; update; finish; prepare; handle; support; focus on; manage; complete; continue; wait for; need; provide; include; require; deliver
+13 | 工作常用动词（二）：改东西 | create; build; change; improve; add; remove; replace; fix; break; use; reuse; set; adjust; keep; avoid; compare
+14 | 评价一件事：好、坏、难、易 | great; awesome; terrible; simple; complex; clear; messy; clean; easy; tricky; difficult; important; useful; reliable; risky; perfect; solid; decent
+15 | 程度和频率 | always; usually; often; sometimes; rarely; never; a lot; a bit; quite; really; super; pretty; totally; almost; enough; too; hardly; mostly
+16 | 把话说得有条理：连接词 | because; so; but; also; first of all; then; finally; for example; instead; otherwise; although; unless; as long as; in case; which means; basically; on the other hand; plus
+17 | 提问和追问 | question; answer; wonder; curious; any idea; whether; how come; what if; how about; how long; how often; follow-up question; open question; assume; guess; double-check
+18 | 工作邮件基础 | email; subject line; attach; attachment; CC; forward; inbox; reply all; best regards; let me know; reach out; get back to; as discussed; per; regarding; below; above; draft
+19 | 道歉、感谢和夸人 | apologize; my bad; inconvenience; mistake; fault; oops; grateful; shout-out; kudos; credit; great job; well done; nice work; don't mention it; it happens; take responsibility
+20 | 远程办公设备与账号 | laptop; monitor; keyboard; headset; microphone; webcam; screen; share your screen; video call; battery; charger; Wi-Fi; VPN; password; log in; account; access
+21 | 描述数据的变化和趋势 | increase; decrease; grow; drop; go up; go down; stable; steady; sharp; slight; significant; trend; compared to; spike; gradually; dramatically; overall
+22 | 原因和结果 | cause; reason; result; effect; because of; due to; lead to; impact; affect; depend on; related to; factor; therefore; as a result; since; consequence
+23 | 问题和解决办法 | problem; issue; solution; solve; resolve; workaround; approach; option; challenge; deal with; come up with; try out; idea; obvious; possible; impossible; quick fix
+24 | 目标和计划 | goal; plan; target; priority; prioritize; next step; roadmap; short-term; long-term; achieve; aim; strategy; realistic; on track; ahead of schedule; behind schedule
+25 | 请假和个人事务 | day off; sick; sick leave; vacation; PTO; public holiday; out of office; OOO; be back; cover for; appointment; emergency; personal reasons; feel better; take care; rest
+26 | 远程团队的工作文化 | remote; hybrid; async; distributed team; coworking space; communicate; communication; transparent; trust; autonomy; self-motivated; check in; recording; visible; isolation; work-life balance; boundary
+27 | 表达看法和建议 | believe; I'd say; I feel like; maybe; perhaps; probably; definitely; might; should; recommend; propose; worth; consider; would rather; it depends; honestly
+28 | 确认和跟进 | follow up; remind; reminder; circle back; loop in; keep someone posted; touch base; progress; pending; in progress; already; yet; still; noted; nudge; action item
+29 | 讲清楚一个流程 | process; workflow; step by step; stage; phase; before; after; during; while; once; as soon as; at the same time; order; in parallel; afterwards; beforehand
+30 | 视频会议的开场和收尾 | hop on a call; hop off; you're on mute; can you hear me; frozen; cut out; bandwidth; raise your hand; chat; wrap up; run over; hard stop; drop off; keep it short; last-minute; let's get started
+# 阶段 2 开发协作（31–60）：站会、需求、代码评审、调试、部署、架构……开发者每天的英文
+31 | 每日站会 | standup; blocker; blocked; unblock; pick up; ticket; task; carry over; on my plate; get to; almost done; nothing new; same as yesterday; take offline; parking lot; quick update
+32 | Sprint 计划会 | sprint; backlog; user story; story point; estimate; capacity; velocity; scope; commit to; stretch goal; refinement; acceptance criteria; epic; sprint planning; sizing; sprint goal
+33 | 和产品经理讨论需求 | requirement; feature; spec; use case; edge case; stakeholder; product manager; assumption; constraint; nice-to-have; must-have; MVP; trade-off; mockup; wireframe; user flow; out of scope
+34 | 工单管理（Jira / Linear） | assign; assignee; reporter; label; triage; severity; reopen; duplicate; subtask; comment; mark as; resolved; won't fix; to-do; board; due date
+35 | Git 日常操作 | repository; branch; commit; push; pull; merge; clone; fork; rebase; merge conflict; stash; cherry-pick; revert; tag; main branch; upstream; squash
+36 | Code Review：给别人提意见 | pull request; code review; reviewer; approve; request changes; LGTM; nit; address; feedback; readability; naming convention; refactor; diff; blocking comment; non-blocking; self-review
+37 | 写 PR 描述和 commit message | description; summary; context; motivation; screenshot; test plan; breaking change; backward compatible; migration; changelog; TL;DR; bullet point; WIP; draft PR; known issue; reference
+38 | 找 Bug：复现和定位 | bug; debug; reproduce; steps to reproduce; expected; actual; behavior; error; error message; stack trace; log; crash; root cause; investigate; narrow down; regression; flaky
+39 | 描述报错和调试过程 | throw; exception; null; undefined; timeout; fail; warning; console; breakpoint; step through; inspect; network tab; works on my machine; intermittent; silently; swallow; typo
+40 | 测试 | unit test; integration test; end-to-end test; test case; test coverage; mock; stub; assertion; pass; fixture; QA; manual testing; automated; sanity check; smoke test; test suite
+41 | 部署和发布 | deploy; deployment; release; ship; roll out; roll back; environment; staging; production; hotfix; version; go live; feature flag; downtime; release notes; code freeze
+42 | CI/CD 和 DevOps | CI/CD; pipeline; container; image; cluster; config; environment variable; secret; cache; artifact; trigger; job; green build; retry; infrastructure; script
+43 | 线上事故和值班 | incident; outage; down; on-call; alert; page; escalate; mitigate; postmortem; customer-facing; SLA; monitoring; dashboard; uptime; all hands on deck; blameless; war room
+44 | 性能优化 | performance; latency; response time; load time; bottleneck; optimize; memory leak; CPU usage; scale; scalability; throughput; benchmark; profiling; lazy loading; bundle size; render; under load
+45 | 架构讨论 | architecture; component; module; microservice; monolith; layer; tightly coupled; decouple; dependency; interface; abstraction; design pattern; maintainable; over-engineering; single source of truth; separation of concerns; boilerplate
+46 | API 设计 | endpoint; request; response; payload; parameter; query string; header; status code; authentication; authorization; access token; rate limit; pagination; webhook; schema; versioning; SDK
+47 | 前端开发 | layout; responsive; state management; prop; hook; styling; accessibility; cross-browser; pixel-perfect; design system; animation; form validation; user experience; user interface; loading state; dark mode; hydration
+48 | 后端和数据库 | database; query; table; column; index; primary key; foreign key; N+1 query; ORM; read replica; backup; consistency; concurrency; race condition; queue; background job; cron job
+49 | 云服务和基础设施 | server; serverless; instance; region; storage; bucket; CDN; load balancer; DNS; domain; SSL certificate; provision; auto-scaling; managed service; cloud provider; cold start; cost
+50 | Web 安全基础 | vulnerability; attacker; XSS; SQL injection; encrypt; hash; sanitize; permission; role-based access; leak; patch; credentials; two-factor authentication; least privilege; phishing; sensitive data; security review
+51 | 写技术文档 | documentation; README; tutorial; getting started; prerequisite; installation; troubleshooting; FAQ; outdated; up to date; concise; section; code snippet; inline comment; walkthrough; diagram
+52 | 写技术方案（RFC / Design Doc） | RFC; design doc; problem statement; non-goal; alternatives considered; pros and cons; risk; mitigation; rollout plan; decision; sign off; rationale; proof of concept; prototype; evaluate; feasible
+53 | 技术债和重构 | technical debt; legacy code; clean up; rewrite; deprecate; hacky; quick and dirty; maintenance; code smell; dead code; spaghetti code; low-hanging fruit; incremental; band-aid; temporary; permanent
+54 | 结对编程：一起看代码 | pair programming; driver; hold on; go ahead; scroll up; zoom in; line; function; variable; rename; extract; nested; loop; condition; return; argument; callback
+55 | 把代码念出来：符号的读法 | parentheses; square bracket; curly brace; semicolon; colon; double quote; backtick; slash; backslash; underscore; dash; dot; asterisk; ampersand; pipe; equals sign; angle bracket; tilde
+56 | Sprint 回顾会 | retrospective; went well; could have gone better; lessons learned; constructive; blame; start stop continue; team morale; collaboration; ownership; accountability; psychological safety; recurring; celebrate; keep doing; root issue
+57 | Demo 和技术分享 | demo; presentation; present; slide; audience; Q&A; highlight; key takeaway; live demo; overview; deep dive; in a nutshell; bottom line; recap; at a high level; bear with me; moving on
+58 | 一对一和职业发展 | one-on-one; manager; career growth; promotion; raise; performance review; strength; weakness; mentor; skill set; senior; tech lead; individual contributor; expectation; step up; take initiative
+59 | 估时和承诺 | ballpark; rough estimate; buffer; underestimate; overestimate; promise; guarantee; unknowns; uncertainty; complexity; effort; worst case; best case; give or take; realistically; hard to say
+60 | AI 编程工具和开源协作 | AI assistant; prompt; generate; autocomplete; LLM; hallucinate; context window; agent; automate; productivity; code generation; verify; open source; license; contribute; contributor; maintainer
+# 阶段 3 Web3（61–75）：区块链、合约、DeFi、安全，以及怎么用英文把它们讲清楚
+61 | 区块链基础概念 | blockchain; block; node; decentralized; centralized; ledger; consensus; validator; mining; proof of work; proof of stake; immutable; permissionless; trustless; peer-to-peer; mainnet; testnet
+62 | 钱包和密钥 | wallet; wallet address; private key; public key; seed phrase; sign; signature; hot wallet; cold wallet; hardware wallet; custody; self-custody; connect wallet; recover; back up; lose access
+63 | 交易和 Gas | transaction; tx hash; gas; gas fee; gas limit; nonce; confirmation; block explorer; broadcast; mempool; finality; gwei; speed up; network congestion; sender; recipient; on-chain; off-chain
+64 | 智能合约基础 | smart contract; Solidity; EVM; compile; ABI; bytecode; constructor; state variable; mapping; struct; modifier; event; emit; payable; view function; require statement; interact with
+65 | 合约开发流程和工具 | faucet; RPC; provider; chain ID; wei; ether; upgradeable; proxy contract; implementation contract; fuzzing; invariant; mainnet fork; gas optimization; verified contract; local network; deploy script; storage slot
+66 | 代币（Token） | token; ERC-20; fungible; mint; burn; total supply; transfer; allowance; approval; balance; holder; airdrop; vesting; tokenomics; stablecoin; decimals; circulating supply
+67 | NFT 和数字资产 | NFT; non-fungible; ERC-721; metadata; collection; marketplace; royalty; IPFS; floor price; allowlist; reveal; creator; provenance; digital asset; utility; rarity
+68 | DeFi | DeFi; protocol; DEX; liquidity; liquidity pool; swap; slippage; AMM; yield; APY; staking; lending; borrow; collateral; liquidation; oracle; TVL; impermanent loss
+69 | Layer 2、扩容和跨链 | layer 1; layer 2; rollup; optimistic rollup; zero-knowledge proof; bridge; cross-chain; interoperability; sidechain; scaling solution; settlement; sequencer; data availability; EVM-compatible; fraud proof; withdrawal period
+70 | 合约安全和审计 | audit; auditor; exploit; reentrancy; integer overflow; access control; front-running; MEV; rug pull; attack vector; flash loan; finding; bug bounty; drain; multisig; formal verification; timelock
+71 | DApp 前端集成 | dApp; connect button; sign a message; Sign-In with Ethereum; switch network; wrong network; read call; write call; indexer; subgraph; event listener; ENS; user rejected; transaction status; optimistic UI; gasless; account abstraction
+72 | DAO、治理和社区 | DAO; governance; vote; voting power; quorum; delegate; treasury; community; grant; forum; core team; decentralization; incentive; alignment; ambassador; moderator; snapshot
+73 | Web3 行业和市场 | crypto; Bitcoin; Ethereum; altcoin; bull market; bear market; volatile; hype; narrative; adoption; real-world assets; regulation; compliance; KYC; centralized exchange; ecosystem; early stage
+74 | 黑客松和 Web3 社区黑话 | hackathon; team up; pitch; judge; prize; bounty; submission; build in public; side project; gm; WAGMI; DYOR; FOMO; FUD; degen; alpha; IRL
+75 | 给不懂技术的客户讲 Web3 | in simple terms; think of it as; analogy; essentially; under the hood; behind the scenes; middleman; irreversible; user-friendly; onboarding; friction; mainstream; value proposition; pain point; real-world; jargon
+# 阶段 4 求职与接单（76–90）：简历、面试、谈薪，以及自由职业从找客户到交付收款的全流程
+76 | 简历和 LinkedIn | resume; CV; profile; headline; achievement; portfolio; tailor; quantify; keyword; endorsement; open to work; recruiter; job posting; apply; application; cover letter; referral
+77 | 主动联系和拓展人脉 | cold message; networking; mutual connection; warm intro; coffee chat; opportunity; hiring; open position; interested in; a good fit; pick your brain; keep in touch; I came across; refer; worth a shot; hiring manager; no pressure
+78 | 招聘方的初筛电话 | screening call; salary expectation; notice period; start date; full-time; part-time; contract role; relocate; interview process; round; compensation; benefits; equity; take-home assignment; work authorization; team size; tech stack
+79 | 行为面试（STAR 法） | behavioral question; STAR method; situation; outcome; conflict; disagreement; initiative; under pressure; tight deadline; learn from; failure; teamwork; adapt; take the lead; collaborate; tell me about a time; looking back
+80 | 技术面试：边写边说 | think out loud; brute force; optimal; time complexity; space complexity; Big O; data structure; algorithm; array; hash map; recursion; iterate; let me think; off the top of my head; good catch; does that make sense
+81 | 系统设计面试 | functional requirement; non-functional requirement; high-level design; traffic; read-heavy; sharding; replication; high availability; eventual consistency; single point of failure; redundancy; failover; message queue; horizontal scaling; vertical scaling; back-of-the-envelope
+82 | 面试收尾、Offer 和谈薪 | offer; negotiate; counteroffer; base salary; salary range; package; perks; signing bonus; accept; decline; rejection; ghost; thank-you note; competitive; do you have any questions for us; what does success look like; team culture
+83 | 自由职业平台和写提案 | freelance; freelancer; client; proposal; bid; fixed-price; hourly rate; relevant; similar project; rating; testimonial; repeat client; niche; stand out; track record; case study
+84 | 和客户的第一次需求沟通 | discovery call; budget; deliverable; target user; decision maker; existing system; integrate; third-party; launch date; in-house; brief; kickoff; point of contact; iteration; feedback loop; domain knowledge
+85 | 报价和收款 | quote; rate; pricing; invoice; deposit; upfront; milestone; payment terms; net 30; late fee; refund; wire transfer; retainer; billable hours; receipt; tax; paid in crypto
+86 | 合同和工作范围 | contract; agreement; statement of work; NDA; terms and conditions; clause; intellectual property; scope creep; change request; revision; liability; terminate; warranty; confidential; deadline extension; in writing; legally binding
+87 | 向客户汇报进度和坏消息 | weekly update; delay; unfortunately; manage expectations; overpromise; underdeliver; reassure; good news; bad news; sorry for the delay; on schedule; slip; waiting on; as promised; rest assured; proactive
+88 | 应对难缠的客户、学会说“不” | unrealistic; pushback; firm; urgent; demand; complaint; misunderstanding; diplomatic; I'm afraid; what I can do is; I understand your frustration; red flag; walk away; non-negotiable; meet halfway; to be clear
+89 | 项目交付和交接 | delivery; handover; final version; knowledge transfer; training session; support period; post-launch; admin panel; source code; transfer ownership; acceptance; satisfied; follow-on work; it was a pleasure working with you; keep me in mind; don't hesitate to
+90 | 打造个人品牌、做独立开发 | personal brand; indie hacker; solo founder; bootstrap; launch; SaaS; landing page; waitlist; early adopter; revenue; MRR; churn; followers; newsletter; blog post; product-market fit; build an audience
