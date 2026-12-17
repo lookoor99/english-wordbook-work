@@ -1,0 +1,65 @@
+=UNIT 40 | 测试
+
+=GROUP 🐞 | 调试与测试 | 测试的种类
+tip: 测试金字塔：底层大量 unit tests（快、便宜），中间是 integration tests，顶层少量 end-to-end tests（慢、贵，但最接近真实用户）。面试常问：How do you test your code? 就按这三层回答。
+tip: 「写测试」说 write tests，「跑测试」说 run the tests，「加测试」说 add a test for this。test 当动词也行：I tested it on mobile.
+fam: automate → automated → automation；test → testing → tester
+w: unit test | /ˈjuːnɪt test/ | phr. | 单元测试 | 测试单个函数或组件，不连真实网络和数据库。常说 write unit tests、add a unit test for this、All unit tests pass. | I added a unit test for the APR calculation. | 我给年化收益率的计算加了一个单元测试。
+w: integration test | /ˌɪntɪˈɡreɪʃn test/ | phr. | 集成测试 | 测试几个部分一起工作，比如前端加接口、合约加链。Web3 项目里常在本地 fork 的主网上跑。 | Our integration tests run against a local fork of mainnet. | 我们的集成测试是在本地 fork 的主网上跑的。
+w: end-to-end test | /ˌend tu ˈend test/ | phr. | 端到端测试 | 模拟真实用户从头到尾操作，比如用 Playwright 或 Cypress 点浏览器。常简称 E2E test（读 E-to-E）。 | The end-to-end test connects a wallet, stakes, and claims rewards. | 端到端测试会连钱包、质押，再领取奖励。
+w: smoke test | /ˈsmoʊk test/ | phr. | 冒烟测试 | 部署后快速检查最核心的功能能不能用。名字来自硬件：通电后不冒烟就算过。常说 run a quick smoke test in production。 | After the deploy, we run a quick smoke test in production. | 部署之后，我们在生产环境快速做一次冒烟测试。
+w: manual testing | /ˌmænjuəl ˈtestɪŋ/ | phr. | 手动测试 | 人手去点、去试。常说 do some manual testing、I did some manual testing on iOS. 和 automated testing 相对。 | I'll still do some manual testing on mobile before we ship. | 上线前我还是会在手机上手动测一下。
+w: automated | /ˈɔːtəmeɪtɪd/ | adj. | 自动化的 | automated tests、fully automated。动词 automate：Can we automate this? 名词 automation。 | All our end-to-end tests are automated and run on every PR. | 我们所有的端到端测试都是自动化的，每个 PR 都会跑。
+
+=GROUP 🐞 | 调试与测试 | 写测试时用的词
+tip: mock 和 stub 都是「假替身」：stub 只返回固定数据；mock 还会检查「有没有被调用、调了几次、参数对不对」。日常说话里很多人混着用，听到能懂就行。
+tip: 测试文件的结构：一个 test suite 里有多个 test case，每个 test case 里有一个或几个 assertion。fixture 是测试前准备好的固定数据或环境。
+w: test case | /ˈtest keɪs/ | phr. | 测试用例 | 一个具体的测试场景。常说 add a test case for zero balance、cover more test cases。 | I added ten test cases, including zero balance and very large numbers. | 我加了十个测试用例，包括余额为零和超大数字的情况。
+w: assertion | /əˈsɜːrʃn/ | n. | 断言 | 测试里检查结果的那一句，比如 expect(x).toBe(5)。常说 The assertion is wrong. / add an assertion。动词 assert。 | The test failed because of a wrong assertion, not a real bug. | 测试挂了是因为断言写错了，不是真的 bug。
+w: mock | /mɑːk/ | v. / n. | 模拟；mock 对象 | mock the API、mock the price service、a mock wallet。作动词最常见：We mock all network calls in unit tests. | We mock the price service, so the tests don't depend on a real API. | 我们模拟了价格服务，这样测试就不依赖真实的接口。
+w: stub | /stʌb/ | n. / v. | 桩；替身（返回固定数据） | 比 mock 简单，只返回写死的结果：stub out the wallet、a stub that returns a fixed address。 | I use a stub for the wallet that always returns the same address. | 我给钱包用了一个桩，总是返回同一个地址。
+w: fixture | /ˈfɪkstʃər/ | n. | 测试夹具；测试用的固定数据 | 测试前准备好的数据或环境：load the fixtures、a JSON fixture。日常英语里指「固定装置」。 | The test data comes from a fixture file, so the results are always the same. | 测试数据来自一个固定的数据文件，所以结果每次都一样。
+w: test suite | /ˈtest swiːt/ | phr. | 测试套件；整套测试 | suite 读 /swiːt/，和 sweet 同音，不读 suit。常说 run the full test suite、The test suite takes 12 minutes. | The full test suite runs before every deploy. | 每次部署前都会跑一遍完整的测试套件。
+
+=GROUP 🐞 | 调试与测试 | 上线前的质量把关
+tip: 测试结果的说法：All tests pass.（全部通过）/ Two tests are failing.（两个没过）/ CI is green / red.（CI 绿了 / 红了）。注意 pass 是不及物动词，不说 The test is passed。
+tip: QA 读 Q-A，既可以指「质量保证工作」，也可以指人或团队：Let's ask QA. / She's in QA. 美国公司也常说 testers 或 QA engineers。
+w: pass | /pæs/ | v. | 通过（测试） | The test passes. / All tests pass. / a passing test。别说 The test is passed。CI 全过也常说 CI is green. | All the unit tests pass, and CI is green. | 所有单元测试都通过了，CI 也是绿的。
+w: test coverage | /ˈtest ˌkʌvərɪdʒ/ | phr. | 测试覆盖率 | 常说 Our test coverage is around 85%. / increase test coverage。提醒：覆盖率高不等于没 bug，Coverage isn't everything. | Our test coverage is around 85%, but the payment code is close to 100%. | 我们的测试覆盖率大概 85%，但支付相关的代码接近 100%。
+w: QA | /ˌkjuː ˈeɪ/ | abbr. | 质量保证；测试（人员或团队） | Quality Assurance 的缩写。常说 send it to QA、QA found a bug、the QA team。 | QA found two bugs on Android, so we're not shipping today. | 测试在安卓上发现了两个 bug，所以今天不上线了。
+w: sanity check | /ˈsænəti tʃek/ | phr. | 基本检查；快速核对 | 快速确认结果「看起来合理」，不是完整测试。日常也常用：Can you do a quick sanity check on these numbers? | Can you do a quick sanity check on the reward numbers? | 你能快速核对一下奖励的数字吗？
+
+=DIALOGUE
+#40 周五上线前的测试检查 | Nova Labs 周五要上线质押功能，QA 负责人 Zoe 和开发 Felix 在 Slack 语音里过一遍测试情况。
+@ Zoe, Felix
+A: Hey Felix, quick check before Friday's release. How's testing going on the staking feature? | 嗨 Felix，周五上线前快速对一下。质押功能测得怎么样了？
+B: Pretty good. All the {unit tests} {pass}, and our {test coverage} is around 85%. | 挺好的。单元测试全部通过，测试覆盖率大概 85%。
+A: Nice. But coverage isn't everything. Do we have {integration tests} with the real contract? | 不错。不过覆盖率不代表一切。有跟真实合约一起跑的集成测试吗？
+B: Yes. They run against a local fork of mainnet, using Foundry. | 有。用 Foundry 在本地 fork 的主网上跑。
+A: And the APR calculation? That's where bugs {love to hide}. | 那年化收益率的计算呢？bug 最爱藏在那里。
+B: I added ten {test cases} for it, including zero balance and huge numbers. | 我给它加了十个测试用例，包括余额为零和超大数字的情况。
+A: {Love it}. Are you calling a real price API in those tests? | 太好了。那些测试里调的是真实的价格接口吗？
+B: No, I {mock} the price service. And I use a {stub} for the wallet that always returns the same address. | 不是，价格服务我是模拟的。钱包我用了一个桩，总是返回同一个地址。
+A: {Makes sense}. Where does the test data come from? | 合理。测试数据是从哪来的？
+B: From a {fixture} file. Same users and balances every time, so the results are stable. | 从一个固定的数据文件来。每次都是同样的用户和余额，所以结果很稳定。
+~ 端到端和手动测试
+A: What about the full flow? Connect, stake, claim rewards. | 那完整流程呢？连接、质押、领取奖励。
+B: That's covered by the {end-to-end tests}. They're {automated} with Playwright and run on every PR. | 那是端到端测试覆盖的，用 Playwright 自动化了，每个 PR 都会跑。
+A: Great. One of them failed last night, though. | 很好。不过昨晚有一个挂了。
+B: Yeah, a wrong {assertion}. I expected "5.00," but the UI shows "5." I fixed it this morning. | 对，断言写错了。我写的预期是「5.00」，但界面显示的是「5」。今早已经修了。
+A: Okay. I'll still do some {manual testing} on mobile. Automation doesn't catch everything. | 好。我还是会在手机上手动测一下，自动化测试不是什么都能发现。
+B: {Fair enough}. Wallet popups on mobile are {a pain to automate} anyway. | 有道理。反正手机上的钱包弹窗也很难自动化。
+~ 上线当天的计划
+A: So here's the plan for Friday. The full {test suite} runs before the deploy. | 那周五的计划是这样：部署前跑一遍完整的测试套件。
+B: And after the deploy? | 部署之后呢？
+A: A quick {smoke test} in production. Load the page, connect a wallet, and stake a tiny amount. | 在生产环境快速做一次冒烟测试：打开页面、连钱包、质押一点点。
+B: Can I help? I'd like to do a {sanity check} on the reward numbers myself. | 我能帮忙吗？我想自己核对一下奖励的数字。
+A: Please do. {An extra pair of eyes} never hurts. | 好啊。多一双眼睛总没坏处。
+B: Cool. Should I post the plan in the {QA} channel? | 好。要我把计划发到测试频道吗？
+A: Yes, please. And {fingers crossed} for Friday! | 好，麻烦了。周五祝我们好运！
+* All the ... tests pass, and ... | ……测试全部通过了，而且…… | All the unit tests pass, and coverage went up to 90%. | 单元测试全部通过了，覆盖率也提到了 90%。
+* I added a test case for ... | 我给……加了一个测试用例。 | I added a test case for an expired signature. | 我给签名过期的情况加了一个测试用例。
+* We mock ... so the tests don't depend on ... | 我们模拟了……，这样测试就不依赖…… | We mock the RPC calls, so the tests don't depend on the network. | 我们模拟了 RPC 调用，这样测试就不依赖网络。
+* Can you do a quick sanity check on ...? | 你能快速核对一下……吗？ | Can you do a quick sanity check on the migration script? | 你能快速核对一下这个迁移脚本吗？
+* The test failed because of ..., not a real bug. | 测试挂了是因为……，不是真的 bug。 | The test failed because of a timezone issue, not a real bug. | 测试挂了是因为时区问题，不是真的 bug。
+! 面试被问 How do you test your code? 就背这段：I write unit tests for the core logic, and I mock external services like price APIs. I use fixtures so the test data is stable. Integration tests run against a local fork of mainnet. Our end-to-end tests are automated and run on every PR. Before a release, the full test suite must pass. After the deploy, we run a smoke test in production, and QA does some manual testing on mobile. Test coverage helps, but it isn't everything.
