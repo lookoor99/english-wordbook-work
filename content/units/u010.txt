@@ -1,0 +1,69 @@
+=UNIT 10 | 数字、金额和比例怎么读
+
+=GROUP 📈 | 数字与趋势 | 大数字怎么读
+tip: 英文每三位一个单位：thousand（千）、million（百万）、billion（十亿）。中文的「万」和「亿」没有对应的词：1 万 = ten thousand，100 万 = one million，1 亿 = one hundred million。
+tip: 前面有具体数字时，hundred / thousand / million 不加 s：two million dollars；只有表示「成千上万」时才加：millions of users。
+w: hundred | /ˈhʌndrəd/ | num. | 百 | 英式读法中间加 and：three hundred and twenty；美式口语常省略 and：three hundred twenty。 | The fix took about three hundred lines of code. | 这个修复大概改了三百行代码。
+w: thousand | /ˈθaʊznd/ | num. | 千 | th 发 /θ/。「两万」= twenty thousand，「十五万」= one hundred fifty thousand。 | We have twenty thousand users on the waitlist. | 我们的候补名单上有两万个用户。
+w: million | /ˈmɪljən/ | num. | 百万 | 「一千万」= ten million。钱常简写成 $2M，读 two million dollars。 | The protocol has about two million dollars in TVL. | 这个协议的锁仓量大约两百万美元。
+w: billion | /ˈbɪljən/ | num. | 十亿 | 简写 B：$1.5B 读 one point five billion dollars。「一百亿」= ten billion。 | Stablecoins move billions of dollars on-chain every day. | 稳定币每天在链上转移几十亿美元。
+w: number | /ˈnʌmbər/ | n. | 数字；数量 | the number of users 用户数量（后面接复数名词，但整个主语用单数谓语）。a number of 是「一些」。 | The number of daily active users has doubled since March. | 日活用户数从三月以来翻了一倍。
+w: digit | /ˈdɪdʒɪt/ | n. | 位数；（0–9 的）数字 | a six-digit code 六位验证码；a six-figure salary 才是「六位数薪水」，别搞混。 | The verification code has six digits. | 验证码是六位数。
+w: decimal | /ˈdesɪml/ | n. / adj. | 小数；小数点 | 小数点读 point：0.05 读 zero point zero five。decimal place 小数位。 | The price on the chart is off by one decimal place. | 图表上的价格小数点错了一位。
+
+=GROUP 📈 | 数字与趋势 | 百分比、一半、翻倍、四分之一
+tip: 35% 读 thirty-five percent，percent 不加 s。percentage 是「比例」这个概念：a large percentage of our users。
+tip: 「翻倍」说 double，「减半」说 cut in half，「涨到三倍」说 triple。
+w: percent | /pərˈsent/ | n. | 百分之…… | 数字后直接加 percent，不加 s：five percent。重音在后：per-CENT。 | About forty percent of our users are on mobile. | 我们大约百分之四十的用户用手机。
+w: half | /hæf/ | n. / adj. | 一半 | half of the team / half the team 都可以。l 不发音。复数 halves。 | Half the team is on vacation this week. | 团队一半的人这周在休假。
+w: double | /ˈdʌbl/ | v. / adj. | 翻倍；两倍的 | 作动词最常用：Our traffic doubled. 「是……的两倍」也可以说 twice as much。 | Our gas costs doubled after the last update. | 上次更新后我们的 gas 成本翻了一倍。
+w: quarter | /ˈkwɔːrtər/ | n. | 四分之一；季度 | a quarter of 四分之一。也指季度：Q3 = the third quarter。 | A quarter of our revenue comes from the API. | 我们四分之一的收入来自 API。
+
+=GROUP 📈 | 数字与趋势 | 估算和统计
+tip: 不确定的数字前加 about / around / roughly，听起来更专业。对方要准确数字时用 exactly：exactly 12,542。
+tip: at least 是「至少」，at most 是「最多」。估时间常这样说：It'll take at least two days, at most a week.
+w: roughly | /ˈrʌfli/ | adv. | 大约；粗略地 | gh 读 /f/。roughly speaking 粗略地说。口语里和 about 差不多。 | It'll take roughly two weeks, maybe less. | 大概需要两周，也可能少一点。
+w: approximately | /əˈprɑːksɪmətli/ | adv. | 大约 | 比 about / roughly 正式，常用在报告和邮件里；缩写 approx.。 | The migration will take approximately three hours. | 迁移大约需要三个小时。
+w: at least | /ət ˈliːst/ | phr. | 至少 | 还能表示「至少还好」：At least nobody lost any money. | We need at least two reviewers for every smart contract PR. | 每个智能合约的 PR 至少需要两个人审。
+w: at most | /ət ˈmoʊst/ | phr. | 最多 | 给上限时用，常放句尾：It'll take an hour at most. | The call will be thirty minutes at most. | 这个会最多三十分钟。
+w: total | /ˈtoʊtl/ | n. / adj. | 总数；总共的 | in total 总共；the total cost 总成本。 | In total, we fixed forty-two bugs this sprint. | 这个 sprint 我们总共修了 42 个 bug。
+w: average | /ˈævərɪdʒ/ | n. / adj. | 平均；平均数 | on average 平均来说；average response time 平均响应时间。别和 median（中位数）搞混。 | Our average response time is about two hundred milliseconds. | 我们的平均响应时间大约 200 毫秒。
+
+=DIALOGUE
+#10 给客户念出仪表盘上的数字 | 自由开发者 Kevin 给迪拜的客户 Omar 做了一个 DeFi 数据仪表盘，在电话里把上个月的关键数据讲给他听。
+@ Omar, Kevin
+A: Hi Kevin! Could you {walk me through} last month's numbers? | 嗨 Kevin！能带我过一下上个月的数据吗？
+B: Sure. I'm sharing my screen now. Can you see the dashboard? | 好的，我现在共享屏幕。你能看到仪表盘吗？
+A: Yep, I can see it. | 嗯，看到了。
+B: Great. So first, TVL is two point four million dollars. | 好。首先，锁仓量是 240 万美元。
+A: Nice. What was it the month before? | 不错。上个月是多少？
+B: About one point two million. So it doubled in one month. | 大约 120 万。所以一个月翻了一倍。
+A: Wow, {that's huge}. How many users do we have now? | 哇，这涨得太多了。我们现在有多少用户？
+B: Twelve thousand five hundred active wallets, roughly. | 活跃钱包大约一万两千五百个。
+A: Hmm, I'll need the exact number for investors. | 嗯，给投资人的话我需要准确数字。
+B: No problem. It's twelve thousand five hundred and forty-two. I'll put it in the report. | 没问题，是一万两千五百四十二个。我会写进报告里。
+~ 比例和平均值
+A: Great. What percent of users came back after the first week? | 好。第一周之后有百分之多少的用户回来了？
+B: About thirty-five percent. And half of all users are from Asia. | 大约百分之三十五。另外一半的用户来自亚洲。
+A: Interesting. What's the average deposit? | 有意思。平均存款是多少？
+B: Around eight hundred dollars. But {keep in mind}, a few whales push that number up. | 八百美元左右。不过要注意，有几个大户把这个数拉高了。
+A: Ah, right. The big wallets. | 哦对，那几个大钱包。
+B: Exactly. {In total}, the protocol earned forty-one thousand dollars in fees. | 没错。总的来说，协议一共赚了四万一千美元的手续费。
+A: And a quarter of that went to stakers, right? | 其中四分之一给了质押者，对吧？
+B: Yes. That's ten thousand two hundred and fifty dollars. | 对，就是一万零二百五十美元。
+~ 小心小数点
+A: Oh, one thing. The token price says zero point zero zero three. Is that right? | 哦，有个问题。代币价格显示的是 0.003，这对吗？
+B: {Good catch}. That's a decimal bug. It should be zero point zero three. | 发现得好。是小数点的 bug，应该是 0.03。
+A: And the volume card says forty-five thousand. I think it's missing some digits. | 还有交易量卡片上写的是四万五千，我觉得少了几位数。
+B: You're right. It should be forty-five million. The card can't fit big numbers yet. | 你说得对，应该是四千五百万。那个卡片现在还放不下大数字。
+A: Ha, please fix that. We're aiming for one billion in volume someday! | 哈，快修一下。我们的目标可是有一天交易量做到十亿！
+B: Ha, {I like the ambition}. The fix will take two hours at most. | 哈，我喜欢这个野心。修这个最多两个小时。
+A: Perfect. Can you also add a forecast for next month? Just approximately. | 很好。你能再加一个下个月的预测吗？大概就行。
+B: Sure. If the trend holds, we'll reach at least three million in TVL. | 好的。如果趋势保持，锁仓量至少能到三百万。
+A: {Fingers crossed}. Thanks, Kevin! | 祈祷吧。谢谢 Kevin！
+* It's about ..., up from ... | 大约是……，比之前的……涨了 | Our TVL is about two million, up from one point five million last month. | 我们的锁仓量大约两百万，上个月是一百五十万。
+* About ... percent of ... | 大约百分之……的…… | About sixty percent of our users connect with MetaMask. | 大约百分之六十的用户用 MetaMask 连接。
+* ... doubled in ... | ……在……之内翻了一倍 | Our daily transactions doubled in two weeks. | 我们的日交易量两周内翻了一倍。
+* It'll take at least ..., at most ... | 至少要……，最多…… | It'll take at least three days, at most a week. | 至少要三天，最多一周。
+* In total, ... | 总共…… | In total, we spent four thousand dollars on the audit. | 审计我们总共花了四千美元。
+! 「万」和「亿」换算口诀：1 万 = ten thousand，10 万 = one hundred thousand，100 万 = one million，1000 万 = ten million，1 亿 = one hundred million，10 亿 = one billion。汇报模板：TVL is roughly 2.4 million dollars, double last month. In total, we earned 41 thousand dollars in fees, and a quarter of that went to stakers.
