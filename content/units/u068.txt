@@ -1,0 +1,72 @@
+=UNIT 68 | DeFi
+
+=GROUP 💸 | 代币与 DeFi | DEX 和兑换：没有订单簿的交易所
+tip: 给 Web2 朋友讲 DeFi 的一句话：It's financial apps, like exchanges and loans, but the "bank" is a set of smart contracts that anyone can use.
+tip: DeFi 读作 DEE-fye（/ˈdiːfaɪ/），不读 D-E-F-I。DEX 读作 /deks/，一个音节。AMM 读字母 A-M-M。
+fam: liquid → liquidity → liquidity pool → liquidity provider (LP)
+w: DeFi | /ˈdiːfaɪ/ | n. | 去中心化金融 | Decentralized Finance。常说 DeFi protocols、DeFi users、the DeFi space。跟传统金融对比时说 TradFi。 | I want to move from e-commerce into DeFi. | 我想从电商转到 DeFi 方向。
+w: protocol | /ˈproʊtəkɔːl/ | n. | 协议（DeFi 项目） | 在 Web3 里 protocol 基本等于「一个 DeFi 项目及其合约」，比如 Aave、Uniswap 都叫 protocol。常说 the protocol's fees、a lending protocol。 | Aave is one of the biggest lending protocols. | Aave 是最大的借贷协议之一。
+w: DEX | /deks/ | abbr. | 去中心化交易所 | Decentralized Exchange，比如 Uniswap、Curve。对应的中心化交易所叫 CEX（读 /seks/，所以很多人更愿意说 centralized exchange）。 | We route every swap through the DEX with the best price. | 每一笔兑换我们都走价格最好的 DEX。
+w: AMM | /ˌeɪ em ˈem/ | abbr. | 自动做市商 | Automated Market Maker，用公式（比如 x * y = k）而不是订单簿来定价。Uniswap 是最经典的 AMM。 | An AMM prices tokens with a formula, not an order book. | 自动做市商用公式而不是订单簿来给代币定价。
+w: swap | /swɑːp/ | n. / v. | 兑换 | 在 DEX 上把一种代币换成另一种：swap ETH for USDC。注意介词：swap A for B。 | I swapped ETH for USDC to pay the invoice. | 我把 ETH 换成 USDC 来付这张发票。
+w: liquidity | /lɪˈkwɪdəti/ | n. | 流动性 | 池子里有多少钱可供交易。流动性低，大单就会严重影响价格。常说 low liquidity、add liquidity、provide liquidity；提供者叫 liquidity provider（LP）。 | The token has very low liquidity, so big trades move the price a lot. | 这个代币流动性很低，所以大单会让价格波动很大。
+w: liquidity pool | /lɪˈkwɪdəti puːl/ | phr. | 流动性池 | 装着两种（或多种）代币的合约，用户和它交易。常简称 pool：the ETH/USDC pool。 | We added $50k to the ETH/USDC liquidity pool. | 我们往 ETH/USDC 流动性池里加了 5 万美元。
+w: slippage | /ˈslɪpɪdʒ/ | n. | 滑点 | 预期价格和实际成交价之间的差。DEX 界面上可以设 slippage tolerance（滑点容忍度），设太高容易被夹（sandwich attack）。 | Set your slippage to 0.5%. Anything higher is risky. | 把滑点设成 0.5%，再高就有风险了。
+w: impermanent loss | /ɪmˌpɜːrmənənt ˈlɔːs/ | phr. | 无常损失 | 做 LP 时，两种代币价格偏离，导致的结果比单纯持有更差。价格回来损失就消失，所以叫 impermanent，但离场时会变成真的损失。 | Impermanent loss ate most of my trading fees. | 无常损失吃掉了我大部分的手续费收益。
+
+=GROUP 💸 | 代币与 DeFi | 借贷、抵押和清算
+tip: DeFi 借贷都是超额抵押：存 100 美元的 ETH，可能只能借 70 美元的 USDC。ETH 跌了，抵押率不够，就会被 liquidation。
+tip: borrow 和 lend 方向别搞反：borrow FROM（借入），lend TO（借出）。I borrowed USDC from Aave. / Aave lends USDC to users.
+fam: lend → lender → lending；borrow → borrower；liquid → liquidate → liquidation
+w: lending | /ˈlendɪŋ/ | n. | 借贷；出借 | lending protocol、lending market、lending rate。用户存款给别人借、赚利息，也叫 supply。 | We're building a lending dashboard for Aave users. | 我们在给 Aave 用户做一个借贷仪表盘。
+w: borrow | /ˈbɑːroʊ/ | v. | 借入 | borrow USDC against your ETH（用 ETH 抵押借 USDC）。注意 against 这个介词，非常地道。 | You can borrow USDC against your ETH without selling it. | 你可以用 ETH 作抵押借 USDC，不用卖掉它。
+w: collateral | /kəˈlætərəl/ | n. | 抵押品 | 不可数：post collateral、add more collateral、collateral ratio（抵押率）。重音在第二个音节：col-LAT-er-al。 | Add more collateral, or your position might get liquidated. | 多加点抵押品，不然你的仓位可能会被清算。
+w: liquidation | /ˌlɪkwɪˈdeɪʃn/ | n. | 清算 | 抵押不足时，协议把你的抵押品卖掉还债，还要收一笔罚金。动词 get liquidated。市场暴跌时会出现 a wave of liquidations。 | ETH dropped 20% and triggered a wave of liquidations. | ETH 跌了 20%，引发了一波清算。
+w: oracle | /ˈɔːrəkl/ | n. | 预言机 | 把链外数据（主要是价格）送上链的服务，最常用的是 Chainlink。预言机被操纵是 DeFi 被攻击的主要原因之一。 | The protocol uses a Chainlink oracle for the ETH price. | 这个协议用 Chainlink 预言机获取 ETH 价格。
+
+=GROUP 📈 | 数字与趋势 | 收益和数据：APY、质押和 TVL
+tip: APR 不算复利，APY 算复利，所以同样的利率 APY 看起来更高。做产品时一定标清楚是哪一个，并提醒用户收益是浮动的：Rates are variable。
+tip: TVL 读字母 T-V-L，全称 total value locked。它受币价影响很大，币价涨了 TVL 自然就涨，不一定代表用户变多。
+w: yield | /jiːld/ | n. | 收益 | DeFi 里指存款、质押、做 LP 赚到的回报。yield farming 收益耕作。看到异常高的 yield 要先问 Where does the yield come from? | Where does the yield actually come from? | 这个收益到底是从哪儿来的？
+w: APY | /ˌeɪ piː ˈwaɪ/ | abbr. | 年化收益率（含复利） | Annual Percentage Yield。常说 It's paying 5% APY。和 APR（不含复利）区分开。 | The vault shows 8% APY, but it changes every day. | 这个金库显示年化 8%，不过每天都在变。
+w: staking | /ˈsteɪkɪŋ/ | n. | 质押 | 把 ETH 等代币锁起来帮助网络出块并获得奖励。还有 liquid staking（流动性质押，如 Lido 的 stETH）。动词 stake ETH。 | Staking ETH pays around 3% a year right now. | 质押 ETH 现在一年大概能拿 3% 的收益。
+w: TVL | /ˌtiː viː ˈel/ | abbr. | 总锁仓价值 | Total Value Locked，协议里锁着多少资产，常用来衡量 DeFi 项目规模，DefiLlama 上能查到。 | Our TVL crossed $100 million last week. | 我们的总锁仓价值上周突破了 1 亿美元。
+
+=DIALOGUE
+#68 给设计师讲 DeFi 仪表盘 | 设计师 Ben 要给一个 DeFi 资产仪表盘画界面，但他之前只做过银行 App。开发 Nadia 在 Zoom 上共享 Figma，一屏一屏给他讲每个数字是什么意思。
+@ Ben, Nadia
+A: Okay, {I'll be honest}. I've designed banking apps, but DeFi is totally new to me. | 好，我实话实说。我做过银行 App 的设计，但 DeFi 对我来说是全新的。
+B: No worries. DeFi is basically banking apps, but the bank is a set of smart contracts. | 没关系。DeFi 基本上就是银行 App，只不过银行变成了一组智能合约。
+A: And each app is called a protocol? | 每个应用就叫一个协议？
+B: Right. Like Uniswap or Aave. Our dashboard shows a user's positions across all of them. | 对，比如 Uniswap 或 Aave。我们的仪表盘把用户在这些协议里的仓位都展示出来。
+A: Let's start with the swap screen. | 我们先从兑换页开始。
+B: Sure. Uniswap is a DEX, a decentralized exchange. There's no order book. It's an AMM. | 好。Uniswap 是一个 DEX，就是去中心化交易所。它没有订单簿，是一个自动做市商。
+A: Meaning? | 意思是？
+B: Prices come from a formula. Users trade against a liquidity pool, a big pot of two tokens. | 价格是公式算出来的。用户和一个流动性池交易，池子就是装着两种代币的大锅。
+A: Who puts the tokens in the pot? | 谁往锅里放代币？
+B: Liquidity providers. They earn a fee on every trade. | 流动性提供者。每笔交易他们都能赚手续费。
+A: Then what's this slippage warning? | 那这个滑点警告是什么？
+B: Big trades move the price. Slippage is the gap between the price you see and the price you get. | 大单会推动价格。滑点就是你看到的价格和实际成交价之间的差距。
+~ 收益和风险
+A: Okay. Next card: yield. Users want to see their APY. | 好。下一张卡片：收益。用户想看他们的年化收益率。
+B: Yep. Make it big, but add a tooltip. Those numbers change every day. | 对。字体可以大一点，但加个提示，这些数字每天都在变。
+A: What about impermanent loss? A user asked about it. | 那无常损失呢？有个用户问过。
+B: That's when the two token prices move apart. LPs can end up with less than if they'd just held. | 就是两种代币价格走势分开的时候，做 LP 的人最后可能比单纯拿着币还亏。
+A: {Ouch}. Should we show that? | 好惨。我们要展示这个吗？
+B: Definitely. Hiding risks is {how people get burned}. | 一定要。隐藏风险就是让用户吃大亏的原因。
+A: And staking? Is that risky too? | 那质押呢？也有风险吗？
+B: Less so. Users lock ETH to help secure the network and earn rewards. It's simpler. | 风险小一些。用户锁定 ETH 帮助保护网络并获得奖励，比较简单。
+~ 借贷页面
+A: Last screen: lending. | 最后一屏：借贷。
+B: Users deposit collateral, like ETH, and borrow stablecoins against it. | 用户存入 ETH 之类的抵押品，然后以它为抵押借稳定币。
+A: What if ETH crashes? | 要是 ETH 暴跌呢？
+B: Then they face liquidation. The protocol sells their collateral to repay the loan. | 那他们就会被清算。协议会卖掉他们的抵押品来还贷款。
+A: {Yikes}. How does the protocol even know the price? | 天哪。协议怎么知道价格的？
+B: From an oracle, usually Chainlink. It brings real prices on-chain. | 通过预言机，一般是 Chainlink。它把真实价格带到链上。
+A: Got it. And this TVL number in the header? | 明白了。那头部这个 TVL 数字呢？
+B: Total value locked. Bigger isn't always better, but {people love that number}. | 总锁仓价值。不一定越大越好，但大家就是爱看这个数字。
+* ... is basically ..., but ... | ……基本上就是……，只不过…… | A DAO is basically a company, but the rules live in smart contracts. | DAO 基本上就是一个公司，只不过规则写在智能合约里。
+* ... is the gap between ... and ... | ……就是……和……之间的差距 | Latency is the gap between the click and the response. | 延迟就是点击和响应之间的时间差。
+* Hiding ... is how people get burned. | 隐藏……就是让人吃亏的原因 | Hiding fees is how people get burned. | 隐藏费用就是让人吃亏的原因。
+* What if ...? | 要是……怎么办？ | What if the oracle goes down? | 要是预言机挂了怎么办？
+! 一分钟 DeFi 地图：A DeFi protocol is a set of contracts. On a DEX (an AMM), you swap against a liquidity pool; low liquidity means more slippage, and LPs face impermanent loss. In lending, you post collateral and borrow against it; an oracle gives the price, and if it drops, liquidation. Yield is shown as APY. Staking secures the network. TVL shows the size.
