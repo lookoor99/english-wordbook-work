@@ -1,0 +1,71 @@
+=UNIT 71 | DApp 前端集成
+
+=GROUP 🧑‍💻 | 编码与工具 | 连钱包、切网络、签名登录
+tip: dApp 的第一步永远是：点 connect button → 检查是不是 wrong network → 让用户 switch network → sign a message 登录。和同事沟通时把这几步的英文说法练熟。
+tip: 给用户写文案要短、要安抚：Wrong network. Switch to Base to continue. / Sign a message to verify it's you. This won't cost any gas.
+fam: sign → signature → signer；SIWE = Sign-In with Ethereum（EIP-4361）
+w: dApp | /ˈdiː æp/ | n. | 去中心化应用 | 读作 D-app。写法 dApp、dapp、DApp 都常见。指「前端 + 合约」整体，不只是合约；口语里团队内部也常直接说 the app。 | Our dApp works on Base and Arbitrum, but most of our users are on Base. | 我们的 dApp 支持 Base 和 Arbitrum，不过大部分用户都在 Base 上。
+w: connect button | /kəˈnekt ˌbʌtn/ | phr. | 连接钱包按钮 | 也叫 the Connect Wallet button。常用现成组件，比如 RainbowKit 的 ConnectButton。说 click the connect button，别漏掉 the。 | Can we move the connect button to the top right? Nobody can find it. | 能不能把连接钱包按钮挪到右上角？大家都找不到。
+w: wrong network | /ˌrɔːŋ ˈnetwɜːrk/ | phr. | 网络不对；连错链 | 介词用 on：You're on the wrong network，不说 in the wrong network。按钮上常直接写 Wrong network。 | Half of our support tickets are just users on the wrong network. | 我们一半的客服工单其实就是用户连错了网络。
+w: switch network | /ˌswɪtʃ ˈnetwɜːrk/ | phr. | 切换网络 | 按钮文案写 Switch network；口语更常说 switch networks / switch to Base / switch chains。wagmi 里对应 useSwitchChain。 | If the user is on mainnet, we show a banner that asks them to switch networks. | 如果用户在主网上，我们就显示一个横幅，提示他们切换网络。
+w: sign a message | /ˌsaɪn ə ˈmesɪdʒ/ | phr. | 签名一条消息 | 签名不上链、不花 Gas，和 send a transaction 要分清。很多用户以为签名要花钱，文案里一定要写 This won't cost any gas。 | Users just sign a message to log in. It's free, and nothing goes on-chain. | 用户只要签名一条消息就能登录。免费，而且什么都不会上链。
+w: Sign-In with Ethereum | /ˌsaɪn ɪn wɪð iˈθiːriəm/ | phr. | 以太坊登录（SIWE） | 标准是 EIP-4361，口语简称 SIWE，读作 "sigh-wee"。流程：后端发 nonce，前端让用户签名，后端验签后建立 session。 | We added Sign-In with Ethereum, so users don't need a password anymore. | 我们加了以太坊登录，用户再也不需要密码了。
+w: ENS | /ˌiː en ˈes/ | abbr. | 以太坊域名服务 | Ethereum Name Service，把 0x 地址变成 kevin.eth 这样的名字。显示用户时先做反向解析（reverse resolution），没有 ENS 名再显示缩短的地址。 | Let's show their ENS name if they have one, and a short address if they don't. | 有 ENS 名就显示 ENS 名，没有就显示缩短的地址。
+
+=GROUP 🧑‍💻 | 编码与工具 | 读合约、写合约、盯交易
+tip: read call 和 write call 是前端最基本的分类：读不要钱、不要钱包；写要用户确认、要付 Gas、要等确认。wagmi 里分别是 useReadContract 和 useWriteContract。
+tip: 交易状态一般说三个词：pending（等待中）、confirmed（已确认）、failed / reverted（失败 / 回滚）。
+w: read call | /ˈriːd ˌkɔːl/ | phr. | 读调用（只读合约调用） | 调用 view / pure 函数：不发交易、不花 Gas、不需要钱包签名。很多读调用可以用 multicall 合并成一次请求。 | Pool stats are just read calls, so they load even before the wallet is connected. | 池子数据只是读调用，所以钱包还没连上就能加载出来。
+w: write call | /ˈraɪt ˌkɔːl/ | phr. | 写调用（发交易改状态） | 会修改链上状态，需要用户在钱包里确认并付 Gas。团队里也常简单说 a write 或 a transaction。 | Every write call needs a confirmation in the wallet, so keep the steps to a minimum. | 每个写调用都要在钱包里确认一次，所以步骤越少越好。
+w: transaction status | /trænˈzækʃn ˌsteɪtəs/ | phr. | 交易状态 | 前端常用 useWaitForTransactionReceipt 拿回执来判断。复数 statuses。和用户沟通：You can check the transaction status on Etherscan。 | We wait for the receipt and update the transaction status in the toast. | 我们等交易回执，然后在提示框里更新交易状态。
+w: user rejected | /ˌjuːzər rɪˈdʒektɪd/ | phr. | 用户拒绝了（签名或交易） | 钱包报错原文是 User rejected the request.（错误码 4001，viem 里是 UserRejectedRequestError）。这不是 bug，不要弹红色报错，安静地恢复按钮就行。 | If the user rejected the request, don't show an error. Just reset the button. | 如果用户拒绝了请求，不要弹错误，把按钮恢复就行。
+w: optimistic UI | /ˌɑːptɪˈmɪstɪk ˌjuː ˈaɪ/ | phr. | 乐观更新界面 | 先假设会成功、马上更新界面，失败再回滚。Web3 里交易可能失败或被替换，所以一般标成 pending，而不是直接显示「成功」。 | We use optimistic UI for likes and comments, but never for payments. | 点赞和评论我们用乐观更新，但付款绝对不用。
+
+=GROUP 🏗️ | 架构与设计 | 链上数据和免 Gas 体验
+tip: 历史数据不要在浏览器里一个个区块去扫：用 indexer（The Graph 的 subgraph、Ponder、Envio、Goldsky 等）先把事件存进数据库，前端一次查询就够。
+tip: gasless 不是 Gas 消失了，而是换人付。现在主流做法是 account abstraction（ERC-4337）的 paymaster 代付；2025 年 Pectra 升级后，EIP-7702 也让普通钱包能临时拥有智能账户的能力。
+fam: index → indexer → indexing；abstract → abstraction
+w: indexer | /ˈɪndeksər/ | n. | 索引器 | 监听链上事件，存进数据库，方便前端查询历史数据。常见搭配：run an indexer, the indexer is lagging（索引落后了）。 | Don't loop over every block in the browser. We need an indexer for this. | 别在浏览器里一个个区块地遍历，这个需要索引器。
+w: subgraph | /ˈsʌbɡræf/ | n. | 子图（The Graph 上的索引） | 部署在 The Graph 上，用 GraphQL 查询。常说 deploy a subgraph, query the subgraph, the subgraph is out of sync（数据不同步）。 | The subgraph is about ten blocks behind, so new trades show up a bit late. | 子图落后了大约十个区块，所以新交易会晚一点显示。
+w: event listener | /ɪˈvent ˌlɪsənər/ | phr. | 事件监听器 | 前端开发很熟的词；在 Web3 里指监听合约事件（logs），比如 viem 的 watchContractEvent。别忘了组件卸载时取消订阅（unsubscribe）。 | I added an event listener for the Transfer event, so the balance updates in real time. | 我给 Transfer 事件加了一个事件监听器，所以余额会实时更新。
+w: gasless | /ˈɡæsləs/ | adj. | 免 Gas 的 | 用户自己不付 Gas，由项目方代付（sponsor）。常说 gasless transactions、a gasless experience。 | We sponsor the first five transactions, so onboarding is completely gasless. | 我们代付前五笔交易，所以新用户上手完全不用付 Gas。
+w: account abstraction | /əˈkaʊnt æbˈstrækʃn/ | phr. | 账户抽象 | 一般指 ERC-4337：用智能合约钱包代替普通账户，支持 paymaster 代付 Gas、批量交易、社交恢复。口语简称 AA，读字母 A-A。 | With account abstraction, we can batch the approve and the swap into one click. | 有了账户抽象，我们可以把授权和兑换合并成一次点击。
+
+=DIALOGUE
+#71 测试版 dApp 走查 | 产品负责人 Tom 在试用支付 dApp 的测试版，和前端开发 Yuki 开视频，一边点一边提问。
+@ Tom, Yuki
+A: Hey Yuki, I'm {playing around with} the staging build of the dApp. Got a few questions. | 嘿 Yuki，我在试 dApp 的测试版，有几个问题。
+B: Sure, {go ahead}. I'll share my screen too. | 好，你问吧。我也共享一下屏幕。
+A: So I clicked the connect button, and MetaMask showed a big warning. Is that normal? | 我点了连接按钮，MetaMask 弹出一个大警告。这正常吗？
+B: Oh, you're on the wrong network. Staging runs on Base Sepolia. | 哦，你连错网络了。测试环境跑在 Base Sepolia 上。
+A: Ha, {my bad}. Can the app just fix it for me? | 哈，我的错。应用能直接帮我切吗？
+B: Yep. See the banner? Click "Switch network" and the wallet does the rest. | 可以。看到那个横幅了吗？点「切换网络」，剩下的钱包会搞定。
+A: Nice. Now it's asking me to sign a message. Will that cost me gas? | 不错。现在它让我签名一条消息。这要花 Gas 吗？
+B: Nope, it's free. That's Sign-In with Ethereum. It just proves you own the address. | 不用，免费的。这是以太坊登录，只是证明这个地址是你的。
+A: Got it. And it shows "tom.eth" instead of my address. Cool. | 明白了。而且它显示「tom.eth」而不是我的地址，酷。
+B: Right. We look up your ENS name. If there isn't one, we show a short address. | 对，我们会查你的 ENS 名。没有的话就显示缩短的地址。
+~ 发交易，盯状态
+A: Okay, let me try a payment. Oops, I hit reject by accident. Now there's a big red error. | 好，我试一笔付款。哎呀，我不小心点了拒绝，现在有个大红色报错。
+B: Ah, {that's on me}. If the user rejected the request, we should just reset the button. | 啊，这是我的问题。如果用户拒绝了请求，我们应该直接把按钮恢复。
+A: Trying again. Confirmed in the wallet... and the list updated right away. | 再试一次。钱包里确认了……列表马上就更新了。
+B: That's optimistic UI. We add the payment as "pending" before it's confirmed. | 那是乐观更新。交易确认之前，我们先把这笔付款显示成「待处理」。
+A: And what if it fails? | 那要是失败了呢？
+B: We watch the transaction status. If it fails, we remove it and show a retry button. | 我们会盯着交易状态。失败的话就把它移掉，显示一个重试按钮。
+A: {Makes sense}. Why do the pool stats load before I even connect? | 有道理。为什么我还没连钱包，池子数据就加载出来了？
+B: Those are read calls. No wallet needed. Only write calls need a signature. | 那些是读调用，不需要钱包。只有写调用才需要签名。
+~ 历史数据和免 Gas
+A: Last thing. The payment history page {takes forever} to load. | 最后一件事。付款历史页面加载要好久。
+B: Yeah, I know. Right now an event listener fills it in the browser. That doesn't scale. | 对，我知道。现在是浏览器里的事件监听器在填数据，这样撑不住。
+A: So what's the fix? | 那怎么解决？
+B: An indexer. I'd deploy a subgraph, so we can load the whole history with one query. | 用索引器。我打算部署一个子图，这样一次查询就能拿到全部历史。
+A: Sounds good. Oh, and clients keep asking. Can we make it gasless for their customers? | 听起来不错。哦对了，客户一直在问：能不能让他们的顾客不用付 Gas？
+B: We can, with account abstraction. A paymaster pays the gas, and we cover the cost. | 可以，用账户抽象。由 paymaster 付 Gas，费用我们来出。
+A: How long would that take? | 那要多久？
+B: {Ballpark}, two weeks. Let me write it up and {get back to you} tomorrow. | 粗略估计两周。我写个方案，明天回复你。
+A: Perfect. Great work, Yuki. This already feels way smoother. | 完美。干得好 Yuki，现在已经顺多了。
+* That's ... It just ... | 那是……，它只是…… | That's a read call. It just fetches the price from the contract. | 那是一个读调用，它只是从合约里取价格。
+* If the user ..., we should just ... | 如果用户……，我们直接……就好 | If the user closes the modal, we should just keep their form data. | 如果用户关掉弹窗，我们直接保留他们填的表单数据就好。
+* Right now ... That doesn't scale. | 现在是……，这样撑不住 | Right now we load every NFT one by one. That doesn't scale. | 现在我们是一个个加载 NFT，这样撑不住。
+* Ballpark, ... | 粗略估计…… | Ballpark, it'll take three days, including tests. | 粗略估计三天，包括测试。
+* Let me write it up and get back to you ... | 我写个方案，……回复你 | Let me write it up and get back to you by Friday. | 我写个方案，周五前回复你。
+! 一个 dApp 的完整用户流程，开会时照着说：Click the connect button. On the wrong network? Switch network. Then sign a message (Sign-In with Ethereum, free). Read calls load data without a wallet. A write call needs a confirmation. Optimistic UI shows "pending", we watch the transaction status, and if the user rejected it, we just reset the button.
