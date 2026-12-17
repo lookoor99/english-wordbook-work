@@ -1,0 +1,67 @@
+=UNIT 54 | 结对编程：一起看代码
+
+=GROUP 🤝 | 会议与协作 | 结对时的口令
+tip: 结对编程里，打字的人叫 driver，在旁边看、出主意的人叫 navigator。常见开场：Do you want to drive, or should I? / You drive, I'll navigate.
+tip: 远程结对最常用的几句「指挥」：Can you zoom in a bit? / Scroll up a little. / Go to line 42. / Hold on, go back. / Okay, go ahead.
+fam: drive → driver；navigate → navigator
+w: pair programming | /ˌper ˈproʊɡræmɪŋ/ | phr. | 结对编程 | 动词常说 pair：Want to pair on this? / Let's pair this afternoon. 远程时一般开 Zoom 共享屏幕，或者用 VS Code Live Share。 | We do pair programming every Tuesday to share knowledge. | 我们每周二做结对编程，互相分享知识。
+w: driver | /ˈdraɪvər/ | n. | （结对时）负责打字的人 | 和 navigator 相对。动词用 drive：Can you drive? I'll navigate. 轮流做 driver 叫 switch / swap roles。 | You're the driver today, so you type and I'll guide you. | 今天你来打字，我在旁边给你指路。
+w: hold on | /ˌhoʊld ˈɑːn/ | phr. | 等一下 | 打断对方的礼貌口头语，和 hang on / wait a sec 意思一样。比直接说 Stop! 自然得多。 | Hold on, can you go back to the previous file? | 等一下，你能回到上一个文件吗？
+w: go ahead | /ˌɡoʊ əˈhed/ | phr. | 继续吧；你说 / 你做吧 | 同意对方做某事，或让对方先说：Go ahead, you first. 会议里两人同时开口时也很常用。 | Looks good to me. Go ahead and run the tests. | 我看没问题，你跑一下测试吧。
+w: scroll up | /ˌskroʊl ˈʌp/ | phr. | 往上滚动 | 反义 scroll down。常加程度：scroll up a bit / a little more。 | Can you scroll up a bit? I want to see the imports. | 能往上滚一点吗？我想看看 import 那部分。
+w: zoom in | /ˌzuːm ˈɪn/ | phr. | 放大 | 共享屏幕时字太小，最常用这句：Could you zoom in a little? 反义 zoom out。注意 zoom 也是视频软件名，别混。 | Could you zoom in a little? The font is tiny on my screen. | 你能放大一点吗？我这边字太小了。
+w: line | /laɪn/ | n. | （代码的）行 | 介词用 on：on line 42。说范围：lines 10 to 20。PR 评论里常说 this line / the line above。 | The error is on line 42, inside the second if statement. | 错误在第 42 行，第二个 if 语句里面。
+
+=GROUP 🧑‍💻 | 编码与工具 | 说代码：函数、变量、参数、返回值
+tip: argument 和 parameter 的区别：定义函数时写的是 parameter（形参），调用时传进去的值是 argument（实参）。口语里很多人混用，但面试时分清会加分。
+tip: 描述函数，一个句式就够：This function takes ___ and returns ___. 例如 It takes a user ID and returns a promise.
+w: function | /ˈfʌŋkʃn/ | n. | 函数 | 常说 call a function（调用）、pass ... to a function（传给函数）、a helper function（辅助函数）。口语也简称 fn。 | This function takes a wallet address and returns the balance. | 这个函数接收一个钱包地址，返回余额。
+w: variable | /ˈveriəbl/ | n. | 变量 | 重音在前：VAR-i-a-ble。环境变量 environment variable / env var。命名差的变量常被评论：This variable name isn't very clear. | Let's store the result in a variable, so we don't call the API twice. | 我们把结果存到一个变量里，这样就不用调两次 API。
+w: argument | /ˈɑːrɡjumənt/ | n. | （函数的）参数；实参 | 注意拼写：argument，没有 e。常说 pass an argument、takes two arguments。另一个意思是「争论」，看上下文。 | The function takes two arguments: the token address and the amount. | 这个函数接收两个参数：代币地址和数量。
+w: return | /rɪˈtɜːrn/ | v. / n. | 返回；返回值 | It returns null. / What does it return? early return 提前返回（用来减少嵌套）。return value 返回值。 | If the user isn't logged in, just return early. | 如果用户没登录，直接提前返回。
+w: callback | /ˈkɔːlbæk/ | n. | 回调函数 | pass a callback、the callback is called when...。JS 老代码里的 callback hell（回调地狱）现在多用 async/await 解决。 | You can pass a callback that runs when the transaction is confirmed. | 你可以传一个回调函数，交易确认后它就会执行。
+w: condition | /kənˈdɪʃn/ | n. | 条件 | if condition、the condition is true / false。复杂条件常被建议抽成变量：Can we name this condition? | This condition is always true, so the else branch never runs. | 这个条件永远为真，所以 else 分支永远不会执行。
+w: loop | /luːp/ | n. / v. | 循环；遍历 | for loop、while loop；动词 loop through / loop over：loop over the array。infinite loop 死循环。 | We're calling the API inside a loop. That's why it's so slow. | 我们在循环里调用 API，所以才这么慢。
+
+=GROUP 🧑‍💻 | 编码与工具 | 边看边重构：改名、抽函数、减少嵌套
+tip: 重构时最常说的三句：Let's rename this to ___. / Let's extract this into a helper. / This is nested too deep. Let's use an early return.
+w: rename | /ˌriːˈneɪm/ | v. | 重命名 | rename A to B（不说 rename A as B）。IDE 里的快捷操作叫 Rename Symbol（VS Code 按 F2）。 | Let's rename "data" to "userBalances". It's much clearer. | 我们把 data 改名为 userBalances 吧，清楚多了。
+w: extract | /ɪkˈstrækt/ | v. | 提取；抽出 | 重构术语：extract ... into a function / a component / a hook。动词重音在后：ex-TRACT。 | Let's extract this logic into a custom hook. | 我们把这段逻辑抽成一个自定义 hook 吧。
+w: nested | /ˈnestɪd/ | adj. | 嵌套的 | nested if statements、nested loops、deeply nested。评审常说 This is nested three levels deep. | The code has four nested if statements. It's really hard to read. | 这段代码有四层嵌套的 if，太难读了。
+
+=DIALOGUE
+#54 第一次远程结对 | Kevin 和同事 Yuki 第一次远程结对编程。仪表盘上的代币余额显示成了 NaN，Kevin 打字，Yuki 在旁边指挥。
+@ Yuki, Kevin
+A: Okay, {you drive}, I'll navigate. Can you share your screen? | 好，你来打字，我来指挥。你能共享一下屏幕吗？
+B: Sure. Can you see my VS Code? | 好的。你能看到我的 VS Code 吗？
+A: Yep. Could you zoom in a bit? The font is tiny on my side. | 能。你能放大一点吗？我这边字太小了。
+B: How's that? | 这样呢？
+A: Much better. So this is our first pair programming session. {No pressure}. | 好多了。这是我们第一次结对编程，别紧张。
+B: Ha. So I'm the driver. I type, and you tell me where to go? | 哈。所以我是打字的那个，我来敲，你告诉我往哪走？
+A: Exactly. Open formatBalance.ts. Can you scroll up to the top? | 对。打开 formatBalance.ts。能滚到最上面吗？
+B: Here. This function takes the raw balance and the token decimals. | 这儿。这个函数接收原始余额和代币精度。
+A: Hold on. What's on line twelve? | 等一下，第十二行是什么？
+B: A variable called "d". No idea what it means. | 一个叫 d 的变量，不知道什么意思。
+~ 找到 bug
+A: Me neither. Let's rename it to "decimals". | 我也不知道。把它改名成 decimals 吧。
+B: Done. Now, this loop goes through every token in the list. | 好了。然后这个循环会遍历列表里的每个代币。
+A: Okay. Now look at this condition. What if decimals is undefined? | 好。再看这个条件。如果 decimals 是 undefined 会怎样？
+B: Oh. We never check for that. We just divide by undefined. | 哦，我们根本没检查这个，直接拿 undefined 去做除法了。
+A: {There it is}. That's our NaN. | 找到了，这就是 NaN 的来源。
+B: Should I add an early return with zero? | 要不要加一个提前返回，返回 0？
+A: Yeah, go ahead. | 好，加吧。
+~ 顺手重构
+B: Okay, it works. But this code is ugly. Four levels of nested ifs. | 好，能用了。但这段代码太丑了，四层嵌套的 if。
+A: Agreed. Let's extract the formatting part into its own helper. | 同意。把格式化的部分抽成一个单独的辅助函数吧。
+B: What arguments should it take? Just the amount and the decimals? | 它应该接收哪些参数？只要数量和精度？
+A: Yep. And an optional callback for errors, so the UI can show a toast. | 对。再加一个可选的错误回调，这样界面可以弹个提示。
+B: Got it. {Give me a sec}... Okay, done. | 明白。等我一下……好了。
+A: Nice. Run the tests. If they pass, let's {call it a day}. | 不错。跑一下测试，通过的话今天就到这儿。
+B: All green! That was actually fun. Same time tomorrow? | 全绿！还挺好玩的。明天同一时间？
+A: {You bet}. Tomorrow, I'll drive. | 当然。明天换我打字。
+* Can you scroll up / zoom in a bit? | 能往上滚一点 / 放大一点吗？ | Can you scroll down a bit? I want to see the return value. | 能往下滚一点吗？我想看看返回值。
+* What's on line ...? | 第……行是什么？ | What's on line 88? It looks like a typo. | 第 88 行是什么？看着像是拼错了。
+* This function takes ... and returns ... | 这个函数接收……，返回…… | This function takes an order ID and returns the order status. | 这个函数接收订单 ID，返回订单状态。
+* Let's extract ... into ... | 我们把……抽成…… | Let's extract the validation into a separate function. | 我们把校验逻辑抽成一个单独的函数吧。
+* Let's rename ... to ... | 我们把……改名成…… | Let's rename "tmp" to "pendingOrders". | 我们把 tmp 改名为 pendingOrders 吧。
+! 结对编程的「遥控器口令」，背熟就能远程结对：You drive, I'll navigate. Can you zoom in a bit? Scroll up. Hold on, what's on line 12? This function takes two arguments and returns a promise. This variable name isn't clear, let's rename it. The condition inside the loop is nested too deep, let's extract it and use an early return. Okay, go ahead and run the tests.
