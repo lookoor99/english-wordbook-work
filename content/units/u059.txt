@@ -1,0 +1,64 @@
+=UNIT 59 | 估时和承诺
+
+=GROUP 📈 | 数字与趋势 | 给一个大概的数
+tip: 客户或经理问 How long will it take? 时，别只说一个数字。母语者常这样答：Ballpark, two weeks, give or take. Best case ten days, worst case three weeks.
+tip: 被追问又确实没把握时，先说 It's hard to say right now，再说明你需要什么信息才能估准：I need to look at the code first.
+fam: estimate → underestimate / overestimate；certain → uncertainty
+w: ballpark | /ˈbɔːlpɑːrk/ | n. / adj. | 大概的数字；粗略估计 | 来自棒球场。常说 Can you give me a ballpark? / a ballpark figure / in the ballpark（差不多在这个范围）。 | I know it's early, but can you give me a ballpark? | 我知道现在还早，但你能给个大概的数吗？
+w: rough estimate | /ˌrʌf ˈestɪmət/ | phr. | 粗略估计 | rough 读 /rʌf/。名词 estimate 读 /ˈestɪmət/，动词读 /ˈestɪmeɪt/，结尾不同。 | My rough estimate is three weeks, but I'll know more on Monday. | 我粗略估计是三周，周一我能给更准的数。
+w: give or take | /ˌɡɪv ər ˈteɪk/ | phr. | 上下浮动；左右 | 放在数字后面：two weeks, give or take。也可以带具体范围：give or take a few days。 | It'll take about two weeks, give or take a few days. | 大概需要两周，前后差几天。
+w: best case | /ˌbest ˈkeɪs/ | phr. | 最好的情况 | 可以单独放句首：Best case, we finish on Friday. 也说 in the best case / best-case scenario。 | Best case, we can ship it by the end of next week. | 最好的情况下，下周末之前就能上线。
+w: worst case | /ˌwɜːrst ˈkeɪs/ | phr. | 最坏的情况 | Worst case, ... 用法同 best case。worst-case scenario 最坏的情况（放名词前加连字符）。 | Worst case, we roll back and try again on Monday. | 最坏的情况，我们回滚，周一再试一次。
+w: realistically | /ˌriːəˈlɪstɪkli/ | adv. | 实际地说；现实一点讲 | 常放句首，把对方的期望拉回现实：Realistically, it's not going to happen this week. | Realistically, we can't finish both features before the conference. | 现实点说，会议之前我们没法把两个功能都做完。
+
+=GROUP 🗓️ | 时间与日程 | 估多估少，留出缓冲
+tip: 开发者普遍会 underestimate（估少）。经验做法：把自己的估算乘以 1.5，或者明确加一段 buffer，并且告诉对方你加了。
+tip: effort 指「工作量」，complexity 指「复杂度」。两者不一样：改文案 effort 小，complexity 也低；改一个牵一发而动全身的老模块，effort 可能不大，但 complexity 很高。
+w: buffer | /ˈbʌfər/ | n. | 缓冲时间；余量 | add a buffer / build in some buffer。也可以说 a few days of buffer。 | I added three days of buffer for testing and code review. | 我留了三天缓冲时间，用来测试和代码评审。
+w: underestimate | /ˌʌndərˈestɪmeɪt/ | v. | 低估 | 重音在 ES。常说 We underestimated how long the migration would take. 名词同形，读 /ˌʌndərˈestɪmət/。 | We underestimated how long the security review would take. | 我们低估了安全审查需要的时间。
+w: overestimate | /ˌoʊvərˈestɪmeɪt/ | v. | 高估 | 和 underestimate 相对。高估时间不算坏事，但要说明理由，否则客户会觉得你在「注水」（padding the estimate）。 | I probably overestimated the frontend work. It's mostly reusing components. | 前端的工作量我可能估多了，大部分是复用现成组件。
+w: effort | /ˈefərt/ | n. | 工作量；精力 | 估时时专指「要花多少人力」：low-effort、high-effort、How much effort is it? 敏捷团队常用 story points 表示 effort。 | It's not much effort. Maybe half a day. | 这个改动工作量不大，大概半天。
+w: complexity | /kəmˈpleksəti/ | n. | 复杂度 | 重音在 PLEX。常说 add complexity、reduce complexity、the complexity comes from...。 | Most of the complexity comes from supporting two chains. | 大部分复杂度来自同时支持两条链。
+
+=GROUP 💬 | 沟通与表达 | 没把握时，怎么承诺才稳
+tip: 在海外职场，promise 和 guarantee 是很重的词，说了就要兑现。没把握时说：I can't promise, but I'll do my best. / I can't guarantee it, but here's what I can do.
+w: hard to say | /ˌhɑːrd tə ˈseɪ/ | phr. | 很难说 | 常说 It's hard to say right now. 后面最好接原因或下一步：I need to check the code first. | It's hard to say until I see the existing contracts. | 在看到现有合约之前，很难说。
+w: unknowns | /ˌʌnˈnoʊnz/ | n. | 未知因素 | 常用复数：There are a lot of unknowns. / the biggest unknown is...。估时时先列出 unknowns，对方会觉得你很专业。 | There are still a few unknowns, like the payment provider's API limits. | 还有几个未知因素，比如支付服务商的 API 限制。
+w: uncertainty | /ʌnˈsɜːrtnti/ | n. | 不确定性 | 常说 there's a lot of uncertainty、reduce uncertainty。比 unknowns 更抽象。 | There's too much uncertainty to give you a fixed price right now. | 现在不确定性太多，没法给你一个固定报价。
+w: promise | /ˈprɑːmɪs/ | v. / n. | 承诺；保证 | I can't promise, but... 是最常用的「留余地」句式。make a promise / keep a promise。 | I can't promise it'll be ready by Friday, but I'll keep you posted. | 我不能保证周五一定好，但我会随时告诉你进度。
+w: guarantee | /ˌɡærənˈtiː/ | v. / n. | 保证；担保 | 重音在最后：gua-ran-TEE。比 promise 更正式、更强，常用于合同。注意拼写：gua-。 | We can't guarantee zero downtime during the migration. | 迁移期间我们没法保证零停机。
+
+=DIALOGUE
+#59 客户问：多久能做完？ | 自由职业开发者 Wei 在和客户 Ethan 视频通话。Ethan 的 NFT 门票应用想加上 Base 链支持，赶三周后的一场大会。
+@ Ethan, Wei
+A: So, Wei, {quick question}. How long would it take to add Base support to the ticket app? | Wei，问个问题。给门票应用加上 Base 链支持，要多久？
+B: Hmm, it's hard to say right now. I need to look at the contracts first. | 嗯，现在很难说。我得先看看合约。
+A: Sure, but just a ballpark? Days? Weeks? | 当然，不过能给个大概吗？几天？几周？
+B: Okay, a rough estimate: two weeks, give or take. | 好，粗略估计：两周左右。
+A: Two weeks? I thought it was just changing a chain ID! | 两周？我以为只是改个链 ID！
+B: Ha, {I wish}. We need to deploy the contracts on Base, and update the indexer and the wallet flow. | 哈，我也希望是这样。我们得把合约部署到 Base 上，还要改索引服务和钱包流程。
+A: I see. So where does the complexity come from? | 明白了。那复杂度主要在哪？
+B: Mainly payments. Your payment provider might not support Base yet. That's one of the big unknowns. | 主要是支付。你们的支付服务商可能还不支持 Base，这是最大的未知因素之一。
+~ 最好和最坏的情况
+A: Okay. What's the best case? | 好。那最好的情况呢？
+B: If they already support it, eight working days. | 如果他们已经支持了，八个工作日。
+A: And the worst case? | 那最坏的情况呢？
+B: Worst case, we switch to another provider. That adds about a week. | 最坏的情况，我们换一家服务商，大概多出一周。
+A: Hmm. The conference is in three weeks. Can you promise it'll be ready? | 嗯，大会是三周后。你能保证到时候做好吗？
+B: {To be honest}, I can't guarantee it. There's too much uncertainty right now. | 说实话，我没法保证。现在不确定性太大了。
+A: {Fair enough}. | 可以理解。
+B: But realistically, two and a half weeks is safe. That includes a few days of buffer. | 不过现实点说，两周半是稳妥的，这里面包括了几天的缓冲时间。
+~ 谈妥
+A: Why the buffer? Don't developers usually overestimate? | 为什么要留缓冲？开发不是一般都会估多吗？
+B: Ha, it's actually the opposite. Most of us underestimate. Testing and reviews always take longer than we think. | 哈，其实正好相反，大多数人都会估少。测试和评审总是比想象的更花时间。
+A: Okay, {you've got a point}. What do you need from me? | 好吧，你说得有道理。你需要我做什么？
+B: Ask your payment provider about Base by Friday. That answer changes everything. | 周五前问一下支付服务商支不支持 Base。这个答案决定一切。
+A: Will do. And how much effort is it on your side? | 好的。那你这边的工作量是多少？
+B: About sixty hours. I'll send you a written estimate tonight, with the best and worst case. | 大概六十个小时。我今晚给你发一份书面估算，写上最好和最坏的情况。
+A: Perfect. {Let's go with that}. | 完美，就这么定了。
+* It's hard to say until ... | 在……之前很难说 | It's hard to say until I see the database schema. | 在看到数据库结构之前，很难说。
+* My rough estimate is ..., give or take ... | 我粗略估计是……，上下差…… | My rough estimate is ten days, give or take two. | 我粗略估计十天，上下差两天。
+* Best case, ... Worst case, ... | 最好的情况……，最坏的情况…… | Best case, it's a config change. Worst case, we rewrite the module. | 最好的情况只是改个配置，最坏的情况要重写这个模块。
+* I can't promise ..., but ... | 我不能保证……，但是…… | I can't promise it'll be perfect, but it'll be ready for the demo. | 我不能保证完美，但演示之前一定能好。
+* Realistically, ... | 现实点说，…… | Realistically, we need one more developer to hit that date. | 现实点说，要赶上那个日期，我们还需要多一个开发。
+! 客户问「多久能做完」时的标准回答，背下来直接用：It's hard to say until I look at the code, but here's a rough estimate. Ballpark, two weeks, give or take. Best case ten days, worst case three weeks. The biggest unknown is the payment provider. Realistically, I'd plan for two and a half weeks. That includes some buffer, because developers always underestimate. I can't guarantee the date yet, but I'll send you a written estimate tonight.
