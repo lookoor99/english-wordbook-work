@@ -1,0 +1,63 @@
+=UNIT 15 | 程度和频率
+
+=GROUP 🏠 | 远程工作与生活 | 多久一次：说工作习惯
+tip: 频率从高到低：always > usually > often > sometimes > rarely / hardly ever > never。
+tip: 位置规则：放在实义动词前（I usually start at 9），放在 be 动词后（The build is always slow）。
+w: always | /ˈɔːlweɪz/ | adv. | 总是；每次都 | 放在动词前：I always test on mobile. 抱怨时也常用：It always breaks on Fridays! | I always run the tests locally before I push. | 我每次推代码之前都会先在本地跑测试。
+w: usually | /ˈjuːʒuəli/ | adv. | 通常 | 读 YOU-zhoo-uh-lee，四个音节。说工作习惯最常用：I usually start around 9. | I usually start work around 9 a.m. my time. | 我一般在我这边早上 9 点左右开始工作。
+w: often | /ˈɔːfn/ | adv. | 经常 | t 一般不发音，读 OFF-en。问频率用 How often ...? | We often have calls with the US team late at night. | 我们经常在深夜和美国团队开会。
+w: sometimes | /ˈsʌmtaɪmz/ | adv. | 有时候 | 一个词，结尾有 s。可以放句首：Sometimes the CI just fails. 别和 sometime（某个时候）混。 | Sometimes the CI fails for no reason, so just rerun it. | CI 有时候会莫名其妙失败，重跑一下就行。
+w: rarely | /ˈrerli/ | adv. | 很少 | 比 not often 书面一点；口语也常说 not very often。 | We rarely deploy on Fridays. | 我们很少在周五部署。
+w: never | /ˈnevər/ | adv. | 从不；绝不 | never 自带否定，不要再加 not。团队规矩常用：Never push to main directly. | Never share your seed phrase with anyone, including us. | 永远不要把助记词给任何人，包括我们。
+w: hardly | /ˈhɑːrdli/ | adv. | 几乎不 | 和 hard（努力）意思完全不同！I hardly use it = 我几乎不用。hardly ever = 几乎从不。 | I can hardly hear you. Can you move closer to the mic? | 我几乎听不到你说话，能离麦克风近一点吗？
+
+=GROUP 💬 | 沟通与表达 | 加强语气：真的、超级、完全
+tip: 口语加强词：really（最通用）、super（美式口语，很热情）、pretty（「挺」，比 very 弱）、totally（「完全」，常用来表示赞同）。
+tip: pretty 放在形容词前不是「漂亮」：pretty good = 挺好的，pretty sure = 挺确定的。
+w: really | /ˈriːəli/ | adv. | 真的；非常 | 最通用的加强词：really helpful / I really appreciate it。单独说 Really? 表示惊讶。 | I really appreciate your help with the deploy. | 部署的事真的很感谢你帮忙。
+w: super | /ˈsuːpər/ | adv. | 超级；特别 | 美式口语和 Slack 里很常见：super helpful / super quick。正式邮件里少用。 | Thanks, this is super helpful! | 谢谢，这个太有用了！
+w: pretty | /ˈprɪti/ | adv. | 相当；挺 | 程度比 very 弱：pretty good（挺好）。Pretty much. 是「差不多吧」。 | I'm pretty sure the bug is in the cache layer. | 我挺确定 bug 在缓存层。
+w: totally | /ˈtoʊtəli/ | adv. | 完全；绝对 | 口语里表示强烈赞同：Totally. / I totally get it.（我完全理解）。 | I totally get it. Let's move the release to Monday. | 我完全理解，那就把发版挪到周一吧。
+w: quite | /kwaɪt/ | adv. | 相当；挺 | 美式里 quite ≈ very；not quite 是「不完全」：That's not quite right.（不太对）。 | That's not quite what I meant. Let me try again. | 我不太是那个意思，我再说一遍。
+
+=GROUP 💬 | 沟通与表达 | 多少、够不够、太不太
+tip: a bit 是把话说软的神器：a bit slow / a bit late / Give me a bit.（等我一下）。
+tip: too 带负面意思（太……了，不好）。夸人「太好了」别说 too good，说 really good / so good。
+w: a lot | /ə ˈlɑːt/ | phr. | 很多；非常 | 两个词！不要写成 alot。a lot of + 名词；Thanks a lot. | We got a lot of feedback after the launch. | 上线后我们收到了很多反馈。
+w: a bit | /ə ˈbɪt/ | phr. | 一点；有点 | 比 a little 更口语，常放在形容词前软化语气：a bit slow。 | The page is a bit slow on mobile. | 这个页面在手机上有点慢。
+w: almost | /ˈɔːlmoʊst/ | adv. | 几乎；差不多 | 站会高频：I'm almost done. 注意 almost all users，不说 almost users。 | I'm almost done with the PR. Just fixing the last test. | PR 差不多好了，就剩最后一个测试在修。
+w: enough | /ɪˈnʌf/ | adj. / adv. | 足够的；足够地 | 放形容词后面：fast enough（不说 enough fast）；放名词前面：enough time。 | Do we have enough time to fix the audit findings? | 我们有足够的时间修复审计发现的问题吗？
+w: too | /tuː/ | adv. | 太；也 | 「太」带负面：too slow = 慢得不能接受。放句尾是「也」：Me too. | This query is too slow for the dashboard. | 这个查询对仪表盘来说太慢了。
+w: mostly | /ˈmoʊstli/ | adv. | 主要；大部分 | 说工作内容：I mostly do frontend. 比 mainly 更口语。 | I mostly work on the frontend, but I sometimes help with contracts. | 我主要做前端，不过有时候也帮忙写合约。
+
+=DIALOGUE
+#15 入职第一天：我们团队平时怎么干活 | 新来的合同开发 Mei 第一天上班，团队负责人 Tom 在视频里跟她聊团队的工作习惯。
+@ Tom, Mei
+A: So, Mei, how's your first day going? | Mei，第一天感觉怎么样？
+B: {So far so good}. There's a lot to read, though. | 目前还不错。不过要看的东西挺多。
+A: Ha, yeah. Don't try to read everything. Our docs are mostly out of date anyway. | 哈，是啊。别想着全看完，反正我们文档大部分都过时了。
+B: {Good to know}. How often do we have meetings? | 好的。我们多久开一次会？
+A: We have standup every day, but it's usually async in Slack. | 每天都有站会，不过一般是在 Slack 里异步写。
+B: Oh, nice. So we hardly have video calls? | 哦，挺好。那我们几乎不开视频会？
+A: {Pretty much}. We have a team call on Mondays. Sometimes a planning call too. | 差不多。周一有个全组的会，有时候还有一个规划会。
+B: That's super helpful. I'm a bit nervous about meetings in English. | 这个太有用了。用英语开会我有点紧张。
+A: Totally understandable. Half the team isn't native, so don't worry. | 完全能理解。我们一半人都不是母语者，别担心。
+~ 代码和发布
+B: What about code reviews? Do I always need an approval? | 那代码评审呢？每次都需要别人 approve 吗？
+A: Yes, always. We never merge without at least one review. | 对，每次都要。至少一个人 review 过才合并，没有例外。
+B: And how fast do people review? | 大家 review 得快吗？
+A: Quite fast. Within a day, almost every time. | 挺快的，基本都在一天之内。
+B: Great. And deploys? | 好的。那部署呢？
+A: We rarely deploy on Fridays. {Learned that the hard way}. | 我们很少周五部署。这是吃过亏才学到的。
+~ 第一个任务
+B: Ha. So, what should I start with? | 哈。那我先从哪儿开始？
+A: I picked a small ticket for you. It shouldn't be too hard. | 我给你挑了一个小工单，应该不会太难。
+B: Is one week enough? I want to {take my time} with the codebase. | 一周够吗？我想慢慢熟悉一下代码库。
+A: {More than enough}. Really, {no pressure} this week. | 绰绰有余。真的，这周没压力。
+B: Thanks, Tom. I really appreciate it. | 谢谢 Tom，真的很感谢。
+* How often do you / we ...? | 你 / 我们多久……一次？ | How often do you deploy to production? | 你们多久往生产环境部署一次？
+* I usually ..., but sometimes ... | 我通常……，不过有时候…… | I usually work async, but sometimes I join late calls. | 我一般异步工作，不过有时候也参加深夜的会。
+* I'm pretty sure ... | 我挺确定…… | I'm pretty sure the API key expired. | 我挺确定是 API key 过期了。
+* It shouldn't be too + adj. | 应该不会太…… | It shouldn't be too hard to add a filter. | 加一个筛选应该不会太难。
+* Is ... enough? | ……够吗？ | Is one reviewer enough for this PR? | 这个 PR 一个人 review 够吗？
+! 用频率词说清你的工作习惯：I always test before I push. I usually work async. I often have late calls with the US team. I rarely work on weekends. I never merge without a review. 再加一句软化：My English is a bit slow, but it's getting better!
