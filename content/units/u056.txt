@@ -1,0 +1,67 @@
+=UNIT 56 | Sprint 回顾会
+
+=GROUP 🤝 | 会议与协作 | 回顾会的流程
+tip: retrospective 口语几乎都叫 retro：Retro is at 4 p.m. 最常见的格式有两种：What went well / What could have gone better / Action items，或者 Start, Stop, Continue。
+tip: 回顾会里提意见要具体：不要只说 Communication was bad，要说 We changed the API three times without telling the frontend team.
+fam: retrospective → retro；learn → lessons learned
+w: retrospective | /ˌretrəˈspektɪv/ | n. | 回顾会 | 敏捷开发里每个 Sprint 结束时开的复盘会，口语叫 retro：Let's discuss it in the retro. 重音在 SPEC。 | Let's save that topic for the retrospective on Friday. | 这个话题留到周五的回顾会上再聊吧。
+w: went well | /ˌwent ˈwel/ | phr. | 进展顺利的；做得好的 | 回顾会第一个问题：What went well? 回答：The launch went well. / Pair programming went really well. | What went well this sprint? Let's start with the good stuff. | 这个 Sprint 有什么做得好的？先从好消息说起。
+w: could have gone better | /kʊd əv ˌɡɔːn ˈbetər/ | phr. | 本可以做得更好 | 回顾会第二个问题，比 What went wrong? 更温和、不指责人。口语里 could have 常连读成 could've /ˈkʊdəv/。 | The handoff to QA could have gone better. They got the build too late. | 交给测试那一步本可以做得更好，他们拿到版本太晚了。
+w: start stop continue | /ˌstɑːrt ˌstɑːp kənˈtɪnjuː/ | phr. | 「开始、停止、继续」回顾法 | 三栏：我们应该开始做什么、停止做什么、继续做什么。说某条意见时常说 That goes in the "stop" column. | Today we'll use start, stop, continue. Add your sticky notes to the board. | 今天我们用「开始、停止、继续」的格式，把便签贴到白板上。
+w: keep doing | /ˌkiːp ˈduːɪŋ/ | phr. | 继续保持 | 回顾会里肯定某个做法：We should keep doing this. 和 continue 那一栏意思一样，更口语。 | The daily demo with the designer really helped. Let's keep doing that. | 每天和设计师过一遍演示真的很有用，继续保持吧。
+w: lessons learned | /ˌlesnz ˈlɜːrnd/ | phr. | 经验教训 | 复数固定说法。也常见于事故复盘文档的小标题。英式也写 lessons learnt。 | Can you write down the lessons learned from the outage? | 你能把这次故障的经验教训写下来吗？
+
+=GROUP 🙂 | 情绪与评价 | 团队氛围：不甩锅、敢说话
+tip: 回顾会的基本规矩：It's about the process, not the person.（对事不对人）。主持人开场常说：This is a blameless retro.
+tip: 夸人的固定说法：Big shout-out to Lucas for... / I want to celebrate... 先肯定再提问题，大家更愿意说真话。
+w: blame | /bleɪm/ | v. / n. | 责怪；责任 | blame someone for something；名词 take the blame（背锅）。blameless 无责的：a blameless postmortem。 | Nobody is here to blame anyone. We just want to fix the process. | 没人是来追责的，我们只想把流程改好。
+w: constructive | /kənˈstrʌktɪv/ | adj. | 建设性的 | constructive feedback / criticism 建设性的反馈。表示「不只吐槽，还给出改进办法」。 | Thanks for the constructive feedback. I'll add a checklist for the next release. | 谢谢你建设性的反馈，下次发布我会加一个检查清单。
+w: psychological safety | /ˌsaɪkəˌlɑːdʒɪkl ˈseɪfti/ | phr. | 心理安全感 | 指团队里敢说错话、敢承认错误而不怕被惩罚。psychological 的 p 不发音。海外科技公司管理层很爱用这个词。 | Psychological safety means you can say "I made a mistake" without fear. | 心理安全感就是你敢说「我犯了个错」，而不用害怕。
+w: team morale | /ˌtiːm məˈræl/ | phr. | 团队士气 | morale 重音在后：mo-RALE，别和 moral（道德）搞混。常说 morale is low / high、boost morale。 | Three weekends of on-call really hurt team morale. | 连续三个周末值班，团队士气大受打击。
+w: collaboration | /kəˌlæbəˈreɪʃn/ | n. | 协作；合作 | 动词 collaborate with。常说 great collaboration between design and engineering。 | The collaboration between frontend and backend was much better this time. | 这次前端和后端的协作好多了。
+w: celebrate | /ˈseləbreɪt/ | v. | 庆祝；表扬 | 职场里常指「公开表扬、肯定成绩」，不一定是开派对：Let's celebrate the small wins. | Before we talk about problems, let's celebrate the launch. | 讲问题之前，我们先庆祝一下这次上线。
+
+=GROUP 🤝 | 会议与协作 | 找根因、定责任人
+tip: 同一个问题反复出现，就说 This is a recurring issue. 然后追问根因：What's the root issue here?
+tip: ownership 是主动「认领」：I'll take ownership of this. accountability 是事后「要交代」：Who's accountable if it slips? 两者在绩效评估里都是高频词。
+w: recurring | /rɪˈkɜːrɪŋ/ | adj. | 反复出现的；周期性的 | a recurring issue / problem / bug；日历里 a recurring meeting 是周期性会议。 | This is a recurring problem. It happened in March too. | 这是个反复出现的问题，三月也发生过。
+w: root issue | /ˌruːt ˈɪʃuː/ | phr. | 根本问题 | 和 root cause（根本原因）意思接近。常说 the root issue is... / fix the root issue, not the symptoms。 | The root issue is that we format token decimals in three different places. | 根本问题是我们在三个不同的地方处理代币精度。
+w: ownership | /ˈoʊnərʃɪp/ | n. | 主人翁意识；负责 | take ownership of something 主动负责某事。招聘 JD 里常见：We value ownership. | Who wants to take ownership of the release checklist? | 谁愿意负责发布检查清单？
+w: accountability | /əˌkaʊntəˈbɪləti/ | n. | 问责；对结果负责 | 形容词 accountable：be accountable for。注意它不等于「追责甩锅」，而是「谁对结果负责、到时要有交代」。 | For accountability, every action item needs an owner and a due date. | 为了明确责任，每个行动项都要有负责人和截止日期。
+
+=DIALOGUE
+#56 一次不甩锅的回顾会 | 质押页面上线后出了一个 APY 显示错误。Sprint 结束，Priya 主持回顾会，开发 Jonas 是第一个发言的人。
+@ Priya, Jonas
+A: Okay, everyone, {let's kick off} the retrospective. Same format as always: start, stop, continue. | 好，各位，回顾会开始。格式和往常一样：开始、停止、继续。
+B: Can we do the good stuff first? I need some good news. | 能先说好消息吗？我需要一点好消息。
+A: Ha, sure. So, what went well this sprint? | 哈，好啊。这个 Sprint 有什么做得好的？
+B: We shipped the staking page on time. That's huge. | 质押页面按时上线了，这可是大事。
+A: Totally. And the collaboration with design was great. Lucas joined every standup. | 完全同意。和设计的协作也很棒，Lucas 每次站会都参加了。
+B: Yeah, we should keep doing that. It saved so much back-and-forth on Slack. | 对，这个应该继续保持。省了在 Slack 上好多来回沟通。
+A: Let's celebrate that for a second. {Big shout-out} to Lucas and the whole team. | 我们为此庆祝一下。大大感谢 Lucas 和整个团队。
+B: Yeah, well deserved. They worked really hard on it. | 是啊，实至名归，他们真的很拼。
+~ 不太顺利的地方
+A: Okay. What could have gone better? | 好，哪些地方本可以做得更好？
+B: The APY bug. We showed 120% instead of 12% for about an hour. | APY 那个 bug。有大概一个小时，我们把 12% 显示成了 120%。
+A: Right. And {just to be clear}, this is not about who wrote that line. No blame here. | 对。先说清楚，这不是要追究谁写了那行代码。这里不追责。
+B: Thanks. {To be honest}, I was a bit nervous about bringing it up. | 谢谢。说实话，我本来有点紧张要不要提这件事。
+A: That's why psychological safety matters. If people hide mistakes, we never fix them. | 这就是心理安全感重要的原因。大家要是藏着错误，我们就永远修不好。
+B: So I think the root issue is the decimals. We format them in three different places. | 我觉得根本问题在精度处理上。我们在三个不同的地方做格式化。
+A: And it's recurring. The same thing happened in March with the swap page. | 而且这是反复出现的问题。三月份兑换页面也出过一样的事。
+B: Exactly. So it's not {a one-off}. | 没错。所以这不是偶然。
+A: So, what are the lessons learned? | 那么，经验教训是什么？
+B: One shared place for formatting, and a test for every token we support. | 格式化只放在一个公共的地方，并且给我们支持的每个代币都写测试。
+~ 行动项
+A: Good. Let's keep it constructive. Can we turn that into action items? | 很好。我们保持建设性，能把它变成具体的行动项吗？
+B: Sure. I'll take ownership of the shared formatting helper. | 可以。公共的格式化函数由我来负责。
+A: Great. And for accountability, let's put it in Jira with a due date. | 很好。为了明确责任，把它放进 Jira，并定个截止日期。
+B: {Fair enough}. One more thing: no more Friday evening deploys. | 合理。还有一件事：别再周五晚上发版了。
+A: Agreed. That weekend really hurt team morale. That goes in the "stop" column. | 同意。那个周末真的很打击团队士气。这条放进「停止」那一栏。
+B: Cool. So overall, not a bad sprint? | 好。所以总体来说，这个 Sprint 还不错？
+A: {Not bad at all}. Thanks, everyone. See you in two weeks! | 一点都不差。谢谢大家，两周后见！
+* What went well was ... | 做得好的是…… | What went well was the code review speed. Most PRs got merged in a day. | 做得好的是代码评审的速度，大部分 PR 一天内就合并了。
+* ... could have gone better. Next time, let's ... | ……本可以做得更好。下次我们…… | The release notes could have gone better. Next time, let's write them before the release. | 发布说明本可以写得更好。下次我们在发布前就写好。
+* I think the root issue is ... | 我觉得根本问题是…… | I think the root issue is that we don't have a staging environment. | 我觉得根本问题是我们没有预发布环境。
+* I'll take ownership of ... | ……由我来负责 | I'll take ownership of the on-call schedule. | 值班表由我来负责。
+* We should keep doing ... | 我们应该继续保持…… | We should keep doing these short design reviews. | 我们应该继续保持这种简短的设计评审。
+! 回顾会发言模板，轮到你时照着说：What went well: we shipped on time, and the collaboration with design was great. We should keep doing the daily check-ins. What could have gone better: the APY bug. It's a recurring problem, and I think the root issue is that our formatting code is in three places. Lessons learned: one shared helper and more tests. I'll take ownership of it. No blame, just a better process.
