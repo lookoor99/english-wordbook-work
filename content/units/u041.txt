@@ -1,0 +1,64 @@
+=UNIT 41 | 部署和发布
+
+=GROUP 🚀 | 部署与运维 | 把代码发出去：deploy、release、ship
+tip: deploy 是技术动作（把代码放到服务器上），release 是产品动作（把一个版本交给用户），ship 是口语，强调「做完了、交付了」。一天可以 deploy 十次，但一个月可能只 release 一个大版本。
+tip: 中文说「上线」，英文按场景选：功能上线 = ship / go live；代码上线 = deploy to production。别说 go online，那是「上网」的意思。
+fam: deploy → deployment → redeploy；release → release notes → release branch
+w: deploy | /dɪˈplɔɪ/ | v. | 部署 | 最常用搭配 deploy to staging / deploy to production。口语里名词也直接说 a deploy：Who did the last deploy? 不要说 publish to the server。 | I'll deploy the fix to staging first and ask QA to test it. | 我先把修复部署到预发布环境，让 QA 测一下。
+w: deployment | /dɪˈplɔɪmənt/ | n. | 部署（这件事、这一次） | 可数：two deployments today。常见说法 zero-downtime deployment（不停机部署）。在 Kubernetes 里 Deployment 也是一种资源名。 | The deployment took about ten minutes, and nothing broke. | 这次部署花了大概十分钟，什么都没坏。
+w: release | /rɪˈliːs/ | n. / v. | 发布；发布的版本 | 名词：the 2.4 release、a release branch；动词：We released it on Monday。说「发版」就用 release。 | The next release is planned for the end of the month. | 下一个版本计划在月底发布。
+w: ship | /ʃɪp/ | v. | 交付；发出去（口语） | 硅谷最爱用的词：ship a feature、ship fast。PR 里有人回 Ship it! 就是「可以合并上线了」。跟「船运」没关系。 | We shipped the new onboarding flow last week. | 新的注册引导流程我们上周已经上线了。
+w: version | /ˈvɜːrʒən/ | n. | 版本 | 版本号读法：2.4.1 读 two point four point one。升版本号叫 bump the version。the latest version 最新版本。 | Please make sure everyone is on the latest version of the app. | 请确保大家用的都是最新版本的 App。
+w: go live | /ˌɡoʊ ˈlaɪv/ | phr. | 正式上线 | 指产品或功能正式对外开放：The site goes live on Monday。名词写 go-live：the go-live date（上线日期）。 | The new pricing page will go live on Thursday morning. | 新的价格页面周四上午正式上线。
+
+=GROUP 🚀 | 部署与运维 | 环境：staging 和 production
+tip: 一般有三套环境：dev（开发）、staging（预发布，和线上几乎一样）、production（生产/线上，口语叫 prod）。介词说 on staging、in production / on prod 都很常见。
+tip: 「在我这能跑，线上不行」的地道说法：It works on staging, but not on prod.
+w: environment | /ɪnˈvaɪrənmənt/ | n. | 环境 | 重音在第二个音节：en-VI-ron-ment。口语简写 env：the dev env。test environment、staging environment 都常用。 | We have three environments: dev, staging, and production. | 我们有三套环境：开发、预发布和生产。
+w: staging | /ˈsteɪdʒɪŋ/ | n. | 预发布环境 | 前面一般不加 the：It's on staging now. 意思是「已经在预发布环境，可以测了」。 | The new checkout is on staging now. Can you give it a quick test? | 新的结账流程已经在预发布环境了，你能简单测一下吗？
+w: production | /prəˈdʌkʃən/ | n. | 生产环境；线上 | 口语几乎都说 prod。程序员的梗：Don't test in production（别在线上测试）。in production 也表示「已经在线上跑着」。 | This bug only happens in production, so it's hard to reproduce. | 这个 bug 只在线上出现，所以很难复现。
+w: downtime | /ˈdaʊntaɪm/ | n. | 停机时间；服务不可用时间 | 不可数，不说 a downtime。scheduled downtime（计划停机）、zero downtime（不停机）。问对方：Will there be any downtime? | We need about five minutes of downtime for the database upgrade. | 数据库升级需要停机大约五分钟。
+w: code freeze | /ˈkoʊd friːz/ | phr. | 代码冻结 | 大促、节假日前常见：冻结期间只允许修紧急 bug。说 during the code freeze / the code freeze starts on Friday。 | The code freeze starts on December 20th, so please merge your PRs before then. | 代码冻结从 12 月 20 号开始，所以请在那之前把 PR 合进去。
+
+=GROUP 🚀 | 部署与运维 | 出了问题：灰度、回滚、热修复
+tip: 动词短语分开写，名词连起来写：roll out → a rollout，roll back → a rollback。Let's roll back.（我们回滚吧）/ The rollback took two minutes.（回滚用了两分钟）
+tip: 灰度发布的地道说法：roll it out to 10% of users first（先放给 10% 的用户）。
+w: roll out | /ˌroʊl ˈaʊt/ | phr. | 逐步推出；灰度发布 | 常跟比例或人群：roll out to 10% of users / roll out to all users。名词 rollout：a gradual rollout。 | We'll roll out the new search to 10% of users first. | 新搜索功能我们先放给 10% 的用户。
+w: roll back | /ˌroʊl ˈbæk/ | phr. | 回滚 | roll back to the previous version / roll back the deploy。出事时最常听到的一句：Can we just roll back? | The error rate doubled, so we rolled back to the previous version. | 错误率翻倍了，所以我们回滚到了上一个版本。
+w: hotfix | /ˈhɑːtfɪks/ | n. / v. | 热修复；紧急修复 | 指绕过正常发布流程、直接修线上的小改动：a hotfix branch、push a hotfix。也可当动词：We hotfixed it in an hour。 | I pushed a hotfix for the login bug, and it's already in production. | 登录的 bug 我推了个热修复，已经在线上了。
+w: feature flag | /ˈfiːtʃər flæɡ/ | phr. | 功能开关 | 常见搭配：behind a feature flag（藏在开关后面）、turn on / turn off the flag。也叫 feature toggle。 | The new dashboard is behind a feature flag, so only our team can see it. | 新仪表盘放在功能开关后面，所以只有我们团队能看到。
+w: release notes | /rɪˈliːs noʊts/ | phr. | 发布说明；更新日志 | 一般用复数。近义词 changelog（更偏开发者看的变更列表）。写的时候用用户能看懂的话，不写技术细节。 | I'll write the release notes and share them with the support team. | 我来写发布说明，然后发给客服团队。
+
+=DIALOGUE
+#41 节前最后一次发版 | 支付仪表盘要在代码冻结前发 2.4 版本，工程经理 Priya 和后端开发 Marco 在 Slack 和 Zoom 上跟进整个发布过程。
+@ Priya, Marco
+A: Hey Marco, {quick check}. Are we still on track to ship {version} 2.4 this week? | 嗨 Marco，简单确认一下。我们这周还能按计划发 2.4 版本吗？
+B: Yeah, {so far so good}. The {release} branch is ready, and QA is testing it on {staging} now. | 嗯，目前一切顺利。发布分支已经好了，QA 正在预发布环境测。
+A: Nice. Remember, the {code freeze} starts Friday, so we really want this to {go live} by Thursday. | 好。记得代码冻结周五开始，所以我们真的希望周四前上线。
+B: Got it. I'm planning to {deploy} to {production} on Wednesday morning, my time. | 明白。我打算周三上午（我这边的时间）部署到生产环境。
+A: Will there be any {downtime}? Our customers in Asia use the dashboard all day. | 会有停机吗？我们亚洲的客户全天都在用这个仪表盘。
+B: No, it's a rolling {deployment}. Users {won't even notice}. | 不会，是滚动部署。用户根本感觉不到。
+~ 预发布环境发现问题
+B: {Heads-up}, QA found a bug in the new export feature. It only shows up on staging. | 提醒一下，QA 在新的导出功能里发现了一个 bug，只在预发布环境出现。
+A: Only on staging? What's different about that {environment}? | 只在预发布环境？那个环境有什么不一样？
+B: The data, I think. Staging has much bigger files. I need a day to fix it properly. | 我觉得是数据。预发布环境的文件大得多。我需要一天才能好好修。
+A: Hmm, we don't have a day. Can we hide it behind a {feature flag}? | 嗯，我们没有一天时间了。能不能先把它藏在功能开关后面？
+B: Yeah, {good call}. We ship everything else and keep export turned off. | 对，好主意。其他的都发，导出先关着。
+A: Then we can {roll out} export slowly next week. Maybe ten percent of users first. | 然后下周再慢慢放开导出，先给百分之十的用户。
+B: {Sounds good}. I'll update the {release notes} so support knows it's not in this release. | 好的。我去更新一下发布说明，让客服知道这个版本里没有导出。
+~ 上线当天
+B: Okay, 2.4 is live. But I'm seeing a spike in errors on the login page. | 好，2.4 上线了。但是我看到登录页的错误突然变多了。
+A: {Oh no}. Is it the new version? | 糟了。是新版本的问题吗？
+B: Looks like it. A config change broke the session cookie. I'm going to {roll back} now. | 看起来是。有个配置改动把会话 cookie 搞坏了。我现在就回滚。
+A: Do it. {Better safe than sorry}. | 回滚吧。稳妥第一。
+B: Done. We're back on 2.3.9, and errors are {back to normal}. | 好了。我们回到 2.3.9 了，错误也恢复正常了。
+A: Phew. How long do you need for a {hotfix}? | 呼。热修复需要多久？
+B: The fix is one line. I can have it ready in about an hour. | 就改一行。大概一个小时能弄好。
+A: Great. Get someone to review it, then deploy again. {No rush}. | 好。找个人 review 一下再重新部署。不着急。
+B: Will do. {I'll keep you posted}. | 好的，有进展我随时告诉你。
+A: Thanks, Marco. {Nice save} today. | 谢谢 Marco，今天救得漂亮。
+* Are we still on track to ... by ...? | 我们还能按计划在……前……吗？ | Are we still on track to finish the API by Friday? | 我们还能按计划周五前把 API 做完吗？
+* Will there be any ...? | 会有……吗？ | Will there be any breaking changes in this release? | 这个版本会有不兼容的改动吗？
+* Can we hide it behind a feature flag? | 能不能先把它藏在功能开关后面？ | The design isn't final. Can we hide it behind a feature flag for now? | 设计还没定，能不能先用功能开关藏起来？
+* I'm going to ... now. | 我现在就去…… | Errors are going up. I'm going to roll back now. | 错误在上升，我现在就回滚。
+! 背下这条发布通知，每次发版直接改数字就能发到 Slack：Heads-up: we're going to deploy version 2.4 to production at 10 a.m. UTC. No downtime expected. The new export feature is behind a feature flag, and we'll roll it out next week. Release notes are in the thread. If anything breaks, we'll roll back right away.
