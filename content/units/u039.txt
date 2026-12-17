@@ -1,0 +1,65 @@
+=UNIT 39 | 描述报错和调试过程
+
+=GROUP 🐞 | 调试与测试 | 报错长什么样
+tip: 描述报错的地道动词：The function throws an error.（抛出错误）/ The request fails.（请求失败）/ The call times out.（调用超时）。别说 It appears an error 或 It reports an error。
+tip: JavaScript 里 null 和 undefined 是两回事：undefined 是「没赋值」，null 是「明确赋值为空」。口语读法：null 读 /nʌl/，和 dull 押韵；undefined 读 un-de-FINED。
+fam: throw → threw → thrown；fail → failure → failing；warn → warning
+w: throw | /θroʊ/ | v. | 抛出（错误或异常） | throw an error、throw an exception。不规则变化：throw / threw / thrown。还常说 It throws when the input is empty.（输入为空时会报错） | The function throws an error when the address is invalid. | 地址无效的时候，这个函数会抛出错误。
+w: exception | /ɪkˈsepʃn/ | n. | 异常 | throw an exception、catch an exception、an unhandled exception（未处理的异常）。Java 和 Python 里常说 exception，JavaScript 里多说 error，意思基本一样。 | We catch the exception but never show it to the user. | 我们捕获了异常，但从来没给用户看。
+w: null | /nʌl/ | n. / adj. | 空值 | The value is null. / a null check（判空）/ null pointer exception。注意 null 是空值，不是 0，也不是空字符串。 | The account is null because the wallet isn't connected yet. | 钱包还没连上，所以 account 是空的。
+w: undefined | /ˌʌndɪˈfaɪnd/ | adj. | 未定义的 | JS 里最常见的报错：Cannot read properties of undefined. 读作 un-de-FINED。常说 It's undefined at this point. | The chainId is undefined when the page first loads. | 页面刚加载时 chainId 是 undefined。
+w: timeout | /ˈtaɪmaʊt/ | n. | 超时 | 名词写成一个词 timeout，动词短语分开写 time out：The request timed out. 常说 increase the timeout、a 10-second timeout。 | The RPC call hits a timeout after ten seconds. | 那个 RPC 调用十秒后就超时了。
+w: fail | /feɪl/ | v. | 失败 | The build fails. / The request failed. / a failing test。名词是 failure。注意：测试没通过说 The test failed，不说 The test was failed。 | The deploy failed because one test is failing. | 部署失败了，因为有一个测试没过。
+w: warning | /ˈwɔːrnɪŋ/ | n. | 警告 | 控制台里黄色的是 warning，红色的是 error。常说 It's just a warning, not an error. / fix the lint warnings。 | It's only a warning about a deprecated API, not an error. | 那只是一个关于废弃 API 的警告，不是错误。
+
+=GROUP 🧑‍💻 | 编码与工具 | 浏览器开发者工具
+tip: 远程结对调试时，对方会一边看你屏幕一边指挥：Open the console. / Go to the network tab. / Set a breakpoint on line 42. / Step through it. / Inspect that object. 这几句一定要听得懂。
+tip: 打开开发者工具说 open DevTools 或 open the dev tools。右键检查元素说 inspect the element。
+w: console | /ˈkɑːnsoʊl/ | n. | 控制台 | open the console、check the console、log it to the console。重音在前：CON-sole（作动词「安慰」时重音在后）。 | Any errors in the console? | 控制台里有报错吗？
+w: network tab | /ˈnetwɜːrk tæb/ | phr. | 网络面板（DevTools 里的 Network 标签页） | 用来看请求、状态码和返回内容。常说 Check the network tab. / What does the network tab say? | Open the network tab and click the button again. | 打开网络面板，再点一下那个按钮。
+w: breakpoint | /ˈbreɪkpɔɪnt/ | n. | 断点 | set a breakpoint、add a breakpoint、hit a breakpoint（程序停在断点上）。也可以在代码里写 debugger 语句。 | Set a breakpoint inside the connect function. | 在连接函数里面打个断点。
+w: step through | /ˌstep ˈθruː/ | phr. | 单步执行；逐行跟踪 | step through the code、step through it line by line。也常引申为「一步步讲解」：Let me step through the logic. | Now let's step through the code line by line. | 现在我们一行一行单步执行。
+w: inspect | /ɪnˈspekt/ | v. | 查看；检查（对象、元素） | inspect the object、inspect the element、inspect the response。比 look at 更专业，DevTools 里右键菜单就叫 Inspect。 | Stop there. Inspect the provider object. | 停在这里。看一下 provider 这个对象。
+
+=GROUP 🐞 | 调试与测试 | 最难缠的 bug
+tip: 「在我电脑上是好的」是全世界程序员的梗：It works on my machine. 说的时候通常带点自嘲。真正要做的是找出环境差异：config、版本、网络、浏览器、钱包。
+tip: 空的 catch 块是最常见的坑：错误被「吞掉」了，没日志也没提示。code review 里常见评论：Please don't swallow the error. At least log it.
+w: works on my machine | /ˌwɜːrks ɑːn maɪ məˈʃiːn/ | phr. | 在我电脑上是好的 | 程序员的经典梗，也写 WOMM。认真说时要接下一步：It works on my machine, so it's probably a config difference. | It works on my machine, so it must be a config difference. | 在我电脑上是好的，那肯定是配置有差异。
+w: intermittent | /ˌɪntərˈmɪtənt/ | adj. | 间歇性的；时有时无的 | intermittent bug、intermittent failures。比 sometimes happens 更专业。重音：in-ter-MIT-tent。 | It's an intermittent issue. It happens maybe one in five times. | 这是个间歇性问题，大概五次出现一次。
+w: silently | /ˈsaɪləntli/ | adv. | 静默地；悄无声息地 | fail silently（失败了却没有任何提示），是最难查的 bug 之一。 | The request fails silently, so the user never sees an error. | 请求悄悄失败了，用户根本看不到报错。
+w: swallow | /ˈswɑːloʊ/ | v. | 吞掉（错误） | swallow the error / exception：catch 住了却什么都不做。字面意思是「吞下」。 | This empty catch block swallows the error. | 这个空的 catch 块把错误吞掉了。
+w: typo | /ˈtaɪpoʊ/ | n. | 拼写错误；笔误 | typographical error 的简称。常说 fix a typo、There's a typo in the config. 提交信息里常见 Fix typo。 | There's a typo in the RPC URL. It says "mainet" with one n. | RPC 地址里有个拼写错误，写成了只有一个 n 的「mainet」。
+
+=DIALOGUE
+#39 在我电脑上明明是好的 | Kevin 负责的「连接钱包」按钮在线上时灵时不灵，他和同事 Ravi 在 Zoom 上共享屏幕结对调试。
+@ Ravi, Kevin
+A: Okay Kevin, {walk me through} it. What's going on? | 好，Kevin，给我讲讲，什么情况？
+B: The "Connect Wallet" button {fails} for some users in production. But honestly, it {works on my machine}. | 线上有些用户点「连接钱包」会失败。但说实话，在我电脑上是好的。
+A: Ha, {famous last words}. Does it fail every time? | 哈，经典台词。每次都失败吗？
+B: No, it's {intermittent}. Maybe one in five tries. That's what makes it so annoying. | 不是，是间歇性的，大概五次一次。所以才这么烦人。
+A: Any errors in the {console}? | 控制台里有报错吗？
+B: Only a yellow {warning} about a deprecated API. No red errors at all. | 只有一个关于废弃 API 的黄色警告，一个红色报错都没有。
+A: Hmm. No errors, but it still fails. So something is failing {silently}. | 嗯。没报错，但还是失败了。说明有东西在悄悄地失败。
+B: {That's what I was thinking}. | 我也是这么想的。
+~ 打开开发者工具
+A: Let's open the {network tab} and click the button. | 我们打开网络面板，点一下按钮。
+B: Okay. Look, the RPC call is still pending. After ten seconds, it's a {timeout}. | 好。看，RPC 请求一直挂着，十秒后超时了。
+A: So the call {throws}, but nobody tells the user. Can you set a {breakpoint} in the connect function? | 所以调用抛错了，但没人告诉用户。你能在连接函数里打个断点吗？
+B: Sure. Now I'll {step through} it line by line. | 好。现在我一行一行地单步执行。
+A: Stop there. {Inspect} the provider object. | 停在这儿，看一下 provider 对象。
+B: The chainId is {undefined}, and the account is {null}. | chainId 是 undefined，account 是 null。
+~ 真相大白
+A: Now look at this catch block. It's empty! | 再看这个 catch 块，是空的！
+B: Oh no. So we {swallow} the {exception} and just do nothing. | 天哪。所以我们把异常吞掉了，什么都没做。
+A: Exactly. Always log it, or show the user an error. | 没错。一定要打日志，或者给用户显示报错。
+B: Wait, there's more. We pick a random RPC from a list of five. One URL says "mainet" with one n. | 等等，还有。我们是从五个 RPC 里随机挑一个，其中一个地址写成了只有一个 n 的「mainet」。
+A: Ha! A {typo}! That explains the one in five. And locally you only use one RPC, right? | 哈！拼写错误！这就解释了为什么五次错一次。你本地只用了一个 RPC，对吧？
+B: Yep. That's why it worked on my machine. Two hours for one missing letter. | 对，所以我电脑上才没问题。少一个字母，查了两个小时。
+A: {Welcome to debugging}. | 欢迎来到调试的世界。
+B: Ha. I'll fix the typo and add proper error handling. Thanks, Ravi. {I owe you one}. | 哈。我去改拼写错误，再加上像样的错误处理。谢谢 Ravi，欠你一个人情。
+* It's an intermittent issue. It happens about ... | 这是个间歇性问题，大概……出现一次。 | It's an intermittent issue. It happens about once an hour. | 这是个间歇性问题，大概一小时出现一次。
+* It works on my machine, so it's probably ... | 在我电脑上是好的，所以可能是…… | It works on my machine, so it's probably a Node version difference. | 在我电脑上是好的，所以可能是 Node 版本不一样。
+* The ... throws when ... | ……在……的时候会报错。 | The parser throws when the input has emojis. | 输入里有 emoji 的时候，解析器会报错。
+* Can you set a breakpoint in ... and inspect ...? | 你能在……打个断点，看一下……吗？ | Can you set a breakpoint in the submit handler and inspect the form data? | 你能在提交处理函数里打个断点，看一下表单数据吗？
+* Please don't swallow the error. At least ... | 请不要把错误吞掉，至少…… | Please don't swallow the error. At least log it to the console. | 请不要把错误吞掉，至少在控制台打个日志。
+! 一段调试故事，背下来能讲给面试官听：The button failed silently, and it was intermittent. It worked on my machine. The console only showed a warning. In the network tab, I saw a timeout. I set a breakpoint and stepped through the code. When I inspected the object, the account was null and the chainId was undefined. We threw an exception but swallowed it in an empty catch block. The root cause? A typo in one RPC URL.
