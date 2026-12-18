@@ -1,0 +1,67 @@
+=UNIT 88 | 应对难缠的客户、学会说“不”
+
+=GROUP 🙂 | 情绪与评价 | 难缠客户的几种情况
+tip: 客户发火时，先处理情绪，再处理问题。第一句永远是认可对方的感受，而不是解释或反驳。
+tip: 识别危险信号：总想先干活后谈钱、每周都加「小需求」、不尊重你的时间、威胁给差评。一个 red flag 可以沟通，三个就该考虑离开。
+fam: demand（名词和动词同形）→ demanding（要求高的）；complain → complaint；understand → misunderstanding
+w: unrealistic | /ˌʌnriːəˈlɪstɪk/ | adj. | 不现实的 | an unrealistic deadline / expectation。直接对客户说 That's unrealistic 有点冲，更委婉：I'm not sure that's realistic. | A full DEX in two weeks is an unrealistic deadline. | 两周做完一个完整的去中心化交易所，这个截止日期不现实。
+w: urgent | /ˈɜːrdʒənt/ | adj. | 紧急的 | 有些客户什么都说 urgent。可以反问优先级：Is this urgent, or can it wait until Monday? | He marks every request as urgent, even small text changes. | 他每个需求都标成紧急，连改个文字都是。
+w: demand | /dɪˈmænd/ | n. / v. | 要求；强硬地要求 | 英文里 demand 语气很强（几乎是命令），提自己的需求时用 request 或 ask。说客户 demanding 就是「要求很多、很难伺候」。 | It wasn't really a request. It was a demand. | 那其实不是请求，是命令。
+w: complaint | /kəmˈpleɪnt/ | n. | 投诉；抱怨 | make / file a complaint；动词是 complain about。处理投诉第一句：Thanks for letting me know. | We got a complaint from a user about the slow checkout. | 我们收到一个用户投诉结账太慢。
+w: misunderstanding | /ˌmɪsʌndərˈstændɪŋ/ | n. | 误会 | 委婉地指出对方理解错了：I think there's been a misunderstanding. 比 You're wrong 体面得多。 | I think there's been a misunderstanding about what's in milestone one. | 我觉得关于第一阶段包含什么，我们之间有点误会。
+w: red flag | /red flæɡ/ | phr. | 危险信号；警示信号 | 一般跟朋友说，不直接对客户说。反义词 green flag（好的信号）。 | A client who won't pay a deposit is a big red flag. | 不肯付定金的客户是一个很大的危险信号。
+
+=GROUP 💬 | 沟通与表达 | 礼貌地说「不」
+tip: 说「不」的万能公式：认可感受 → 说不行（加 I'm afraid）→ 一句原因 → 给替代方案（What I can do is...）。永远给对方一个「可以」，这样就不是单纯的拒绝。
+tip: I'm afraid 在这里不是「我害怕」，而是「恐怕、很遗憾」，是英语里把拒绝说软的最常用开头。
+fam: diplomat → diplomatic → diplomatically
+w: I understand your frustration | /aɪ ˌʌndərˈstænd jɔːr frʌˈstreɪʃn/ | phr. | 我理解你的不满 | 客户生气时的第一句。只认可感受，不等于认错。也可以说 I can see why you're frustrated. | I understand your frustration. Let's look at what we can do. | 我理解你的不满。我们来看看能怎么解决。
+w: I'm afraid | /aɪm əˈfreɪd/ | phr. | 恐怕；很遗憾 | 放在坏消息前面让语气变软：I'm afraid that's not possible. 比直接说 No 礼貌很多。 | I'm afraid I can't do it for the same price. | 恐怕我没法按原价做。
+w: what I can do is | /wʌt aɪ kən duː ɪz/ | phr. | 我能做的是…… | 拒绝之后马上给替代方案，把对话从「不行」转到「可以」。 | What I can do is ship a simple version tomorrow and the full feature next week. | 我能做的是明天先上一个简化版，下周再上完整功能。
+w: diplomatic | /ˌdɪpləˈmætɪk/ | adj. | 有分寸的；会说话的 | 形容说话委婉得体：be diplomatic / a diplomatic answer。重音在 MAT：di-plo-MAT-ic。 | Your answer was firm but diplomatic. | 你的回答很坚定，但又很有分寸。
+w: to be clear | /tə bi ˈklɪr/ | phr. | 明确一下；说清楚 | 用来澄清容易误会的点，常说 Just to be clear, ... 语气中性，不带指责。 | Just to be clear, the swap feature was never in milestone one. | 明确一下，兑换功能从来不在第一阶段里。
+
+=GROUP 🧾 | 自由职业与商务 | 守住底线：坚定但不强硬
+tip: 坚定（firm）不等于强硬（rude）。语气可以很温和，内容一步不让。安全、付款、合同里写好的东西，都是底线。
+tip: 折中不是认输。meet halfway 时要换来东西：我让一步，你也让一步，比如我周末加班，你负责审计费用。
+fam: firm → firmly；negotiate → negotiable → non-negotiable
+w: pushback | /ˈpʊʃbæk/ | n. | 反对；阻力 | 名词一个词：get pushback / expect some pushback；动词写成两个词：push back on the price。 | I expect some pushback on the price, but I'm ready. | 我估计价格上会遇到一些反对，不过我准备好了。
+w: firm | /fɜːrm/ | adj. | 坚定的；不让步的 | be firm about something / a firm no。注意不要和名词 firm（公司、事务所）混淆。 | Be friendly, but stay firm about your payment terms. | 态度要友好，但在付款条件上要坚持。
+w: non-negotiable | /ˌnɑːn nɪˈɡoʊʃiəbl/ | adj. | 没得商量的；底线 | 说自己的底线：Security reviews are non-negotiable for me. 语气坚决但不失礼。 | Skipping the security review is non-negotiable. I won't do it. | 跳过安全审查这件事没得商量，我不会做的。
+w: meet halfway | /miːt ˌhæfˈweɪ/ | phr. | 各让一步；折中 | 常说 Let's meet halfway. 也说 meet someone halfway（如 I can meet you halfway）。 | Let's meet halfway. I'll work Saturday, and you cover the audit fee. | 我们各让一步吧。我周六加班，审计费用你们出。
+w: walk away | /wɔːk əˈweɪ/ | phr. | 放弃；抽身离开 | 谈判里指「不做了」：walk away from a deal / a client。知道自己什么时候该 walk away，是谈判的底气。 | If he still won't pay for extra work, I'm ready to walk away. | 如果他还是不肯为额外工作付钱，我就准备放弃这个客户。
+
+=DIALOGUE
+#88 通话前的彩排：练习对难缠客户说「不」 | 客户 Victor 要求明天就上线新功能，而且不加钱。自由开发者 Yuki 打电话前找朋友 Kevin 帮她彩排，Kevin 扮演客户。
+@ Kevin, Yuki
+A: So what's going on with your client? | 你那个客户到底怎么了？
+B: Victor wants the swap feature live by tomorrow. For free. He says it's urgent. | Victor 要兑换功能明天就上线，还不给钱。他说很紧急。
+A: Tomorrow? That's completely unrealistic. | 明天？这根本不现实。
+B: I know. And it wasn't a request. It was a demand. He also sent a long complaint about the timeline. | 我知道。而且那不是请求，是命令。他还发了一大段话抱怨时间安排。
+A: Hmm. Has he done this before? | 嗯，他以前也这样吗？
+B: Twice. Every week there's a new "tiny" feature. | 两次了。每周都有一个新的「小」功能。
+A: That's a red flag. But OK, let's practice. I'll be Victor. Ready? | 这是个危险信号。不过好吧，我们练一下。我来演 Victor，准备好了吗？
+~ 彩排
+A: "Yuki, we need this live tomorrow. Our competitor just launched theirs!" | 「Yuki，我们明天就要上线。我们的竞争对手刚刚上线了！」
+B: "I understand your frustration, Victor. That's {a tough spot}." | 「我理解你的不满，Victor。这确实很难办。」
+A: Good start. "So you'll do it?" | 开头不错。「所以你会做吧？」
+B: "I'm afraid tomorrow isn't possible. The swap needs a security review first. That part is non-negotiable." | 「恐怕明天不行。兑换功能必须先做安全审查，这一点没得商量。」
+A: "Come on, it's one feature. Just work the weekend." | 「拜托，就一个功能。周末加个班嘛。」
+B: "What I can do is ship a simple price page tomorrow. The full swap can go live next Friday." | 「我能做的是明天先上一个简单的价格页面，完整的兑换功能下周五上线。」
+A: Nice! You're being firm, but still diplomatic. What if you get pushback on the price? | 不错！你很坚定，但又很有分寸。如果他在价格上不同意呢？
+B: Then I'll offer to meet halfway. Saturday at my normal rate, not double. | 那我就提出各让一步：周六加班按正常价，不收双倍。
+~ 底线在哪
+A: And if he still says no? | 那如果他还是不同意呢？
+B: Then I walk away. I've {bent over backwards} for this guy. | 那我就不做了。我为这个人已经尽了全力了。
+A: Are you OK with losing the money? | 你能接受少了这笔钱吗？
+B: Honestly, yes. He's 30% of my income, but 80% of my stress. | 说实话，能。他占我三成收入，却占了我八成的压力。
+A: Ha! {That says it all}. One more tip: start the call by fixing the misunderstanding about milestones. | 哈！这句话说明一切了。再给个建议：通话一开始先把里程碑那个误会说清楚。
+B: Good idea. "Just to be clear, the swap was never in milestone one. The contract puts it in milestone two." | 好主意。「明确一下，兑换功能从来不在第一阶段里，合同里写的是第二阶段。」
+A: Exactly. Say it calmly, then {put it in writing}. {You've got this}. | 没错。语气平静地说，然后书面发一份。你可以的。
+B: Thanks, Kevin. {Wish me luck}! | 谢谢你，Kevin。祝我好运吧！
+* I understand your frustration. ... | 我理解你的不满。……（先认可情绪） | I understand your frustration. Let me check what went wrong. | 我理解你的不满，我查一下哪里出了问题。
+* I'm afraid ... isn't possible, because ... | 恐怕……做不到，因为…… | I'm afraid Friday isn't possible, because the testnet is down. | 恐怕周五做不到，因为测试网挂了。
+* What I can do is ... | 我能做的是…… | What I can do is fix the critical bug today and the rest on Monday. | 我能做的是今天先修严重的 bug，其他的周一再修。
+* Let's meet halfway: ... | 我们各让一步：…… | Let's meet halfway: I'll add the feature, and we push the deadline by three days. | 我们各让一步：我加这个功能，截止日期往后推三天。
+* Just to be clear, ... | 明确一下，…… | Just to be clear, the price doesn't include hosting. | 明确一下，这个价格不包括服务器费用。
+! 对客户说「不」的四步模板，背熟：I understand your frustration. I'm afraid [tomorrow] isn't possible, because [the code needs a security review]. What I can do is [ship a simple version tomorrow and the full feature next Friday]. Does that work for you? 记住：坚定不等于强硬，每次说「不」都要附带一个「可以」。
