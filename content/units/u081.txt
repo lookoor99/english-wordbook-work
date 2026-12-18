@@ -1,0 +1,71 @@
+=UNIT 81 | 系统设计面试
+
+=GROUP 🏗️ | 架构与设计 | 先别画图：问需求、估规模
+tip: 系统设计面试最大的坑是一上来就画架构图。先花 5 分钟问清楚：Before I jump into the design, can I ask a few clarifying questions? 面试官就是在看你会不会问。
+tip: 需求分两类说：功能需求（系统要做什么）和非功能需求（要多快、多稳、多大规模）。把这两个词说出来，面试官马上知道你有章法。
+fam: require → requirement；functional → non-functional；read-heavy ↔ write-heavy
+w: functional requirement | /ˈfʌŋkʃənl rɪˈkwaɪərmənt/ | phr. | 功能需求 | 指「系统要做什么」：用户能登录、能看交易记录。一般用复数：Let me start with the functional requirements. | The main functional requirement is that users can see their latest transactions. | 最主要的功能需求是用户能看到自己最近的交易。
+w: non-functional requirement | /ˌnɑːn ˈfʌŋkʃənl rɪˈkwaɪərmənt/ | phr. | 非功能需求 | 指「系统要做得多好」：延迟、可用性、一致性、安全。口语里也简称 NFRs。 | For non-functional requirements, I'd say low latency is the most important. | 非功能需求方面，我觉得低延迟最重要。
+w: traffic | /ˈtræfɪk/ | n. | 流量；访问量 | 不可数：a lot of traffic，不说 many traffics。常见搭配：handle traffic、peak traffic（高峰流量）、a traffic spike（流量突增）。 | How much traffic should we expect at peak? | 高峰期大概会有多少流量？
+w: read-heavy | /ˈriːd ˌhevi/ | adj. | 读多写少的 | 反义词 write-heavy。说出大概的读写比例会显得很专业：It's read-heavy, maybe 100 reads per write. | This system is very read-heavy, so a cache will help a lot. | 这个系统读远多于写，所以加缓存会很有用。
+w: back-of-the-envelope | /ˌbæk əv ði ˈenvəloʊp/ | adj. | 粗略估算的 | 字面是「在信封背面算一算」，专指快速心算。常说 a quick back-of-the-envelope estimate。数字取整就行，边算边说出来，面试官要看的是思路。 | Let me do a quick back-of-the-envelope estimate for storage. | 我快速粗算一下存储量。
+w: high-level design | /ˌhaɪ ˌlevl dɪˈzaɪn/ | phr. | 整体设计；概要设计 | high-level 是「宏观、不讲细节」，不是「高级」。对应的是 deep dive（深入讲某一块）。套路：先画 high-level，再挑一个模块深入。 | Let me sketch a high-level design first, and then we can deep dive into any part. | 我先画一个整体设计，然后可以挑任何一块深入讲。
+
+=GROUP 🏗️ | 架构与设计 | 扛住规模：扩展服务和数据库
+tip: 扩展有两条路：scale up（换更大的机器，即 vertical）和 scale out（加更多机器，即 horizontal）。答题节奏：先说最简单的方案，再说它的极限，再说下一步。这个节奏最加分。
+tip: 中文说的「分库分表」，英文基本就叫 sharding；「主从复制」叫 replication。现在更常说 primary / replica，少说 master / slave。
+fam: shard → sharding；replicate → replica → replication；scale → scaling → scalable
+w: vertical scaling | /ˈvɜːrtɪkl ˈskeɪlɪŋ/ | phr. | 垂直扩展 | 就是给一台机器加 CPU 和内存，也叫 scale up。优点是简单，缺点是有上限、越来越贵。 | Vertical scaling is the easiest first step, but it has a hard limit. | 垂直扩展是最简单的第一步，但它有硬性上限。
+w: horizontal scaling | /ˌhɔːrəˈzɑːntl ˈskeɪlɪŋ/ | phr. | 水平扩展 | 加更多机器分担负载，也叫 scale out。前提是服务无状态（stateless），前面放一个负载均衡（load balancer）。 | Our API servers are stateless, so horizontal scaling is easy. | 我们的 API 服务是无状态的，所以水平扩展很容易。
+w: sharding | /ˈʃɑːrdɪŋ/ | n. | 分片；分库分表 | 一定要说清楚 shard key（分片键）：shard by user ID / by wallet address。再补一句它的代价：跨分片查询会变难。 | With sharding by wallet address, each user's data lives on one database. | 按钱包地址分片之后，每个用户的数据都在同一个库里。
+w: replication | /ˌreplɪˈkeɪʃn/ | n. | 复制；主从复制 | read replica 是只读副本，专门扛读流量。说法：primary-replica replication。注意副本之间有延迟，叫 replication lag。 | With replication, we can send most reads to the read replicas. | 有了主从复制，大部分读请求可以发到只读副本上。
+w: message queue | /ˈmesɪdʒ kjuː/ | phr. | 消息队列 | Kafka、RabbitMQ、SQS 都算。作用：解耦、削峰、异步处理。queue 读音和字母 Q 一样，/kjuː/。 | We push new blocks into a message queue, so the indexer can process them at its own pace. | 我们把新区块推进消息队列，这样索引服务可以按自己的节奏处理。
+
+=GROUP 🚀 | 部署与运维 | 挂了怎么办：可用性和一致性
+tip: 面试官最爱追问：What happens if this node goes down? 答题三步：先指出单点故障，再说怎么加冗余，最后说怎么自动切换。
+tip: eventual consistency 不是缺点，是一个取舍。说的时候一定带上理由：A two-second delay is fine for a transaction history page.
+fam: fail → failure → failover；available → availability；consistent → consistency
+w: single point of failure | /ˈsɪŋɡl pɔɪnt əv ˈfeɪljər/ | phr. | 单点故障 | 简写 SPOF，但口语里说全称更好懂。常用动词 remove / eliminate a single point of failure。 | Right now the primary database is a single point of failure. | 现在主数据库是一个单点故障。
+w: redundancy | /rɪˈdʌndənsi/ | n. | 冗余 | 在技术里是好词：add redundancy。小心：在英国职场 redundancy 也指「裁员」，看上下文。 | We add redundancy by running two instances in different availability zones. | 我们在两个不同的可用区各跑一个实例来做冗余。
+w: failover | /ˈfeɪloʊvər/ | n. | 故障转移；自动切换 | 名词写成一个词；动词写成两个词 fail over：The database fails over to a replica. | If the primary goes down, automatic failover promotes a replica in about 30 seconds. | 如果主库挂了，自动故障转移大约 30 秒内就会把一个副本提升为主库。
+w: high availability | /ˌhaɪ əˌveɪləˈbɪləti/ | phr. | 高可用 | 简称 HA。常配数字说：99.9% uptime，也就是 three nines。形容词说法：The service must be highly available. | For this feature, high availability matters more than strong consistency. | 对这个功能来说，高可用比强一致更重要。
+w: eventual consistency | /ɪˈventʃuəl kənˈsɪstənsi/ | phr. | 最终一致性 | 数据会短暂不一致，但最终会一致；对比 strong consistency。eventual 是「最终的」，不是「偶尔的」，别和 occasional 混。 | Eventual consistency is fine here, because users won't notice a two-second delay. | 这里用最终一致性没问题，因为用户注意不到两秒的延迟。
+
+=DIALOGUE
+#81 设计一个钱包交易记录服务 | Kevin 在面试加密钱包公司 Orbit Wallet 的高级后端岗位，面试官 Priya 让他在 45 分钟里设计一个「交易记录」服务。
+@ Priya, Kevin
+A: OK, Kevin. Here's the prompt. Design a service that shows a user's transaction history in our wallet app. | 好，Kevin，题目是这样的：设计一个服务，在我们的钱包 App 里展示用户的交易记录。
+B: Got it. Before I {jump into} the design, can I ask a few {clarifying questions}? | 明白。开始设计之前，我能先问几个问题确认一下需求吗？
+A: Of course. {Go ahead}. | 当然，请说。
+B: For functional requirements, users open the app and see their recent transactions. Do we need search or filters? | 功能需求方面，用户打开 App 能看到最近的交易。需要搜索或者筛选吗？
+A: Let's keep it simple. Just the latest transactions, newest first. | 简单点，只要最新的交易，按时间倒序。
+B: OK. For non-functional requirements, I'm guessing low latency matters. How much traffic are we talking about? | 好的。非功能需求方面，我猜低延迟很重要。我们说的流量大概是多少？
+A: About ten million daily users. Most of them just open the app and look. | 大概一千万日活。大部分人只是打开 App 看一眼。
+B: So it's very read-heavy. Let me do a quick back-of-the-envelope estimate. | 那就是读多写少。我快速粗算一下。
+A: Sure, {take your time}. | 好，不着急。
+B: Ten million users, ten opens a day. That's about 1,200 reads per second on average. Maybe five times that at peak. | 一千万用户，每人每天打开十次，平均每秒大约 1200 次读，高峰期可能是五倍。
+~ 先画整体，再谈扩展
+B: OK, here's my high-level design. An indexer reads new blocks and writes transactions to a database. The app reads through an API. | 好，这是我的整体设计：一个索引服务读取新区块，把交易写进数据库，App 通过 API 来读。
+A: {Makes sense}. What happens when one database can't keep up? | 有道理。一个数据库扛不住的时候怎么办？
+B: The easy first step is vertical scaling. Just a bigger machine. But that {hits a wall} pretty fast. | 最简单的第一步是垂直扩展，换一台更大的机器。但这很快就会到头。
+A: Right. So what's next? | 对。那下一步呢？
+B: Since it's read-heavy, I'd add replication and send reads to replicas. The API layer gets horizontal scaling behind a load balancer. | 既然读多写少，我会加主从复制，把读请求发到副本上。API 层放在负载均衡后面做水平扩展。
+A: And when the data is too big for one database? | 那数据大到一个库放不下的时候呢？
+B: Then sharding by wallet address. Each user's data lives on one shard, so queries stay simple. | 那就按钱包地址分片。每个用户的数据都在一个分片上，查询还是很简单。
+A: Nice. How does the indexer handle a sudden spike, like a big NFT mint? | 不错。那遇到流量突增，比如一个大的 NFT 铸造活动，索引服务怎么扛？
+B: I'd push new blocks into a message queue. The indexer reads from it at its own pace, so nothing gets lost. | 我会把新区块推进消息队列，索引服务按自己的节奏去读，这样什么都不会丢。
+~ 挂了怎么办
+A: OK, let's talk about failures. Do you see a single point of failure here? | 好，我们聊聊故障。你觉得这里有单点故障吗？
+B: Hmm, yes. The primary database. If it goes down, nobody can see anything. | 嗯，有。主数据库。它一挂，谁都看不到数据了。
+A: So how would you fix that? | 那你怎么解决？
+B: Add redundancy. Replicas in two availability zones, with automatic failover if the primary dies. | 加冗余。在两个可用区放副本，主库挂了就自动故障转移。
+A: Good. Here, is high availability or strong consistency more important? | 很好。在这个场景里，高可用和强一致哪个更重要？
+B: Availability. Eventual consistency is fine. If a new transaction shows up two seconds late, {no one will notice}. | 高可用。最终一致性就够了。新交易晚两秒出现，没人会注意到。
+A: I like that you explained the {trade-off}. Five minutes left. Anything you'd improve? | 我喜欢你把取舍讲清楚了。还剩五分钟，还有什么想优化的吗？
+B: I'd cache the first page for each user. That's what almost everyone looks at. | 我会给每个用户的第一页加缓存，因为几乎所有人只看第一页。
+* Before I jump into ..., can I ask a few clarifying questions? | 在开始……之前，我能先问几个问题确认一下吗？ | Before I jump into the code, can I ask a few clarifying questions about the input? | 写代码之前，我能先问几个关于输入的问题吗？
+* The easy first step is ..., but ... | 最简单的第一步是……，但是…… | The easy first step is a bigger server, but it gets expensive fast. | 最简单的第一步是换更大的服务器，但很快就会变得很贵。
+* If ... goes down, ... | 如果……挂了，…… | If the cache goes down, every request hits the database. | 如果缓存挂了，所有请求都会打到数据库上。
+* ... is fine here, because ... | 这里用……就够了，因为…… | A simple cron job is fine here, because the report only runs once a day. | 这里用一个简单的定时任务就够了，因为报表一天只跑一次。
+* The trade-off is ... | 代价是……；取舍在于…… | The trade-off is a bit more complexity for much better uptime. | 代价是复杂度高一点，但可用性好很多。
+! 系统设计面试五步走，背下来每次照着说：First, I'll clarify the functional requirement list and the non-functional requirement list. Second, a quick back-of-the-envelope estimate of traffic: is it read-heavy? Third, a high-level design. Fourth, scaling: vertical scaling first, then replication, horizontal scaling and sharding, with a message queue for spikes. Finally, I'll remove every single point of failure with redundancy and failover, and explain why high availability with eventual consistency is good enough.
