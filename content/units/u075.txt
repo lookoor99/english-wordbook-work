@@ -1,0 +1,66 @@
+=UNIT 75 | 给不懂技术的客户讲 Web3
+
+=GROUP 💬 | 沟通与表达 | 把复杂的东西讲简单
+tip: 给非技术客户讲技术的三步：In simple terms, ...（先一句话说结论）→ Think of it as ...（打个比方）→ Under the hood, ...（客户想听时再讲原理）。
+tip: 发现自己用了太多术语时，主动说一句：Sorry, that was a lot of jargon. Let me say it in plain English. 客户会很感激。
+fam: analogy → analogous；essential → essentially；in simple terms = in plain English = in layman's terms
+w: in simple terms | /ɪn ˌsɪmpl ˈtɜːrmz/ | phr. | 简单来说 | 用来切换成大白话，放句首。同义：in plain English、in layman's terms。 | In simple terms, a smart contract is a program that holds money and follows fixed rules. | 简单来说，智能合约就是一个管钱、并且按固定规则办事的程序。
+w: think of it as | /ˈθɪŋk əv ɪt æz/ | phr. | 你可以把它想成…… | 打比方最常用的开头，后接名词。Think of it as ..., but ...（可以把它想成……，只不过……）。 | Think of it as a shared bank account that no single person controls. | 你可以把它想成一个共同的银行账户，没有任何一个人能单独控制。
+w: analogy | /əˈnælədʒi/ | n. | 类比；比方 | use an analogy、a good analogy。重音在第二音节 a-NAL-o-gy。讲解前常说 Let me use an analogy.（我打个比方） | Let me use an analogy. A wallet is more like a keychain than a bank account. | 我打个比方：钱包更像是一串钥匙，而不是银行账户。
+w: essentially | /ɪˈsenʃəli/ | adv. | 本质上；基本上 | 用来总结要点，和 basically 类似，但更显专业。常放句首：Essentially, ... | Essentially, the token is a digital receipt that proves you paid. | 本质上，这个代币就是一张数字收据，证明你付过钱。
+w: jargon | /ˈdʒɑːrɡən/ | n. | 行话；术语 | 不可数。too much jargon、avoid jargon、without the jargon。 | Sorry, that was a lot of jargon. Let me say it again in plain English. | 抱歉，刚才术语太多了，我用大白话再说一遍。
+w: under the hood | /ˌʌndər ðə ˈhʊd/ | phr. | 在底层；内部原理上 | 原意是「汽车引擎盖下面」，指技术实现细节。和客户说：Under the hood, it's ..., but your users never see that. | Under the hood, it's a smart contract on Base, but users just see a normal app. | 底层是 Base 上的一个智能合约，但用户看到的只是一个普通应用。
+w: behind the scenes | /bɪˌhaɪnd ðə ˈsiːnz/ | phr. | 在幕后；在后台 | 和 under the hood 相近但更宽泛：指用户看不到的流程，不一定是技术。 | Behind the scenes, we pay the gas for your customers, so they never see it. | 在后台由我们替你的顾客付 Gas，他们完全感觉不到。
+
+=GROUP 🧾 | 自由职业与商务 | 从客户的生意说起
+tip: 别一上来就讲区块链。先问客户：What's your biggest pain point right now? 再说你的方案怎么解决它。客户买的是结果，不是技术。
+tip: pain point 就是我们常说的「痛点」；value proposition 口语常简称 value prop。
+w: pain point | /ˈpeɪn ˌpɔɪnt/ | phr. | 痛点 | the biggest pain point、address / solve a pain point。需求沟通时最好用的问题：What's your biggest pain point right now? | Their biggest pain point is the 3 percent card fee on every order. | 他们最大的痛点是每笔订单都要交 3% 的刷卡手续费。
+w: middleman | /ˈmɪdlmæn/ | n. | 中间人；中间商 | 复数 middlemen。讲区块链价值的经典说法：cut out the middleman（去掉中间商）。 | With stablecoins, we cut out the middleman, so cross-border payments settle in minutes. | 用稳定币可以去掉中间商，跨境付款几分钟就能到账。
+w: value proposition | /ˌvæljuː ˌprɑːpəˈzɪʃn/ | phr. | 价值主张 | 一句话说清「客户为什么要用你」。口语简称 value prop：What's the value prop for small shops? | What's the value proposition for a coffee shop owner? Lower fees, or more customers? | 对咖啡店老板来说，价值主张是什么？手续费更低，还是顾客更多？
+w: real-world | /ˌriːəl ˈwɜːrld/ | adj. | 现实中的；实际的 | 放在名词前，要加连字符：a real-world example、real-world use case。单独用时说 in the real world（不加连字符）。 | Can you give me a real-world example? | 你能给我举个现实中的例子吗？
+w: mainstream | /ˈmeɪnstriːm/ | adj. / n. | 主流（的） | go mainstream（变成主流）、mainstream users（普通大众用户）。 | Crypto won't go mainstream until it feels like a normal app. | 在用起来像普通应用之前，加密是不会成为主流的。
+
+=GROUP 🏗️ | 架构与设计 | 用户体验和风险
+tip: friction 是产品经理最爱的词：每多一个弹窗、一步签名、一次切网络，都是 friction。Less friction, more sales.
+tip: 一定要主动跟客户讲清风险：On-chain transfers are irreversible. 没有「撤回」，也没有客服能帮你退款。提前讲比出事后解释好一百倍。
+w: user-friendly | /ˌjuːzər ˈfrendli/ | adj. | 易用的；对用户友好的 | 有连字符。口语也说 easy to use。客户常提的要求：Can we make it more user-friendly? | The old flow wasn't very user-friendly, so we cut it from seven steps to two. | 旧流程不太好用，所以我们把它从七步砍到了两步。
+w: onboarding | /ˈɑːnbɔːrdɪŋ/ | n. | 新用户引导；入职引导 | 两个意思：新用户注册上手的流程（onboarding flow），和新员工入职。动词 onboard new users。 | With email login, onboarding takes about thirty seconds. | 用邮箱登录的话，新用户上手大概只要三十秒。
+w: friction | /ˈfrɪkʃn/ | n. | 摩擦；使用阻力 | 产品术语：reduce friction、remove friction、add friction。 | Every extra pop-up adds friction, and we lose users. | 每多一个弹窗就多一分阻力，我们就会流失用户。
+w: irreversible | /ˌɪrɪˈvɜːrsəbl/ | adj. | 不可逆的；无法撤回的 | 必须给客户讲清的风险：Blockchain transactions are irreversible。重音在 VER。 | Blockchain payments are irreversible, so we added a confirmation screen. | 区块链付款是不可撤回的，所以我们加了一个确认页面。
+
+=DIALOGUE
+#75 给票务公司老板讲 NFT 门票 | 自由职业开发者 Daniel 和演出票务公司的老板 Maria 第一次视频沟通。Maria 完全不懂区块链，但被假票和黄牛搞得很头疼。
+@ Maria, Daniel
+A: Daniel, {let me be honest}. I don't really get blockchain. My team says we need it. | Daniel，我说实话。我不太懂区块链，是我团队说我们需要它。
+B: {No worries}. Let's start with your business. What's your biggest pain point right now? | 没关系。我们先从你的业务说起。你现在最大的痛点是什么？
+A: Fake tickets. And scalpers who resell them for three times the price. | 假票。还有黄牛，把票以三倍的价格倒卖。
+B: Got it. And the resale sites take a big cut too, right? | 明白。转售网站也要抽一大笔吧？
+A: Twenty percent! That middleman makes more than we do. | 百分之二十！那个中间商赚得比我们还多。
+~ 用大白话讲原理
+B: Okay. In simple terms, each ticket becomes a digital item that can't be copied. | 好。简单来说，每张票都变成一个无法复制的数字物品。
+A: Like a PDF? | 像 PDF 那样？
+B: {Not quite}. Let me use an analogy. Think of it as a concert wristband with a chip, but on your phone. | 不完全是。我打个比方。你可以把它想成一个带芯片的演唱会手环，只不过在手机上。
+A: Okay, that I understand. But what is it, technically? | 好，这个我懂了。那技术上它到底是什么？
+B: Under the hood, it's an NFT. Essentially, a public record of who owns each ticket. | 底层是一个 NFT。本质上就是一份公开记录，写着每张票归谁。
+A: Wait, NFTs? Aren't those the monkey pictures? | 等等，NFT？不就是那些猴子图片吗？
+B: Ha, {I get that a lot}. Forget the hype. This is a real-world use of the same tech. | 哈，好多人这么问。忘掉那些炒作吧，这是同一种技术在现实中的应用。
+A: And we can set rules? Like, no reselling for more than ten percent above face value? | 那我们能定规则吗？比如转卖价格不能比票面高 10% 以上？
+B: Exactly. And you earn a fee on every resale. That's the value proposition for you. | 没错。而且每次转卖你都能收一笔费用。这就是对你来说的价值所在。
+~ 顾客会不会用
+A: My customers aren't crypto people, though. My mom buys tickets from us! | 不过我的顾客不是玩加密的。我妈都在我们这儿买票！
+B: {Totally fair}. So we keep it user-friendly. They sign up with email. No wallet, no seed phrase. | 完全理解。所以我们会做得很好用。用邮箱注册，不用钱包，也不用助记词。
+A: What about fees? Gas, or whatever it's called? | 那手续费呢？叫 Gas 还是什么来着？
+B: Behind the scenes, we pay it. It's less than one cent per ticket. | 在后台由我们来付，每张票不到一美分。
+A: So the onboarding is just like any other app? | 所以注册上手就跟其他应用一样？
+B: Yes. Less friction means more sales. That's how this stuff goes mainstream. | 对。阻力越小，卖得越多。这些东西就是这样变成主流的。
+A: Any risks I should know about? | 有什么风险是我需要知道的吗？
+B: One big one. Transfers are irreversible. If a fan sends a ticket to the wrong person, we can't undo it. | 有一个大的：转移是不可逆的。如果粉丝把票发错了人，我们没法撤回。
+A: Okay, {good to know}. Honestly, this is the first time crypto made sense to me. | 好，知道了。说实话，这是我第一次听懂加密这些东西。
+B: Ha, {I'll take that}! I'll send you a one-page proposal. No jargon, I promise. | 哈，我就当这是夸奖了！我会给你发一页的方案，保证没有术语。
+* In simple terms, ... | 简单来说…… | In simple terms, gas is a small fee to process a payment. | 简单来说，Gas 就是处理一笔付款的一点手续费。
+* Think of it as ..., but ... | 你可以把它想成……，只不过…… | Think of it as a bank transfer, but it arrives in seconds. | 你可以把它想成银行转账，只不过几秒钟就到账。
+* Under the hood, it's ... Essentially, ... | 底层是……，本质上…… | Under the hood, it's a smart contract. Essentially, it's code that holds the money. | 底层是一个智能合约，本质上就是一段管钱的代码。
+* What's your biggest pain point with ...? | 在……方面你最大的痛点是什么？ | What's your biggest pain point with your current payment provider? | 你现在的支付服务商最让你头疼的是什么？
+* Less ... means more ... | ……越少，……越多 | Fewer steps mean more sign-ups. | 步骤越少，注册的人越多。
+! 给客户讲任何技术都用这四步（背下来）：1. What's your biggest pain point right now? 2. In simple terms, it ... 3. Think of it as ..., but ... 4. Under the hood, it's ..., but your customers never see that. One thing to know: on-chain transfers are irreversible.
