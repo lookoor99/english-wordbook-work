@@ -1,0 +1,68 @@
+=UNIT 84 | 和客户的第一次需求沟通
+
+=GROUP 🤝 | 会议与协作 | 第一次通话：搞懂项目和人
+tip: discovery call 的目标不是推销自己，而是听。客户说 70%，你说 30%。最好的开场：I read your brief, but I'd love to hear it in your own words.
+tip: 一定要问清两个人：谁拍板（decision maker），谁日常对接（point of contact）。很多项目卡住，是因为你一直在跟不能拍板的人聊。
+fam: discover → discovery；decide → decision → decision maker
+w: discovery call | /dɪˈskʌvəri kɔːl/ | phr. | 需求沟通电话；初次了解电话 | 接单前的第一次通话，一般 20–30 分钟。约法：Would you be open to a 30-minute discovery call this week? | Let's book a quick discovery call before I send a quote. | 我报价之前，我们先约个简短的需求沟通电话吧。
+w: brief | /briːf/ | n. | 需求简介；项目说明 | 客户写的项目简要说明，常说 the project brief / the client brief。动词 brief someone 是「给某人做简要说明」。 | I read your brief, but I have a few questions about the user flow. | 我看了你们的需求说明，不过对用户流程还有几个问题。
+w: target user | /ˈtɑːrɡɪt ˈjuːzər/ | phr. | 目标用户 | 常问：Who's the target user? 对 Web3 项目特别重要：用户是老币圈玩家，还是从没用过钱包的普通人，设计完全不一样。 | Our target users are regular runners, not crypto people. | 我们的目标用户是普通跑步爱好者，不是币圈的人。
+w: decision maker | /dɪˈsɪʒn ˌmeɪkər/ | phr. | 决策者；拍板的人 | 委婉的问法：Who else is involved in the decision? 比直接问 Are you the boss? 礼貌得多。 | Who's the final decision maker on budget? | 预算最后由谁拍板？
+w: point of contact | /pɔɪnt əv ˈkɑːntækt/ | phr. | 对接人；联系人 | 常说 main point of contact / single point of contact，缩写 POC（注意 POC 也可能指 proof of concept，看上下文）。 | Lena will be your main point of contact day to day. | 日常主要由 Lena 跟你对接。
+w: domain knowledge | /doʊˈmeɪn ˈnɑːlɪdʒ/ | phr. | 行业知识；领域知识 | 指对某个业务领域的理解，比如支付、医疗、DeFi。不是「域名知识」。 | I don't have much domain knowledge in fitness, so I'll ask a lot of questions. | 我对健身行业了解不多，所以会问很多问题。
+
+=GROUP 🧑‍💻 | 编码与工具 | 技术现状：现有系统和集成
+tip: 一定要问现有系统：What does your current stack look like? 你是在已有系统上加功能，还是从零开始，报价可能差一倍。
+tip: integrate 后面接 with 或 into：integrate with Stripe / integrate it into the app。名词是 integration。
+fam: integrate → integration；house → in-house ↔ outsource
+w: existing system | /ɪɡˈzɪstɪŋ ˈsɪstəm/ | phr. | 现有系统 | 常问：Can you tell me about your existing system? 也说 current setup / current stack。 | The new feature has to work with their existing system. | 新功能必须能和他们现有的系统配合。
+w: integrate | /ˈɪntɪɡreɪt/ | v. | 集成；对接 | integrate with + 系统：integrate with your backend。重音在第一个音节：IN-te-grate。 | I'll integrate with your Node backend instead of replacing it. | 我会对接你们的 Node 后端，而不是替换掉它。
+w: third-party | /ˌθɜːrd ˈpɑːrti/ | adj. | 第三方的 | a third-party service / API / library。注意 third 的 th 是咬舌音，不要读成 sird。 | We use a third-party service for login and email. | 我们登录和邮件都用的是第三方服务。
+w: in-house | /ˌɪn ˈhaʊs/ | adj. / adv. | 内部的；公司自己的 | an in-house team（自己的团队），反义是 outsource（外包）。也可以作副词：We built it in-house. | Their in-house team will maintain the code after launch. | 上线之后由他们自己的团队维护代码。
+
+=GROUP 🧾 | 自由职业与商务 | 钱、时间和合作方式
+tip: 问预算不用不好意思，这是专业的表现：Do you have a budget range in mind? Even a rough range helps me shape the proposal. 客户不说，你可以给两档方案让他选。
+tip: 给客户讲清楚你的工作节奏：短周期迭代，每周演示一次。客户最怕的是钱付了几周没消息。
+fam: deliver → delivery → deliverable；iterate → iteration
+w: budget | /ˈbʌdʒɪt/ | n. | 预算 | 问法：What budget do you have in mind? / Do you have a budget range? 比 How much money do you have? 专业得多。 | Do you have a budget range in mind for the first version? | 第一版你们心里有个预算范围吗？
+w: launch date | /lɔːntʃ deɪt/ | phr. | 上线日期 | 常问：Is the launch date fixed, or is there some flexibility? 有外部活动（大会、营销）的日期通常改不了。 | Is the launch date fixed, or is there some flexibility? | 上线日期是定死的，还是有一些弹性？
+w: deliverable | /dɪˈlɪvərəbl/ | n. | 交付物 | 合同和报价里的高频词，指每个阶段要交的具体东西。常用复数：the deliverables for phase one。 | The first deliverable is a clickable demo on testnet. | 第一个交付物是一个部署在测试网上、可以点击的演示版。
+w: kickoff | /ˈkɪkɔːf/ | n. | 启动会；项目启动 | 来自足球「开球」。常说 a kickoff call / kickoff meeting。动词短语写成两个词：kick off the project。 | If you're happy with the proposal, we can do a kickoff next Monday. | 如果你对方案满意，我们下周一就可以开启动会。
+w: iteration | /ˌɪtəˈreɪʃn/ | n. | 迭代 | in short iterations（小步迭代）。比中文的「迭代」用得更具体，常指一个固定周期，比如一周。 | We'll work in one-week iterations, with a demo every Friday. | 我们按一周一个迭代来做，每周五演示一次。
+w: feedback loop | /ˈfiːdbæk luːp/ | phr. | 反馈循环；反馈周期 | 常说 a short / tight feedback loop（反馈来得快）。客户反馈越快，返工越少。 | A short feedback loop saves both of us a lot of rework. | 反馈周期短一点，能省掉我们双方很多返工。
+
+=DIALOGUE
+#84 第一次需求沟通电话 | 自由开发者 Mei 和跑步 App「Stride」的创始人 Daniel 开一个 30 分钟的需求沟通电话，聊他们想加的链上积分奖励功能。
+@ Mei, Daniel
+A: Hi Daniel, thanks for {making the time} for this discovery call. I read your brief, but I'd love to hear it {in your own words}. | 嗨 Daniel，谢谢你抽时间来开这个需求沟通电话。你们的需求说明我看了，不过还是想听你亲口讲讲。
+B: Sure. Stride is a running app. We want to reward users with tokens when they hit their goals. | 好的。Stride 是一个跑步 App。我们想在用户达成目标时奖励他们代币。
+A: Love it. Who's the target user? Crypto people, or regular runners? | 很棒。目标用户是谁？币圈的人，还是普通跑步爱好者？
+B: Regular runners. Most of them have never used a wallet. | 普通跑步的人。他们大部分从来没用过钱包。
+A: Good to know. So the wallet part should be basically invisible. | 这点很重要。那钱包这部分基本上要做到让用户无感。
+B: Exactly. {To be honest}, I don't have much domain knowledge in Web3. That's why we need you. | 没错。说实话，我对 Web3 不太懂，所以才需要你。
+A: No problem. {That's what I'm here for}. Can you tell me about your existing system? | 没问题，这就是我来的意义。能说说你们现有的系统吗？
+~ 技术现状
+B: We have a React Native app and a Node backend. Our in-house team built both. | 我们有一个 React Native 的 App 和一个 Node 后端，都是我们自己团队做的。
+A: Great. So I'd integrate with your backend, not replace anything. | 很好。那我就对接你们的后端，什么都不用替换。
+B: Right. Oh, and we use a third-party service for login. | 对。哦对了，我们登录用的是一个第三方服务。
+A: That's fine. Many of them support embedded wallets now, so that could {make life easier}. | 没问题。现在很多这类服务都支持内嵌钱包，可能会省不少事。
+B: Nice. What else do you need to know? | 不错。你还需要了解什么？
+A: Who's involved in decisions? Is it just you, or is there a cofounder too? | 哪些人参与决策？只有你，还是还有一个联合创始人？
+B: I'm the decision maker on budget. But Lena, our product manager, will be your point of contact. | 预算是我拍板。不过我们的产品经理 Lena 会跟你对接。
+~ 钱和时间
+A: Perfect. Can I ask about budget? Even a rough range helps me {shape the proposal}. | 好的。能问一下预算吗？就算是个大概范围，也能帮我把方案做得更准。
+B: We're thinking 15 to 20K for the first version. | 第一版我们大概想花一万五到两万美元。
+A: That's realistic. Do you have a launch date in mind? | 这个预算是合理的。你们心里有上线日期吗？
+B: Before the Berlin Marathon in late September. That date is fixed. | 九月底柏林马拉松之前。这个日期改不了。
+A: Doable, if we keep the scope tight. The first deliverable could be a working demo in three weeks. | 只要范围控制得紧，是可以做到的。第一个交付物可以是三周后的一个能跑的演示版。
+B: Sounds good. How do you usually like to work? | 听起来不错。你一般喜欢怎么合作？
+A: In one-week iterations. I share a build every Friday, you give feedback, and we adjust. | 一周一个迭代。我每周五给你们一个版本，你们反馈，我们再调整。
+B: I like that. A short feedback loop {works much better} for us. | 我喜欢这样。反馈周期短，对我们来说好得多。
+A: Great. I'll send a proposal by Thursday. If it looks good, we can do a kickoff next week. | 好的，我周四之前发方案给你。如果没问题，我们下周就可以开启动会。
+B: {Sounds like a plan}. Thanks, Mei! | 就这么定了。谢谢你，Mei！
+* I'd love to hear it in your own words. | 我想听你亲口讲一讲。 | I read the job post, but I'd love to hear the problem in your own words. | 招聘帖我看了，不过还是想听你亲口说说遇到的问题。
+* Can you tell me about ...? | 能跟我说说……吗？ | Can you tell me about your current deployment process? | 能跟我说说你们现在的部署流程吗？
+* Even a rough range helps me ... | 就算是个大概范围，也能帮我…… | Even a rough range helps me suggest the right option. | 就算是个大概范围，也能帮我推荐合适的方案。
+* Doable, if we ... | 如果我们……，是可以做到的。 | Doable, if we skip the admin panel in phase one. | 如果第一期不做管理后台，是可以做到的。
+* If it looks good, we can ... | 如果没问题，我们就可以…… | If it looks good, we can start on Monday. | 如果没问题，我们周一就可以开始。
+! Discovery call 问题清单，背下来每次照着问：Can you tell me the project in your own words? Who's the target user? Can you tell me about your existing system? Do we need to integrate with any third-party services? Who's the decision maker, and who's my point of contact? Do you have a budget range and a launch date in mind?
