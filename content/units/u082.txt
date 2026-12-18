@@ -1,0 +1,69 @@
+=UNIT 82 | 面试收尾、Offer 和谈薪
+
+=GROUP 💼 | 求职与面试 | 面试最后五分钟：轮到你提问
+tip: 面试官问 Do you have any questions for us? 时，千万别说 No, I don't have any questions. 这会显得你没兴趣。至少准备两个问题，最好问「成功的标准」和「团队文化」。
+tip: 面试结束 24 小时内发一封短的感谢信，三句话就够：谢谢时间、提一个聊到的具体话题、再说一次你很期待。
+fam: thank → thank-you note；ghost → ghosting → be ghosted
+w: do you have any questions for us | /duː juː hæv ˈeni ˈkwestʃənz fər ʌs/ | phr. | 你有什么问题想问我们吗 | 几乎每场面试的最后一句。好的开头：Yes, a couple. 然后问具体的问题，不要问薪水和假期（留到 Offer 阶段再谈）。 | We have about five minutes left. Do you have any questions for us? | 我们还剩大概五分钟。你有什么问题想问我们吗？
+w: what does success look like | /wʌt dʌz səkˈses lʊk laɪk/ | phr. | 做到什么样算成功 | 面试里最好用的反问，常接时间：What does success look like in the first 90 days? 既显得你看重结果，又能摸清真实期望。 | What does success look like for this role in the first six months? | 这个岗位前六个月做到什么样算成功？
+w: team culture | /tiːm ˈkʌltʃər/ | phr. | 团队文化 | 问法：How would you describe the team culture? 远程岗位可以追问：How does the team handle async communication? | How would you describe the team culture, especially for remote people? | 您怎么形容团队文化，特别是对远程的同事来说？
+w: thank-you note | /ˈθæŋk juː noʊt/ | phr. | 感谢信 | 面试后的感谢邮件，现在一般发邮件，不用手写。标题可以写 Thank you for your time today。 | I sent a short thank-you note to each interviewer that evening. | 当天晚上我给每位面试官都发了一封简短的感谢信。
+w: ghost | /ɡoʊst/ | v. | 突然不回复；玩消失 | 口语，指面试后公司（或候选人）突然再也不联系。常用被动：I got ghosted after the final round. | Two companies ghosted me after the final round. | 有两家公司在终面之后就再也没消息了。
+
+=GROUP 💼 | 求职与面试 | 拿到 Offer：看懂薪资包
+tip: 收到 Offer 先表达开心，但不要当场答应：Thank you so much! I'm really excited. Could I have a few days to review the details? 给自己留出谈的空间。
+tip: 海外 Offer 一般说年薪，而且是税前：100K 读作 a hundred K，意思是年薪十万美元。base 是固定部分，package 是全部加起来。
+fam: compete → competitive → competitor；perk = benefit（福利）
+w: offer | /ˈɔːfər/ | n. / v. | 录用通知；Offer | 动词搭配 make someone an offer（给某人发 Offer）；名词搭配 accept / decline / negotiate an offer。 | We'd like to make you an offer for the senior frontend role. | 我们想给你发高级前端岗位的 Offer。
+w: package | /ˈpækɪdʒ/ | n. | 薪资福利包 | 指工资、奖金、股权、福利加起来的总待遇，也说 compensation package。问法：Could you walk me through the full package? | The base is a bit low, but the full package is pretty good. | 底薪有点低，但整体待遇还不错。
+w: base salary | /beɪs ˈsæləri/ | phr. | 底薪；基本年薪 | 不含奖金和股权的固定年薪，口语直接说 base。谈薪时先谈 base，因为以后的涨薪通常按 base 的百分比算。 | The base salary is 100,000 dollars, plus a 10% annual bonus. | 底薪是十万美元，另外有 10% 的年终奖。
+w: salary range | /ˈsæləri reɪndʒ/ | phr. | 薪资范围 | 尽量让对方先说范围：What's the salary range for this role? 很多美国州现在要求在招聘信息里写出范围。 | Before I share my number, could you tell me the salary range for this role? | 在我说期望之前，能告诉我这个岗位的薪资范围吗？
+w: perks | /pɜːrks/ | n. | 福利；额外待遇 | 一般用复数，比 benefits 更口语。远程岗位常见：home office budget、learning budget、coworking membership。 | One of the perks is a 1,500-dollar learning budget every year. | 其中一项福利是每年 1500 美元的学习经费。
+w: signing bonus | /ˈsaɪnɪŋ ˈboʊnəs/ | phr. | 签约奖金 | 入职时一次性发的奖金，也叫 sign-on bonus。底薪谈不上去时，这是很好的替代方案。 | If the base can't go higher, would a signing bonus be possible? | 如果底薪上不去，有没有可能给一笔签约奖金？
+w: competitive | /kəmˈpetətɪv/ | adj. | 有竞争力的 | 招聘方的口头禅：a competitive salary。你也可以反过来用：I'd like the offer to be competitive with my other options. | We believe our offer is very competitive for a remote role. | 我们认为这个 Offer 在远程岗位里很有竞争力。
+
+=GROUP 💼 | 求职与面试 | 谈薪和做决定
+tip: 谈薪是正常流程，礼貌地谈一次几乎不会丢 Offer。顺序：先表达很想加入，再给数字和理由，最后问 Is there any flexibility? 说话要短，说完数字就停下来等对方回应。
+tip: 拒绝也要体面，世界很小：Thank you so much for the offer. After a lot of thought, I've decided to decline. I hope our paths cross again.
+fam: negotiate → negotiation → negotiable；accept → acceptance；reject → rejection
+w: negotiate | /nɪˈɡoʊʃieɪt/ | v. | 谈判；谈（薪资） | negotiate the offer / the salary，直接加宾语。别说 discuss the price（太像买东西）。重音在第二个音节：ne-GO-tiate。 | I'd like to negotiate the base salary a little. | 我想在底薪上再谈一谈。
+w: counteroffer | /ˈkaʊntərˌɔːfər/ | n. | 还价；反向报价 | 你对 Offer 提出的新条件就是 counteroffer。也指你现在的公司为了留你开出的条件：My company made me a counteroffer. | Here's my counteroffer: 115K base, or 108K with a signing bonus. | 我的还价是：底薪 11.5 万，或者 10.8 万加一笔签约奖金。
+w: accept | /əkˈsept/ | v. | 接受 | accept an offer。正式接受前确认书面版本：I'm happy to accept once I see it in writing. | I'm happy to accept the offer once I get the updated version. | 收到更新后的版本，我就很乐意接受这个 Offer。
+w: decline | /dɪˈklaɪn/ | v. | 婉拒 | 比 refuse / reject 礼貌得多，拒绝 Offer 或邀请都用它：I have to decline the offer. | After a lot of thought, I've decided to decline the other offer. | 考虑了很久，我决定拒掉另一个 Offer。
+w: rejection | /rɪˈdʒekʃn/ | n. | 拒绝；拒信 | 求职被拒说 get a rejection；拒信叫 a rejection email。被拒后可以礼貌地要反馈：Could you share any feedback? | Even if it's a rejection, I'd really appreciate some feedback. | 就算没通过，我也很希望能得到一些反馈。
+
+=DIALOGUE
+#82 最后一轮面试和 Offer 电话 | Jason 刚面完 DeFi 数据公司 Fernway Labs 的最后一轮，招聘专员 Hannah 先跟他收尾；三天后，她打电话来谈 Offer。
+@ Hannah, Jason
+A: OK, we're almost at time. Do you have any questions for us? | 好，时间差不多了。你有什么问题想问我们吗？
+B: Yes, two quick ones. What does success look like in the first six months? | 有，两个小问题。前六个月做到什么样算成功？
+A: {Great question}. Ship the new staking dashboard and own the frontend architecture. | 好问题。上线新的质押看板，并且负责整个前端架构。
+B: Got it. And how would you describe the team culture? | 明白。那您怎么形容团队文化？
+A: Very async, low ego. People write things down, and nobody micromanages. | 非常异步，大家没什么架子。习惯把事情写下来，也没人盯着你干活。
+B: That {sounds like a great fit} for me. What are the next steps? | 这听起来很适合我。接下来的流程是什么？
+A: We'll decide by Friday. Either way, you'll hear from me. We don't ghost people. | 我们周五前做决定。不管结果怎样，我都会联系你。我们不会把人晾着不回。
+B: I really appreciate that. Even if it's a rejection, I'd love some feedback. | 太感谢了。就算没通过，我也很想听听反馈。
+A: Of course. Thanks for your time today, Jason. | 当然。谢谢你今天抽时间，Jason。
+B: Thank you. I'll send a quick thank-you note to the panel tonight. | 谢谢。我今晚给几位面试官发封简短的感谢信。
+~ 三天后：Offer 电话
+A: Hi Jason! {I've got good news}. We'd like to make you an offer. | 嗨 Jason！好消息，我们想给你发 Offer。
+B: That's amazing. Thank you! I'm really excited. | 太棒了，谢谢！我真的很激动。
+A: The base salary is 100K a year, plus a 10% annual bonus. | 底薪是一年十万美元，另外有 10% 的年终奖。
+B: OK. Could you {walk me through} the rest of the package? | 好的。能跟我讲讲整个薪资包的其他部分吗？
+A: Sure. Some equity, a learning budget, and a few home office perks. It's all in the email. | 当然。有一些股权、学习经费，还有几项居家办公福利。邮件里都写了。
+B: Thanks. Before I accept, can I ask about the salary range for this role? | 谢谢。在我接受之前，能问一下这个岗位的薪资范围吗？
+A: It's 95 to 120K. We think the offer is very competitive for a remote role. | 是 9.5 万到 12 万。我们觉得这个 Offer 在远程岗位里很有竞争力。
+B: It's a good offer. {To be honest}, though, I have another offer at 115K. | 这个 Offer 很好。不过说实话，我手上还有一个 11.5 万的 Offer。
+A: I see. So you'd like to negotiate? | 明白。所以你想谈一谈？
+B: Yes. I'd much rather join Fernway. So here's my counteroffer: 115K base. | 是的。我更想加入 Fernway。所以我的还价是：底薪 11.5 万。
+A: Hmm. That's at the top end. If we can't get there, would a signing bonus help? | 嗯，这接近上限了。如果底薪到不了，签约奖金能帮上忙吗？
+B: Yes, that could work. 108K plus a 10K signing bonus would {close the gap} for me. | 可以，这个方案行。10.8 万加一万签约奖金，对我来说差距就补上了。
+A: {Fair enough}. If I can get that approved, are you ready to accept? | 合理。如果我能把这个批下来，你就准备接受了吗？
+B: Yes. If we get there, I'll decline the other offer this week. | 是的。如果能谈成，我这周就去拒掉另一个 Offer。
+A: Perfect. {Leave it with me}. I'll call you back by Monday. | 好极了。交给我吧，我周一前给你回电话。
+* Could you walk me through ...? | 能跟我详细讲讲……吗？ | Could you walk me through the equity part of the offer? | 能跟我讲讲 Offer 里股权那部分吗？
+* Before I ..., can I ask ...? | 在我……之前，能问一下……吗？ | Before I sign, can I ask when the first review is? | 签字之前，能问一下第一次绩效评估是什么时候吗？
+* I'd much rather ..., so ... | 我更想……，所以…… | I'd much rather work with your team, so I wanted to be open with you. | 我更想加入你们团队，所以想跟你坦诚说一下。
+* If ... can't ..., would ... help? | 如果……做不到，……能不能帮上忙？ | If the base can't move, would an extra week of vacation help? | 如果底薪动不了，多给一周假期可以吗？
+* ... would close the gap for me. | ……就能补上我的差距了。 | A 5K signing bonus would close the gap for me. | 五千的签约奖金就能补上我的差距了。
+! 谈薪四句话，背下来照着说：Thank you, I'm really excited about this offer. Before I accept, could you tell me the salary range? I'd much rather join your team, so here's my counteroffer: [number] base. If the base can't go higher, would a signing bonus help? 记住：说完数字就停，等对方开口。
