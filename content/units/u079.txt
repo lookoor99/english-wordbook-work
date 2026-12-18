@@ -1,0 +1,69 @@
+=UNIT 79 | 行为面试（STAR 法）
+
+=GROUP 💼 | 求职与面试 | 行为面试和 STAR 结构
+tip: 听到 Tell me about a time ... 就要讲一个真实、具体的故事，按 STAR 讲：Situation（背景，1–2 句）→ Task（你的任务）→ Action（你做了什么，占一半时间）→ Result（结果，最好有数字）。最后加一句 Looking back, I learned ... 很加分。
+tip: Action 部分要多说 I，少说 we。面试官想知道的是你本人做了什么。
+fam: behave → behavior → behavioral；situation → situational
+w: behavioral question | /bɪˈheɪvjərəl ˌkwestʃən/ | phr. | 行为面试题 | 问你过去真实做过的事，用来判断你将来会怎么做。英式拼写 behavioural。海外公司几乎每轮都会问。 | Expect a lot of behavioral questions in the final round. | 最后一轮会有很多行为面试题，要有心理准备。
+w: STAR method | /ˈstɑːr ˌmeθəd/ | phr. | STAR 回答法 | Situation、Task、Action、Result 的首字母。每个故事控制在 1.5–2 分钟。 | Use the STAR method, and spend most of your time on the action. | 用 STAR 法回答，大部分时间讲你的行动。
+w: tell me about a time | /ˌtel mi əˌbaʊt ə ˈtaɪm/ | phr. | 说说你……的一次经历 | 行为题最常见的开头：Tell me about a time when you ...。要讲一件具体的事，不要说 I usually ... 这种泛泛的回答。 | Tell me about a time when you missed a deadline. | 说说你错过截止时间的一次经历。
+w: situation | /ˌsɪtʃuˈeɪʃn/ | n. | 情况；背景 | STAR 的 S。一两句话交代清楚就行，别讲太久：The situation was ... | The situation was simple. Our payment API went down on Black Friday. | 当时的情况很简单：我们的支付接口在黑五当天挂了。
+w: outcome | /ˈaʊtkʌm/ | n. | 结果 | 比 result 稍正式。最好带数字：The outcome was ...。 | The outcome was a 40 percent drop in support tickets. | 结果是客服工单减少了 40%。
+w: looking back | /ˌlʊkɪŋ ˈbæk/ | phr. | 回头看；事后看来 | 讲反思时用：Looking back, I would have / I should have ...。显得成熟、会复盘。 | Looking back, I should have asked for help much earlier. | 回头看，我应该早点寻求帮助。
+w: learn from | /ˈlɜːrn frəm/ | phr. | 从……中学到 | 面试官常追问 What did you learn from it? 回答：The biggest thing I learned from it was ... | The biggest thing I learned from that project was to write things down. | 那个项目让我学到的最重要的一点，就是把事情写下来。
+
+=GROUP 💼 | 求职与面试 | 常考话题：冲突、合作和领导力
+tip: 讲冲突题的关键：对事不对人，讲清你怎么用数据或沟通解决，结尾要说关系没受影响（We're still good friends.）。千万别说同事坏话。
+tip: 资深开发常被问 leadership：不一定是当经理，主动牵头一件没人管的事（take the lead / take the initiative）就是很好的例子。
+w: conflict | /ˈkɑːnflɪkt/ | n. | 冲突；矛盾 | 名词重音在前 CON-flict。常考：Tell me about a conflict with a coworker. | We had a conflict about the release date, not about each other. | 我们的冲突是关于上线日期的，不是针对个人。
+w: disagreement | /ˌdɪsəˈɡriːmənt/ | n. | 分歧 | 比 conflict 轻。have a disagreement with someone about something。 | I had a disagreement with our designer about the wallet flow. | 我和设计师在钱包流程上有过分歧。
+w: teamwork | /ˈtiːmwɜːrk/ | n. | 团队合作 | 不可数。简历上别只写 good at teamwork，要用故事证明。 | That launch was great teamwork across three time zones. | 那次上线是跨三个时区的出色团队合作。
+w: collaborate | /kəˈlæbəreɪt/ | v. | 协作；合作 | collaborate with someone on something。比 work with 正式，面试中很常用。 | I collaborated closely with the Solidity team on the new event structure. | 我和 Solidity 团队紧密协作，设计了新的事件结构。
+w: take the lead | /ˌteɪk ðə ˈliːd/ | phr. | 主动牵头；带头 | take the lead on something。讲领导力的好说法：Nobody owned it, so I took the lead. | Nobody owned the migration, so I took the lead on it. | 迁移这件事没人负责，所以我主动牵头了。
+w: initiative | /ɪˈnɪʃətɪv/ | n. | 主动性；（一项）举措 | take the initiative（主动去做）、show initiative。重音在第二音节 i-NI-tia-tive。 | I took the initiative and wrote a script to automate the release notes. | 我主动写了一个脚本，自动生成发布说明。
+
+=GROUP 💼 | 求职与面试 | 常考话题：压力和失败
+tip: 讲失败题要讲真实的失败，不要讲「我太追求完美了」这种假失败，面试官一听就知道。结构：失败是什么 → 我怎么补救 → 我学到了什么 → 现在怎么做。
+tip: 别只说 I work well under pressure，这是空话。紧接一句 For example, ... 讲故事。
+w: under pressure | /ˌʌndər ˈpreʃər/ | phr. | 在压力下 | work well under pressure、handle pressure。面试官常问：How do you handle working under pressure? | How do you handle working under pressure? | 你怎么应对压力下的工作？
+w: tight deadline | /ˌtaɪt ˈdedlaɪn/ | phr. | 紧迫的截止时间 | on a tight deadline、meet a tight deadline。 | We were on a tight deadline, so I cut the scope to the three most important features. | 我们时间很紧，所以我把范围砍到最重要的三个功能。
+w: failure | /ˈfeɪljər/ | n. | 失败 | 常考：Tell me about a failure. / What's your biggest failure? 坦诚讲，重点放在学到了什么。 | My biggest failure was launching a feature without proper monitoring. | 我最大的一次失败，是上线了一个没有做好监控的功能。
+w: adapt | /əˈdæpt/ | v. | 适应；调整 | adapt to change / a new team。别和 adopt（采用）搞混。 | When the client changed the chain at the last minute, we had to adapt fast. | 客户最后一刻换了链，我们只能迅速调整。
+
+=DIALOGUE
+#79 行为面试：三个故事 | 开发者 Hao 参加 Nova Labs 的终面，工程经理 Rachel 问了三道行为题：压力、分歧和失败。
+@ Rachel, Hao
+A: Thanks for joining, Hao. Today is mostly behavioral questions. Is that okay? | 谢谢你来，Hao。今天主要是行为面试题，可以吗？
+B: Sure. {I'm ready when you are}. | 好的，你随时可以开始。
+A: Great. Tell me about a time you worked under pressure. | 好。说说你在压力下工作的一次经历。
+B: Okay. The situation: two years ago, a client moved our launch up by two weeks. | 好。背景是：两年前，一个客户把我们的上线时间提前了两周。
+A: Ouch. That's a tight deadline. | 哎哟，那时间可够紧的。
+B: Yeah. My task was the whole checkout flow. So I took the lead on cutting the scope. | 是啊。我的任务是整个结账流程，所以我主动牵头砍需求范围。
+A: What did you do, exactly? | 你具体做了什么？
+B: I listed every feature, and we kept the five that really mattered. I also collaborated with QA to test in parallel. | 我列出了所有功能，只保留了五个真正重要的。我还和测试同事协作，并行测试。
+A: And the outcome? | 那结果呢？
+B: We launched on time with zero critical bugs. And the client signed a second contract. | 我们按时上线，没有严重 bug。客户还签了第二份合同。
+A: {Very clear answer}. You clearly know the STAR method. | 回答很清楚。你显然很熟悉 STAR 法。
+B: Ha, {guilty}. I practiced a lot. | 哈，被你发现了，我练了很多次。
+~ 分歧和冲突
+A: Next one. Tell me about a disagreement with a teammate. | 下一个。说说你和队友之间的一次分歧。
+B: Sure. Our designer wanted seven onboarding screens. I thought it was way too many. | 好的。我们的设计师想要七个引导页，我觉得太多了。
+A: So, a real conflict. How did you handle it? | 那算是真正的冲突了。你是怎么处理的？
+B: I didn't argue in Slack. I took the initiative and set up an A/B test. | 我没有在 Slack 上争。我主动搭了一个 A/B 测试。
+A: {Smart move}. What happened? | 聪明的做法。然后呢？
+B: The short version won by 30 percent. She was happy too, because we decided with data, not opinions. | 短版本的效果好了 30%。她也很满意，因为我们是用数据而不是个人意见做的决定。
+A: That's great teamwork. | 这就是很好的团队合作。
+~ 一次失败
+A: Last one. Tell me about a failure. | 最后一个。说说你的一次失败。
+B: Okay. Last year I shipped a token page without monitoring. A price feed broke, and nobody noticed for six hours. | 好的。去年我上线了一个代币页面，没加监控。一个价格源坏了，六个小时都没人发现。
+A: {That's rough}. What did you learn from it? | 那可真难受。你从中学到了什么？
+B: Looking back, I treated monitoring as "nice to have." Now it's part of my definition of done. | 回头看，我当时把监控当成了「有更好、没有也行」。现在它是我完成标准的一部分。
+A: And did the team adapt too? | 团队也做了调整吗？
+B: Yes. We added alerts to every release checklist. It hasn't happened since. | 是的。我们在每次发布的检查清单里都加了告警，之后再也没发生过。
+A: {Honest and specific}. I like that. | 诚实又具体，我喜欢。
+* The situation was ... | 当时的情况是…… | The situation was that our only backend dev quit a week before launch. | 当时的情况是，我们唯一的后端开发在上线前一周离职了。
+* My task was ..., so I ... | 我的任务是……，所以我…… | My task was the wallet flow, so I started with the riskiest part. | 我的任务是钱包流程，所以我先从风险最大的部分做起。
+* The outcome was ... | 结果是…… | The outcome was a 25 percent increase in sign-ups. | 结果是注册量增加了 25%。
+* Looking back, I should have ... | 回头看，我当时应该…… | Looking back, I should have pushed back on the deadline earlier. | 回头看，我当时应该更早对截止时间提出异议。
+* The biggest thing I learned from it was ... | 我从中学到的最重要的一点是…… | The biggest thing I learned from it was to share bad news early. | 我从中学到的最重要的一点，是坏消息要早点说。
+! 背一个完整的 STAR 答案（约 1 分钟），面试前换成你自己的故事：Situation: Two weeks before launch, the client moved the date up. Task: I owned the checkout flow. Action: I took the lead on scope, kept the five key features, and collaborated with QA to test in parallel. Result: We launched on time with zero critical bugs, and the client signed a second contract. Looking back, I learned to cut scope early, not late.
