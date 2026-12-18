@@ -1,0 +1,68 @@
+=UNIT 83 | 自由职业平台和写提案
+
+=GROUP 🧾 | 自由职业与商务 | 平台基础：接单、出价、两种计费
+tip: 「我是自由职业者」说 I'm a freelancer 或 I freelance，不要说 I'm a freelance（freelance 是形容词或动词）。
+tip: Upwork 这类平台上有两种活：fixed-price（按项目一口价）和 hourly（按小时计费）。新人建议：需求清楚的小活接一口价，需求模糊的一定按小时。
+fam: freelance → freelancer → freelancing；bid → bidding
+w: freelance | /ˈfriːlæns/ | adj. / v. | 自由职业的；做自由职业 | 形容词：a freelance developer / freelance work；动词：I've been freelancing for two years. 不要当名词用。 | I started doing freelance work on weekends last year. | 我去年开始在周末接一些自由职业的活。
+w: freelancer | /ˈfriːlænsər/ | n. | 自由职业者 | 指人。平台上也叫 contractor 或 independent contractor（合同里常见）。 | Most of our frontend work is done by two freelancers in Europe. | 我们大部分前端工作是两个欧洲的自由职业者做的。
+w: client | /ˈklaɪənt/ | n. | 客户 | 买服务的人叫 client，买商品的人叫 customer。自由职业者说「我的客户」一律用 client。 | My biggest client is a DeFi startup in Singapore. | 我最大的客户是新加坡的一家 DeFi 创业公司。
+w: bid | /bɪd/ | v. / n. | 投标；出价 | bid on a job / a project（介词用 on）。名词：place a bid。Upwork 上投提案要花 Connects，所以别乱投。 | I only bid on jobs that match my skills and budget. | 我只投那些跟我技能和预算都匹配的活。
+w: fixed-price | /ˌfɪkst ˈpraɪs/ | adj. | 固定价格的；一口价的 | a fixed-price project / contract。风险在你这边：需求一变，你就亏，所以范围一定要写清楚。 | For a fixed-price project, I always write down the exact scope first. | 接一口价的项目，我总是先把具体范围写清楚。
+w: hourly rate | /ˈaʊərli reɪt/ | phr. | 时薪 | 说法：My hourly rate is 60 dollars. 或 I charge 60 an hour. 别说 60 dollars per hour price。hourly 的 h 不发音。 | My hourly rate for smart contract work is a bit higher. | 我做智能合约的时薪会高一些。
+
+=GROUP 📝 | 邮件与写作 | 写一份能被回复的提案
+tip: 提案开头不要写 Dear Sir 和一大段自我介绍。客户只关心自己的问题。第一句就复述他的需求，第二句给出你做过的类似项目。
+tip: 提案结尾别写 Waiting for your reply（太被动、像在催）。用一个好问题或者一个具体的行动收尾：Happy to jump on a quick call this week.
+fam: propose → proposal；relevant → relevance → irrelevant
+w: proposal | /prəˈpoʊzl/ | n. | 提案；投标书 | write / send / submit a proposal。在 Upwork 上就是你投给客户的那段文字，越短越具体越好。 | I rewrote my proposal, and the client replied within an hour. | 我重写了提案，客户一个小时内就回了。
+w: relevant | /ˈreləvənt/ | adj. | 相关的；对口的 | relevant experience / skills / examples。注意重音在第一个音节：REL-e-vant。 | I only include the two most relevant examples in each proposal. | 每份提案里我只放两个最相关的案例。
+w: similar project | /ˈsɪmələr ˈprɑːdʒekt/ | phr. | 类似项目 | 提案里最有说服力的一句：I've built a similar project for... 后面最好跟一个链接。 | I built a similar project last year. Here's the live link. | 我去年做过一个类似的项目，这是线上链接。
+w: stand out | /stænd aʊt/ | phr. | 脱颖而出；与众不同 | 不及物：make your proposal stand out / stand out from other freelancers。 | A short, specific proposal will stand out from fifty copy-paste ones. | 一份简短具体的提案，会在五十份复制粘贴的提案里脱颖而出。
+w: case study | /keɪs ˈstʌdi/ | phr. | 案例分析；项目案例 | 作品集里的写法：问题、你的方案、结果（最好有数字）。三到五句就够，比只放截图有说服力得多。 | I added a short case study about how I cut page load time by 60%. | 我加了一个简短的案例，讲我怎么把页面加载时间缩短了 60%。
+
+=GROUP 🧾 | 自由职业与商务 | 信誉：评分、好评和回头客
+tip: 新人最难的是没有评分。办法：先接小活，交付超出预期，然后主动请客户留评价：Would you mind leaving a short review? It really helps me as a new freelancer.
+tip: 选一个细分方向。I build DeFi dashboards in React 比 I can do anything 好卖得多，报价也能更高。
+fam: rate → rating；repeat client = returning client
+w: rating | /ˈreɪtɪŋ/ | n. | 评分 | a five-star rating / a high rating。Upwork 上还有 Job Success Score，说法 my JSS is 100%。 | After ten small jobs, I finally had a five-star rating. | 做完十个小活之后，我终于有了五星评分。
+w: testimonial | /ˌtestɪˈmoʊniəl/ | n. | 客户推荐语；好评 | 指客户写的推荐的话，放在个人主页或网站上。请求：Would you be open to writing a short testimonial? | I put three client testimonials at the top of my website. | 我把三条客户好评放在了个人网站的最上面。
+w: repeat client | /rɪˈpiːt ˈklaɪənt/ | phr. | 回头客；老客户 | 也说 returning client。自由职业真正赚钱靠回头客，不用每次重新找客户。 | Most of my income now comes from repeat clients. | 我现在大部分收入都来自老客户。
+w: niche | /niːʃ/ | n. | 细分领域 | 美式也读 /nɪtʃ/。常见搭配：find your niche / a niche market。 | My niche is Web3 frontends for small DeFi teams. | 我的细分方向是给小型 DeFi 团队做 Web3 前端。
+w: track record | /træk ˈrekərd/ | phr. | 过往业绩；履历记录 | 常说 a proven track record / a good track record of + -ing。新人没有就慢慢积累：build a track record。 | I don't have a long track record on Upwork yet, but I have twelve years of experience. | 我在 Upwork 上的记录还不多，但我有十二年的工作经验。
+
+=DIALOGUE
+#83 为什么我的提案没人回？ | Kevin 在 Upwork 上投了二十份提案，一个回复都没有。他找已经做了五年自由职业的 Aisha 帮他看看问题出在哪。
+@ Aisha, Kevin
+B: Aisha, {can I pick your brain} for a minute? I sent twenty proposals on Upwork. Zero replies. | Aisha，能请教你一下吗？我在 Upwork 上投了二十份提案，零回复。
+A: Ouch. {Been there}. Show me one. | 哎呀，我也经历过。给我看一份。
+B: Here. "Dear Sir, I am a senior developer with twelve years of experience..." | 这个。「尊敬的先生，我是一名有十二年经验的高级开发者……」
+A: OK, I see the problem. The client doesn't care about you yet. They care about their problem. | 好，我知道问题在哪了。客户现在还不关心你，他们只关心自己的问题。
+B: Hmm. So what should I write first? | 嗯，那开头应该写什么？
+A: Start with their project. Show them you actually read the post. That alone makes you stand out. | 从他们的项目说起，让他们知道你真的看了需求。光这一点就能让你脱颖而出。
+B: Got it. What about price? Should I bid low to win my first job? | 明白。那价格呢？我要不要报低一点，先拿下第一单？
+A: A bit lower is fine at the start. But don't go too cheap. Clients think cheap means risky. | 刚开始稍微低一点没问题，但别太便宜。客户会觉得便宜就是有风险。
+B: Makes sense. And should I do fixed-price or hourly? | 有道理。那我应该接一口价还是按小时？
+A: Fixed-price for small, clear jobs. For anything open-ended, use your hourly rate. | 小而清楚的活接一口价。范围不确定的，一律按时薪来。
+~ 重写开头
+B: OK, version two. "Hi Mark, you need a staking page for your token by May." | 好，第二版：「Hi Mark，你需要在五月前给你们的代币做一个质押页面。」
+A: Much better! Now add something relevant. Have you built a similar project? | 好多了！再加点相关的内容。你做过类似的项目吗？
+B: Yes! A DeFi dashboard last year. I could add a link. | 做过！去年做了一个 DeFi 看板，我可以放个链接。
+A: Even better, write a short case study. Problem, what you built, result. Three lines is enough. | 更好的做法是写个简短的案例：问题、你做了什么、结果。三行就够。
+B: Nice. And should I end with "Waiting for your reply"? | 好。那结尾写「等待您的回复」可以吗？
+A: No, too passive. Ask one smart question, or offer a {quick call}. | 不行，太被动了。问一个有水平的问题，或者提议简单通个电话。
+~ 慢慢积累信誉
+B: My other problem is, I have no rating yet. Clients don't trust new freelancers. | 我还有个问题，我现在一个评分都没有，客户不信任新人。
+A: True. So {go after} small jobs first and over-deliver. Every five-star review builds your track record. | 没错。所以先接小活，交付得比预期更好。每个五星评价都在积累你的记录。
+B: And ask happy clients for a testimonial? | 然后请满意的客户写条好评？
+A: Exactly. Also, pick a niche. "Web3 frontends for DeFi" beats "I can do everything." | 对。还有，选一个细分方向。「专做 DeFi 的 Web3 前端」比「我什么都能做」强多了。
+B: {That makes a lot of sense}. I used to think freelance life meant taking any job I could get. | 很有道理。我以前以为做自由职业就是能接什么活就接什么活。
+A: Ha, no. The goal is a few repeat clients who {keep coming back}. That's where the real money is. | 哈，不是的。目标是有几个一直回来找你的老客户，真正赚钱靠的是他们。
+B: Thanks, Aisha. {I owe you a coffee}. | 谢谢你 Aisha，我欠你一杯咖啡。
+A: {Make it two}. Now go rewrite those proposals! | 两杯吧。现在快去重写那些提案！
+* You need ... by ... | 您需要在……之前完成……（提案第一句：复述客户需求） | You need a mobile-friendly checkout page by the end of June. | 您需要在六月底之前完成一个适配手机的结账页面。
+* I've built a similar project for ... Here's the link: ... | 我给……做过一个类似的项目，链接在这里：…… | I've built a similar project for an NFT marketplace. Here's the link: ... | 我给一个 NFT 交易平台做过类似的项目，链接在这里：……
+* Here's how I'd approach it: ... | 我打算这样做：…… | Here's how I'd approach it: first a quick audit, then a clean rebuild of the forms. | 我打算这样做：先快速检查一遍，再把表单干净地重做。
+* Quick question: ... | 想先问个问题：…… | Quick question: do you already have the API docs, or should I start from the contract ABI? | 想先问一下：你们已经有 API 文档了吗，还是我直接从合约 ABI 开始？
+* Happy to jump on a quick call this week if that helps. | 如果方便，这周可以简单通个电话。 | Happy to jump on a quick call on Tuesday or Wednesday if that helps. | 如果方便，周二或周三可以简单通个电话。
+! Upwork 提案模板，背下来每次换内容就能用：Hi Mark, you need a staking page for your token by May. I'm a freelance Web3 frontend developer, and my niche is DeFi. I built a similar project last year. Here's a short case study: [link]. Here's how I'd approach yours: ... Quick question: ... Happy to jump on a quick call this week. Best, Kevin.
