@@ -1,0 +1,66 @@
+=UNIT 89 | 项目交付和交接
+
+=GROUP 🚀 | 部署与运维 | 交付物：代码、权限和后台
+tip: 交付不是「把代码发过去」就完了。专业的交付清单：源代码（在客户自己的仓库里）、部署好的合约和地址、所有账号和密钥的所有权、文档、一个能用的管理后台。
+tip: Web3 项目一定要转移合约的 owner / admin 权限，最好转到客户的多签钱包。权限留在你手上，对你对客户都是风险。
+fam: deliver → delivery → deliverable；own → owner → ownership
+w: delivery | /dɪˈlɪvəri/ | n. | 交付 | on delivery（交付时）：50% upfront, 50% on delivery。也说 final delivery / delivery date。 | The final payment is due on delivery. | 尾款在交付时支付。
+w: final version | /ˈfaɪnl ˈvɜːrʒn/ | phr. | 最终版本 | 发文件时说 Here's the final version. 小心：文件名别写 final_final_v3，老外也会笑。 | The final version is live on mainnet. | 最终版本已经在主网上线了。
+w: source code | /sɔːrs koʊd/ | phr. | 源代码 | 不可数：the source code。交付时最好直接推到客户自己的 GitHub 组织里。 | All the source code is now in your GitHub organization. | 所有源代码现在都在你们的 GitHub 组织里了。
+w: transfer ownership | /trænsˈfɜːr ˈoʊnərʃɪp/ | phr. | 转移所有权 | transfer ownership of something to someone。合约、域名、仓库、云账号都要转。 | I'll transfer ownership of the contracts to your multisig today. | 我今天会把合约的所有权转给你们的多签钱包。
+w: admin panel | /ˈædmɪn ˈpænl/ | phr. | 管理后台 | 也说 admin dashboard / back office。交付时强调客户自己就能用：Your team can do it in the admin panel without touching code. | Your team can add new rewards in the admin panel. | 你们团队可以在管理后台里添加新的奖励。
+
+=GROUP 🤝 | 会议与协作 | 交接：把知识教给客户团队
+tip: 交接会一定要录屏，并配一份简短的 README。人会忘、会离职，录像和文档不会。
+tip: 上线后的支持期要写清楚：多长时间、包含什么（修 bug）、不包含什么（新功能）。期满以后的支持可以转成包月服务。
+fam: hand over → handover；transfer → knowledge transfer；train → training
+w: handover | /ˈhændoʊvər/ | n. | 交接 | 名词一个词：a smooth handover / a handover doc；动词两个词：hand over the project。 | Let's plan the handover for next week. | 我们把交接安排在下周吧。
+w: knowledge transfer | /ˈnɑːlɪdʒ ˈtrænsfɜːr/ | phr. | 知识转移；技术交接 | 把只在你脑子里的东西教给客户团队，简称 KT。常说 do a knowledge transfer session。 | I planned a knowledge transfer in two parts. | 我把技术交接安排成了两部分。
+w: training session | /ˈtreɪnɪŋ ˈseʃn/ | phr. | 培训课；培训会 | run / hold a training session。面向非技术人员时，少讲原理，多讲操作步骤。 | I'll run a one-hour training session for your ops team. | 我会给你们运营团队做一个一小时的培训。
+w: support period | /səˈpɔːrt ˈpɪriəd/ | phr. | 支持期；保修期 | 交付后免费修 bug 的期限：a 30-day support period。说清楚 support 不包括新功能。 | You have a 30-day support period after launch. | 上线后你们有 30 天的支持期。
+w: post-launch | /ˌpoʊst ˈlɔːntʃ/ | adj. / adv. | 上线后（的） | post-launch support / post-launch bugs。类似的还有 pre-launch（上线前）。 | Most post-launch bugs show up in the first week. | 大部分上线后的 bug 都在第一周出现。
+
+=GROUP 📝 | 邮件与写作 | 验收和体面地收尾
+tip: 交付后要拿到客户的书面验收（acceptance），再发尾款账单。验收一般就是一封邮件：We accept the delivery. 有了它，后面的「我觉得还不行」就变成新需求。
+tip: 收尾邮件是拿到回头客和好评的最好时机：谢谢 + 欢迎随时联系 + 提一句以后的合作 + 请对方留评价。
+fam: accept → acceptance；satisfy → satisfied → satisfaction
+w: acceptance | /əkˈseptəns/ | n. | 验收；接受 | 合同里常见 acceptance criteria（验收标准）、formal acceptance（正式验收）。 | Once I get your formal acceptance, I'll send the final invoice. | 收到你们的正式验收后，我就发尾款账单。
+w: satisfied | /ˈsætɪsfaɪd/ | adj. | 满意的 | be satisfied with something。比 happy 正式；客户说 We're really satisfied 就是最好的时机去请好评。 | We're really satisfied with the result. | 我们对结果非常满意。
+w: follow-on work | /ˈfɑːloʊ ɑːn wɜːrk/ | phr. | 后续工作；后续项目 | 同一个客户在项目结束后给的新活。问法：Would you be open to follow-on work? | Good delivery is the easiest way to get follow-on work. | 交付做得好，是拿到后续项目最简单的方法。
+w: it was a pleasure working with you | /ɪt wəz ə ˈpleʒər ˈwɜːrkɪŋ wɪð juː/ | phr. | 和你合作很愉快 | 项目结束的标准客气话，邮件和通话都能用。对方回 Likewise! 或 The pleasure was mine. | It was a pleasure working with you and the whole team. | 和你以及整个团队合作都非常愉快。
+w: keep me in mind | /kiːp mi ɪn maɪnd/ | phr. | 有需要时想着我 | 不卑不亢地要后续机会：If you need help with phase two, please keep me in mind. 比 Please give me more work 得体得多。 | If anything else comes up, please keep me in mind. | 以后有其他需要，请想着我。
+w: don't hesitate to | /doʊnt ˈhezɪteɪt tuː/ | phr. | 随时；不用客气 | 邮件结尾高频：Don't hesitate to reach out / to contact me. 比 feel free to 稍正式。 | If you have any questions, don't hesitate to reach out. | 如果有任何问题，随时联系我。
+
+=DIALOGUE
+#89 交付日：交接、验收和说再见 | 自由开发者 Mei 做完了会员积分 DApp「Bloom Rewards」。今天她和客户 Olivia 开交付会，确认交接清单和验收。
+@ Olivia, Mei
+B: Hi Olivia! {Big day}. The final version is live on mainnet. | 嗨 Olivia！今天是大日子。最终版本已经在主网上线了。
+A: Woo! {Congrats to us}. So, what's included in the delivery? | 耶！恭喜我们。那这次交付都包括什么？
+B: Three things: the source code, the deployed contracts, and the docs. Everything is in your GitHub org now. | 三样东西：源代码、部署好的合约和文档。现在都在你们的 GitHub 组织里了。
+A: And the admin keys for the contracts? | 那合约的管理员密钥呢？
+B: I'll transfer ownership to your multisig today. After that, I can't change anything. | 我今天会把所有权转给你们的多签钱包。转完之后，我就什么都改不了了。
+A: Perfect. Our security team will {be happy to hear that}. | 太好了，我们安全团队听到会很高兴的。
+B: Also, the admin panel is ready. Your team can add rewards without touching any code. | 另外，管理后台也好了。你们团队不用碰代码就能添加奖励。
+~ 交接
+A: So how do we do the handover? Our devs have never worked with Solidity. | 那我们怎么交接？我们的开发从来没写过 Solidity。
+B: I planned a knowledge transfer in two parts. First, a training session for your ops team on the admin panel. | 我把技术交接分成了两部分。第一部分是给运营团队做一次管理后台的培训。
+A: And the second part? | 第二部分呢？
+B: A deep dive for your devs. I'll {walk them through} the code and record it. | 给你们开发的深入讲解。我会带他们过一遍代码，并且录下来。
+A: Great. What happens if something breaks post-launch? | 很好。如果上线后出了问题怎么办？
+B: You have a 30-day support period. Any bugs, I fix them for free. | 你们有 30 天的支持期。有任何 bug，我都免费修。
+~ 验收和收尾
+A: Sounds good. What do you need from me? | 听起来不错。你需要我做什么？
+B: Just a formal acceptance by email. Once I have that, I'll send the final invoice. | 只要一封邮件做正式验收。收到之后，我就发尾款账单。
+A: I'll send it today. Honestly, we're really satisfied. The team loves it. | 我今天就发。说真的，我们非常满意，团队都很喜欢。
+B: {That means a lot}. Would you mind leaving a short review on my profile? | 这对我意义很大。你介意在我的主页上留一条简短的评价吗？
+A: Of course. And we're already thinking about phase two. Would you be open to follow-on work? | 当然。我们已经在考虑第二期了。你愿意接后续的工作吗？
+B: Definitely. Keep me in mind when the specs are ready. | 当然愿意。需求文档准备好了请想着我。
+A: Will do. Thank you for everything, Mei. | 一定。谢谢你做的一切，Mei。
+B: It was a pleasure working with you. If anything comes up, don't hesitate to reach out. | 和你合作非常愉快。有任何事，随时联系我。
+A: {Likewise}. {Talk soon}! | 我也是。回头聊！
+* What's included in ...? | ……都包括什么？ | What's included in the monthly retainer? | 包月服务都包括什么？
+* I'll transfer ownership of ... to ... | 我会把……的所有权转给…… | I'll transfer ownership of the domain to your company account. | 我会把域名的所有权转到你们公司的账号上。
+* Once I have ..., I'll ... | 收到……之后，我就…… | Once I have the logo files, I'll finish the landing page. | 收到 logo 文件之后，我就把落地页做完。
+* Would you mind + -ing ...? | 你介意……吗？（礼貌请求） | Would you mind leaving a short testimonial for my website? | 你介意给我的网站写一条简短的推荐语吗？
+* If anything comes up, don't hesitate to ... | 有任何事，随时…… | If anything comes up during the support period, don't hesitate to message me. | 支持期内有任何问题，随时给我发消息。
+! 项目收尾邮件模板，背下来直接用：Hi Olivia, the final version is live, and I've completed the handover. The source code is in your GitHub, and I've transferred ownership of the contracts to your multisig. Your 30-day support period starts today. It was a pleasure working with you. If you need help with phase two, please keep me in mind, and don't hesitate to reach out anytime. Best, Mei.
