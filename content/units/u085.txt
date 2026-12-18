@@ -1,0 +1,70 @@
+=UNIT 85 | 报价和收款
+
+=GROUP 🧾 | 自由职业与商务 | 报价：怎么开价、怎么守价
+tip: 客户嫌贵时，不要直接降价，而是减范围：I can't lower my rate, but we can reduce the scope. 降一次价，以后每次都会被砍。
+tip: 报价时先说价值再说价格；说完数字就停下来，不要自己接着解释或道歉。沉默是谈判的一部分。
+fam: quote → quotation（更正式）；price → pricing；bill → billable
+w: quote | /kwoʊt/ | n. / v. | 报价；报价单 | 名词：send a quote / get a quote；动词：quote a price。口语里 quote 比 quotation 常用得多。 | I'll send you a detailed quote by Thursday. | 我周四之前发一份详细的报价给你。
+w: rate | /reɪt/ | n. | 费率；价格（按时间算） | 自由职业里一般指时薪或日薪：my hourly rate / my day rate。常说 raise my rates（涨价）。 | My rate for smart contract work is 90 dollars an hour. | 我做智能合约的价格是每小时 90 美元。
+w: pricing | /ˈpraɪsɪŋ/ | n. | 定价；定价方式 | 指整体的定价方式，比 price 抽象：transparent pricing / my pricing is project-based。 | My pricing is based on scope, not on how many hours I sit at my desk. | 我的定价是看工作范围，而不是看我在电脑前坐多少小时。
+w: retainer | /rɪˈteɪnər/ | n. | 包月服务费；预付聘用费 | 每月固定付费、预留固定工时的长期合作方式，是自由职业者最稳定的收入：a monthly retainer。 | After launch, many clients move to a small monthly retainer for maintenance. | 上线之后，很多客户会改成每月付一笔小额包月费做维护。
+w: billable hours | /ˈbɪləbl ˈaʊərz/ | phr. | 可计费工时 | 能向客户收钱的小时数。开会、写报价、学习新工具一般不算 billable。 | The retainer covers ten billable hours a month. | 包月服务包含每月十个可计费工时。
+
+=GROUP 🧾 | 自由职业与商务 | 付款方式：定金和里程碑
+tip: 跟新客户合作，先收定金再开工，这是行业常规，不是不信任：For new clients, I ask for a 30% deposit upfront. It's standard practice. 语气平静、理所当然，客户就不会觉得冒犯。
+tip: 大公司财务常用 net 30（开票后 30 天付款）。可以接受，但最好在合同里写上逾期费，让付款有约束。
+fam: deposit；upfront = in advance；milestone → milestone payment
+w: deposit | /dɪˈpɑːzɪt/ | n. | 定金；押金 | ask for / pay a deposit。退不退要提前说清：The deposit is non-refundable once work starts. | I'll start as soon as the deposit arrives. | 定金一到账我就开工。
+w: upfront | /ˌʌpˈfrʌnt/ | adv. / adj. | 预先；提前（付款） | pay 30% upfront（副词）；an upfront payment（形容词）。另一个意思是「坦率的」：I want to be upfront with you. | For new clients, I ask for 30% upfront. | 对新客户，我会要求预付 30%。
+w: milestone | /ˈmaɪlstoʊn/ | n. | 里程碑；阶段节点 | 按阶段付款叫 milestone payments。Upwork 的一口价项目也是按 milestone 托管付款。 | The project has three milestones, and you pay after approving each one. | 项目分三个里程碑，每个阶段你验收通过后再付款。
+w: payment terms | /ˈpeɪmənt tɜːrmz/ | phr. | 付款条款；付款条件 | 指什么时候付、怎么付、付多少。邮件里常说：My payment terms are 30% upfront and the rest on delivery. | Let's agree on payment terms before we start. | 我们开工前先把付款条件谈好。
+w: net 30 | /ˌnet ˈθɜːrdi/ | phr. | 开票后 30 天内付款 | 账期说法，也有 net 15、net 60。读作 net thirty。对自由职业者来说账期越短越好。 | Our finance team pays all invoices net 30. | 我们财务所有发票都是开票后 30 天内付款。
+
+=GROUP 📝 | 邮件与写作 | 发票、税和到账
+tip: 发票邮件要短：Hi Tom, please find attached invoice #012 for milestone 2. Payment is due within 15 days. Thanks! 「请查收附件」就说 please find attached，不要说 please check the attachment。
+tip: 美国公司付钱给海外个人，一般会要一张 W-8BEN 表格，证明你不是美国纳税人。提前备好，能少很多来回邮件。
+fam: invoice；receive → receipt（p 不发音）；refund
+w: invoice | /ˈɪnvɔɪs/ | n. / v. | 发票；账单；开票 | send an invoice / invoice a client（动词）。海外自由职业的 invoice 就是收款账单，不是中国的税务发票。 | I'll send the invoice as soon as you approve the milestone. | 你验收完这个阶段，我就把账单发过去。
+w: late fee | /leɪt fiː/ | phr. | 滞纳金；逾期费 | 合同里写一条：A 2% late fee applies after 30 days. 很少真的收，但有了它客户付款会准时很多。 | There's a small late fee if an invoice is more than 30 days overdue. | 账单逾期超过 30 天会收一点逾期费。
+w: refund | /ˈriːfʌnd/ | n. / v. | 退款；退还 | 名词重音在前：a REfund；动词重音常在后：to reFUND。常说 a full refund / a partial refund。 | If I can't deliver the first milestone, you'll get a full refund. | 如果第一个阶段我交付不了，全额退款给你。
+w: wire transfer | /ˈwaɪər ˈtrænsfɜːr/ | phr. | 电汇；银行转账 | 国际转账的通用说法，也简称 wire：Can you wire the payment? 也可以用 Wise 之类的服务。 | Wire transfer works, but it usually takes two to three days. | 电汇没问题，不过一般要两三天到账。
+w: receipt | /rɪˈsiːt/ | n. | 收据 | p 不发音，读作 re-SEET。收到钱后给客户一张收据，显得很专业：I'll send you a receipt once the payment arrives. | Could you send a receipt once you get the deposit? | 收到定金后能给我们发一张收据吗？
+w: tax | /tæks/ | n. | 税 | 常见：tax form（税务表格）、before tax / after tax（税前税后）、pay taxes。具体怎么报税请咨询当地会计。 | Do you need any tax forms from me before the first payment? | 第一笔付款之前，你们需要我提供什么税务表格吗？
+w: paid in crypto | /peɪd ɪn ˈkrɪptoʊ/ | phr. | 用加密货币收款 | Web3 客户常见。一般用稳定币，比如 USDC，并说清楚哪条链：Can I get paid in crypto? USDC on Base works for me. | This year I got paid in crypto by three clients, always in USDC. | 今年有三个客户是用加密货币给我付款的，都是 USDC。
+
+=DIALOGUE
+#85 谈价格、定金和怎么付款 | 自由开发者 Kevin 给电商品牌 Kiteboard 发了报价，产品负责人 Tom 打电话来谈价钱和付款方式。
+@ Tom, Kevin
+A: Hi Kevin, thanks for the quote. {To be honest}, it's a bit higher than we expected. | 嗨 Kevin，谢谢你的报价。说实话，比我们预想的高一点。
+B: I understand. Can I ask what number you had in mind? | 理解。能问一下你们心里的数字是多少吗？
+A: Around 12K. Your quote says 18. Could you lower your rate and keep the same scope? | 大概一万二，你的报价是一万八。你能降点价，但范围不变吗？
+B: {I'd rather not}. My pricing is already fair for senior work. But we can reduce the scope. | 这个我不太想。我的定价对资深开发来说已经很公道了。不过我们可以缩小范围。
+A: What do you mean? | 什么意思？
+B: Let's {push} the admin dashboard to phase two. Then phase one is 13.5K. | 我们把管理后台挪到第二期，这样第一期是一万三千五。
+A: OK, {that works for us}. | 好，这样我们可以接受。
+~ 怎么付款
+B: Great. For payment terms, I usually ask for a 30% deposit upfront. | 好的。付款方式方面，我一般要求预付 30% 的定金。
+A: Upfront? Our finance team normally pays net 30. | 预付？我们财务一般是开票后 30 天付款。
+B: Net 30 is fine for later invoices. But for new clients, I need the deposit before I start. | 后面的账单按 30 天付没问题。但对新客户，我需要先收定金再开工。
+A: {Fair enough}. And the rest? | 合理。那剩下的呢？
+B: Split into three milestones. You pay after you approve each one. | 分成三个里程碑。每个阶段你们验收之后再付。
+A: What if we're not happy with something? Do we get a refund? | 那如果我们有不满意的地方呢？能退款吗？
+B: You never pay for a milestone {until you approve it}. I'll fix any issues first. | 每个阶段你们验收之前都不用付钱。有问题我会先改好。
+A: And if our payment is late? | 那如果我们付款晚了呢？
+B: There's a 2% late fee after 30 days. But honestly, I've never had to use it. | 逾期 30 天以上会收 2% 的逾期费。不过说实话，我还从没真的收过。
+~ 发票和到账
+A: OK. How do you want to get paid? Wire transfer? | 好。你想怎么收款？电汇吗？
+B: Wire transfer works. I can also get paid in crypto, USDC, if that's easier for you. | 电汇可以。如果你们方便，我也可以用 USDC 之类的加密货币收款。
+A: Wire is easier for finance. Do you need anything from us for tax? | 电汇对财务来说更简单。税务方面你需要我们提供什么吗？
+B: No, but I'll send you a W-8BEN form with my first invoice, since I'm not in the US. | 不用，不过因为我不在美国，我会在第一张账单里附上一份 W-8BEN 表格。
+A: Perfect. Please also send a receipt when the deposit arrives. Finance loves paperwork. | 好极了。定金到账后也请发一张收据，财务最爱这些文件了。
+B: Ha, will do. And after launch, if you need ongoing support, I offer a monthly retainer. | 哈，没问题。还有，上线之后如果需要长期支持，我有包月服务。
+A: How does that work? | 怎么收费？
+B: Ten billable hours a month for a fixed fee. Unused hours don't {roll over}. | 每月固定费用，包含十个可计费工时。没用完的工时不能累积到下个月。
+A: {Sounds reasonable}. Let's talk about it after launch. | 听起来挺合理。上线之后我们再聊。
+* Can I ask what number you had in mind? | 能问一下你心里的数字是多少吗？ | Before I adjust anything, can I ask what number you had in mind? | 我调整之前，能先问一下你心里的数字是多少吗？
+* I'd rather not ..., but we can ... | 我不太想……，不过我们可以…… | I'd rather not cut my rate, but we can drop the animations. | 我不太想降价，不过可以把动画效果去掉。
+* For new clients, I ask for ... | 对新客户，我会要求…… | For new clients, I ask for a 50% deposit on projects under 5K. | 对新客户，五千以下的项目我会要求付 50% 定金。
+* You never pay for ... until ... | 在……之前，你都不用为……付钱。 | You never pay for a feature until you've tested it yourself. | 你自己测试之前，任何功能都不用付钱。
+* Please find attached ... for ... | 附件是……的…… | Please find attached the invoice for milestone two. Payment is due within 15 days. | 附件是第二阶段的账单，请在 15 天内付款。
+! 付款条件这样写进报价邮件：My payment terms are simple. A 30% deposit upfront, then the rest split into three milestones. Each invoice is due net 15, with a small late fee after 30 days. I accept wire transfer, or I can get paid in crypto (USDC). I'll send a receipt for every payment.
