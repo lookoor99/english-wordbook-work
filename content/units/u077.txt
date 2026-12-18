@@ -1,0 +1,64 @@
+=UNIT 77 | 主动联系和拓展人脉
+
+=GROUP 👋 | 自我介绍与社交 | 拓展人脉
+tip: 海外很多好工作从不公开招聘，靠的是 networking。最有效的顺序：warm intro（熟人引荐）> 有共同好友的 cold message > 完全陌生的 cold message。
+tip: coffee chat 在远程圈子里就是 15–20 分钟的视频聊天，不用真的喝咖啡。邀请时一定写清楚时长：a quick 15-minute coffee chat。
+fam: network → networking；connect → connection → mutual connection
+w: networking | /ˈnetwɜːrkɪŋ/ | n. | 拓展人脉；社交 | 不是「网络」的意思。networking event（社交活动）、do some networking。 | Most of my freelance clients came from networking, not job boards. | 我大部分自由职业客户都是靠人脉来的，不是招聘网站。
+w: mutual connection | /ˌmjuːtʃuəl kəˈnekʃn/ | phr. | 共同好友（LinkedIn） | 陌生私信第一句提共同好友，回复率会高很多：I saw we have a mutual connection, Sarah. | I saw we have a mutual connection, Marco from Nova Labs. | 我看到我们有个共同好友，Nova Labs 的 Marco。
+w: warm intro | /ˌwɔːrm ˈɪntroʊ/ | phr. | 熟人引荐 | 和 cold message（陌生联系）相对。请人引荐：Could you give me a warm intro to ...? / Would you mind introducing me to ...? | A warm intro from Marco got me a call with the CTO the same week. | Marco 帮我引荐之后，同一周我就和 CTO 通上电话了。
+w: coffee chat | /ˈkɔːfi ˌtʃæt/ | phr. | 咖啡聊天；非正式交流 | 远程时就是一次轻松的视频聊天。也说 a virtual coffee。 | Would you be open to a quick 15-minute coffee chat next week? | 你下周愿意花 15 分钟随便聊聊吗？
+w: pick your brain | /ˌpɪk jɔːr ˈbreɪn/ | phr. | 向你请教 | I'd love to pick your brain about ...。很地道，但对很忙的人别空泛地说，最好后面接一个具体话题。 | I'd love to pick your brain about moving from Web2 to Web3. | 我很想向你请教从 Web2 转到 Web3 的经验。
+w: keep in touch | /ˌkiːp ɪn ˈtʌtʃ/ | phr. | 保持联系 | 聊天结尾常用 Let's keep in touch!，stay in touch 也一样。别说 keep contact。 | Thanks for your time today. Let's keep in touch! | 谢谢你今天抽时间，我们保持联系！
+
+=GROUP 📝 | 邮件与写作 | 写一条陌生私信
+tip: 好的 cold message 五句以内：1）我怎么看到你的（I came across ...）2）我是谁 3）我们的联系（mutual connection）4）一个具体的请求 5）给对方台阶（No pressure if you're busy）。
+tip: 别只发一句 Hi 或 Are you there? 就等回复，海外的人基本不会回。一条消息把话说完。
+w: cold message | /ˌkoʊld ˈmesɪdʒ/ | phr. | 陌生私信 | 发给不认识的人的消息；也说 cold DM、cold email、cold outreach。 | I sent ten cold messages last week and got three replies. | 我上周发了十条陌生私信，收到了三条回复。
+w: I came across | /aɪ ˌkeɪm əˈkrɔːs/ | phr. | 我（偶然）看到了…… | 陌生私信的经典开头：I came across your post / talk / project ...。比 I saw 更自然。 | Hi Lena, I came across your talk on account abstraction and really enjoyed it. | 嗨 Lena，我看到了你关于账户抽象的演讲，非常喜欢。
+w: interested in | /ˈɪntrəstɪd ɪn/ | phr. | 对……感兴趣 | 后接名词或 -ing。别写成 interesting in。表达求职意向：I'm very interested in the role. | I'm really interested in the frontend role you posted. | 我对你发的那个前端岗位很感兴趣。
+w: worth a shot | /ˌwɜːrθ ə ˈʃɑːt/ | phr. | 值得一试 | 口语。I figured it was worth a shot（我想着值得试试），写在陌生消息里显得谦虚又不卑微。 | I know you're busy, but I figured it was worth a shot. | 我知道你很忙，但想着还是值得试一试。
+w: no pressure | /ˌnoʊ ˈpreʃər/ | phr. | 不勉强；没关系 | 放在请求后面给对方台阶：No pressure if you're busy!。显得礼貌、不咄咄逼人。 | No pressure at all if you don't have time this month. | 如果你这个月没时间，完全没关系。
+
+=GROUP 💼 | 求职与面试 | 打听工作机会
+tip: 聊得不错时，可以自然地问：Is your team hiring? / Do you have any open positions for frontend? 别一上来就要工作，先聊对方和技术。
+tip: recruiter 负责招聘流程，hiring manager 是将来直接管你的人，一般最后由他拍板。
+w: opportunity | /ˌɑːpərˈtuːnəti/ | n. | 机会；工作机会 | 招聘语境里 opportunity 常指职位：I'm open to new opportunities。美音 ah-per-TOO-nuh-tee。 | I'm open to new opportunities, especially remote ones. | 我在看新的机会，特别是远程的。
+w: hiring | /ˈhaɪərɪŋ/ | v. | 在招人 | Are you hiring? / We're hiring!；LinkedIn 上有 #hiring 标签。hire 是「雇佣」，be hiring 是「正在招人」。 | Is your team hiring this year? | 你们团队今年招人吗？
+w: open position | /ˌoʊpən pəˈzɪʃn/ | phr. | 空缺职位 | 也说 open role、opening。Do you have any open positions for ...? | We have two open positions on the protocol team. | 我们协议团队有两个空缺职位。
+w: a good fit | /ə ˌɡʊd ˈfɪt/ | phr. | 合适（的人选） | I think I'd be a good fit for this role. 被拒时也常听到：We don't think it's a good fit right now. | I think I'd be a good fit, because I've built three dApps with wagmi. | 我觉得我挺合适的，因为我用 wagmi 做过三个 dApp。
+w: refer | /rɪˈfɜːr/ | v. | 推荐；内推 | refer someone for a role。重音在后 re-FER；过去式 referred，双写 r。 | Would you be comfortable referring me for the role? | 你方便帮我内推这个岗位吗？
+w: hiring manager | /ˈhaɪərɪŋ ˌmænɪdʒər/ | phr. | 用人经理 | 将来直接管你的人，和 recruiter 不同；技术面后一般由他决定。 | The recruiter said the hiring manager will call me on Thursday. | 招聘人员说用人经理周四会给我打电话。
+
+=DIALOGUE
+#77 一条私信换来一次内推 | 正在转 Web3 的前端开发 Wei 在 LinkedIn 上给柏林一家钱包公司的资深工程师 Lena 发了私信，之后两人视频聊了 15 分钟。
+@ Wei, Lena
+A: Hi Lena! I came across your talk on account abstraction. {Super helpful}. | 嗨 Lena！我看到了你关于账户抽象的演讲，特别有帮助。
+B: Oh, thank you! Glad it helped. | 哦，谢谢！很高兴对你有帮助。
+A: {Quick context}: I'm a frontend dev moving into Web3. And we have a mutual connection, Marco. | 简单介绍一下：我是正在转 Web3 的前端开发。我们还有个共同好友 Marco。
+B: Ha, Marco! {Small world}. How can I help? | 哈，Marco！世界真小。有什么能帮你的？
+A: I'd love to pick your brain about wallet UX. Would you be open to a 15-minute coffee chat? | 我很想向你请教钱包体验方面的问题。你愿意花 15 分钟视频聊聊吗？
+B: Sure. Most cold messages I get just say "Hi." Yours was actually specific. | 可以。我收到的陌生私信大多只有一句「你好」，你的倒是很具体。
+A: Ha, I figured it was worth a shot. No pressure if you're busy. | 哈，我想着值得一试。你要是忙也完全没关系。
+B: Thursday works. I'll send you a link. | 周四可以，我发个链接给你。
+~ 15 分钟视频聊天
+B: So, what are you most interested in? Wallets, DeFi, infra? | 那你最感兴趣的是什么？钱包、DeFi 还是基础设施？
+A: Wallets, for sure. I love making complex things simple for users. | 肯定是钱包。我很喜欢把复杂的东西给用户做简单。
+B: {Good to hear}. We're actually hiring right now. | 很高兴听你这么说。我们现在正好在招人。
+A: Oh, really? I don't want to {make it awkward}, but is there an open position for frontend? | 哦，真的吗？我不想搞得尴尬，不过有前端的空缺职位吗？
+B: Yes. A senior frontend role, fully remote. Honestly, you sound like a good fit. | 有。一个高级前端岗位，全远程。说实话，听起来你挺合适的。
+A: That would be an amazing opportunity. How should I apply? | 那真是个很棒的机会。我该怎么申请？
+B: Don't apply through the website. Let me refer you. Referrals get looked at first. | 别从官网投。我来内推你，内推的会优先看。
+A: {I really appreciate that}. Who would I talk to first? | 真的很感谢。我会先跟谁聊？
+B: Tom, our hiring manager. He's super chill. I'll give him a warm intro by email. | Tom，我们的用人经理，人很随和。我发邮件给他引荐一下你。
+A: Amazing. I'll send you my resume tonight. | 太好了。我今晚就把简历发给你。
+~ 收尾
+B: Perfect. And {keep it up}. This kind of networking really works. | 好极了。继续保持，这样拓展人脉真的有用。
+A: Thanks, Lena. Whatever happens, let's keep in touch. | 谢谢 Lena。不管结果怎样，我们保持联系。
+B: Definitely. Good luck, Wei! | 一定。祝你好运，Wei！
+* I came across your ... and ... | 我看到了你的……，…… | I came across your post on gas optimization and learned a lot. | 我看到了你那篇关于 Gas 优化的帖子，学到了很多。
+* I'd love to pick your brain about ... | 我很想向你请教…… | I'd love to pick your brain about freelancing for European clients. | 我很想向你请教给欧洲客户做外包的经验。
+* Would you be open to a quick ...? | 你愿意……一下吗？ | Would you be open to a quick call on Friday? | 你周五愿意简单通个电话吗？
+* No pressure if ... | 如果……也完全没关系 | No pressure if now isn't a good time. | 如果现在不方便也完全没关系。
+* Is there an open position for ...? | 有……的空缺职位吗？ | Is there an open position for a smart contract engineer? | 有智能合约工程师的空缺职位吗？
+! 背熟这条 LinkedIn 陌生私信，换掉人名和话题就能发：Hi Lena, I came across your talk on account abstraction. Super helpful! I'm a senior frontend dev moving into Web3, and I saw we have a mutual connection, Marco. I'd love to pick your brain about wallet UX. Would you be open to a 15-minute coffee chat? No pressure if you're busy!
