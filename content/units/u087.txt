@@ -1,0 +1,67 @@
+=UNIT 87 | 向客户汇报进度和坏消息
+
+=GROUP 📝 | 邮件与写作 | 每周进度汇报
+tip: 海外客户最怕的不是延期，而是「没消息」。每周固定发一次进度，三段就够：Done（做完了什么）、Next（下周做什么）、Blockers（卡在哪、需要客户做什么）。
+tip: 进度正常时用 on schedule / on track；比计划快用 ahead of schedule；落后用 behind schedule。
+fam: schedule → on schedule / ahead of schedule / behind schedule；promise → as promised
+w: weekly update | /ˈwiːkli ˈʌpdeɪt/ | phr. | 周报；每周进度汇报 | 邮件标题可以写 Weekly update: Mintbox, week 6。动词用 send：I'll send the weekly update every Friday. | Here's my weekly update. Everything is on track except the audit. | 这是我的周报。除了审计以外，一切都按计划进行。
+w: on schedule | /ɑːn ˈskedʒuːl/ | phr. | 按计划；按时 | 反义 behind schedule。schedule 美式读 /ˈskedʒuːl/，英式读 /ˈʃedjuːl/。 | The checkout flow is done, and the rest is on schedule. | 结账流程已经做完了，其他部分也都按计划进行。
+w: as promised | /æz ˈprɑːmɪst/ | phr. | 如约；按照承诺 | 放在句首或句尾都行：As promised, here's the demo link. 交付时说这句，客户会觉得你靠谱。 | As promised, here's the link to the staging site. | 按照之前说的，这是测试环境的链接。
+w: good news | /ɡʊd nuːz/ | phr. | 好消息 | news 不可数，不说 a good news；要说「一个好消息」用 some good news / a piece of good news。 | Good news: the wallet login works on mobile now. | 好消息：钱包登录现在在手机上也能用了。
+w: waiting on | /ˈweɪtɪŋ ɑːn/ | phr. | 在等（某人或某事才能继续） | 和 waiting for 意思接近，但 waiting on 更强调「卡在对方那里」。礼貌地催客户：I'm still waiting on the API keys from your side. | We're still waiting on the final logo from your designer. | 我们还在等你们设计师的最终版 logo。
+w: proactive | /proʊˈæktɪv/ | adj. | 主动的；提前行动的 | 职场高频好词，反义 reactive（被动应对）。客户评价里常见：Kevin is very proactive. | I want to be proactive and flag this risk now, not next week. | 我想主动一点，现在就提出这个风险，而不是等到下周。
+
+=GROUP 💬 | 沟通与表达 | 说坏消息：早说、说清楚、给方案
+tip: 说坏消息的顺序：先说结论（会晚一周），再说原因（一句话），然后说你的方案和新日期。不要绕弯子，更不要拖到最后一天才说。
+tip: unfortunately 后面直接说事实，不要加一堆 sorry。一个 sorry 就够，重点放在解决方案上。
+fam: delay（名词和动词同形）；slip → slipped
+w: bad news | /bæd nuːz/ | phr. | 坏消息 | 常说 I have some bad news. 或者先问 Do you want the good news or the bad news first? 带点幽默，气氛会轻松一些。 | I have some bad news about the launch date. | 关于上线日期，我有个坏消息。
+w: delay | /dɪˈleɪ/ | n. / v. | 延误；推迟 | 名词：a one-week delay；动词：The audit was delayed. 别说 The project is delay. | The delay only affects the smart contract, not the frontend. | 这次延期只影响智能合约，不影响前端。
+w: slip | /slɪp/ | v. | （日期）推迟；滑后 | 项目管理口语：The launch slipped by a week. / We let the deadline slip. 比 delay 更口语。 | The launch will probably slip by about a week. | 上线可能会往后推大概一周。
+w: unfortunately | /ʌnˈfɔːrtʃənətli/ | adv. | 遗憾的是；不巧 | 坏消息的标准开头，放句首加逗号：Unfortunately, ... 语气客观，比 sadly 更职业。 | Unfortunately, the auditors need five more days. | 不巧的是，审计方还需要五天。
+w: sorry for the delay | /ˈsɑːri fər ðə dɪˈleɪ/ | phr. | 抱歉耽误了；抱歉回复晚了 | 最常用于回复晚了：Sorry for the delay in getting back to you. 别说 Sorry for late reply。 | Sorry for the delay in getting back to you. It's been a busy week. | 抱歉回复晚了，这周太忙了。
+w: rest assured | /rest əˈʃʊrd/ | phr. | 请放心 | 偏正式，适合写给客户的邮件：Rest assured, your data is safe. 口语里也可以说 Don't worry. | Rest assured, your users' funds are safe. | 请放心，你们用户的资金是安全的。
+
+=GROUP 🙂 | 情绪与评价 | 管理预期，赢得信任
+tip: 自由职业的黄金法则：underpromise and overdeliver（少承诺、多交付）。报日期时留余量，提前交付是惊喜，延期交付是事故。
+tip: 安抚客户时，说具体的事实比说 Don't worry 有用：The product is ready. We're only waiting for the security report.
+fam: expect → expectation；promise → overpromise；deliver → underdeliver；assure → reassure
+w: manage expectations | /ˈmænɪdʒ ˌekspekˈteɪʃənz/ | phr. | 管理预期 | 让对方提前知道真实情况，避免以后失望。常说 It's better to manage expectations now. | It's better to manage expectations now than to apologize later. | 现在就管理好预期，比以后再道歉要好。
+w: overpromise | /ˌoʊvərˈprɑːmɪs/ | v. | 过度承诺；承诺过多 | 常和下一个词连用：overpromise and underdeliver（承诺太多、交付太少），是自由职业者最伤口碑的做法。 | I'd rather not overpromise on the date. | 日期方面我不想承诺太多。
+w: underdeliver | /ˌʌndərdɪˈlɪvər/ | v. | 交付不足；达不到承诺 | 反过来的好习惯叫 underpromise and overdeliver。 | Agencies that overpromise usually underdeliver. | 承诺太多的外包公司，交付往往达不到。
+w: reassure | /ˌriːəˈʃʊr/ | v. | 安抚；让人放心 | reassure someone + that 从句。和 rest assured 词根一样。注意不是 re-sure，读 ree-uh-SHOOR。 | Can you write a short note to reassure our partners? | 你能写一段简短的话让我们的合作方放心吗？
+
+=DIALOGUE
+#87 每周汇报：先说好消息，再说坏消息 | 自由开发者 Kevin 每周五和 NFT 票务平台 Mintbox 的创始人 Emma 开 15 分钟的 Zoom。这周他得告诉她，上线要推迟了。
+@ Emma, Kevin
+A: Hi Kevin! {Happy Friday}. What do you have for me? | 嗨 Kevin！周五快乐。这周有什么进展？
+B: Hi Emma. I'll start with the good news. The checkout flow is done, as promised. | 嗨 Emma。先说好消息：结账流程做完了，跟之前说的一样。
+A: Oh nice! So we're on schedule? | 哦太好了！所以我们是按计划的？
+B: Mostly. The ticket page and the wallet login are on track too. | 大部分是。票务页面和钱包登录也都按计划在走。
+A: "Mostly"? That sounds like there's bad news coming. | 「大部分」？听起来后面有坏消息啊。
+B: Ha, {you know me too well}. Yeah, there's one thing I want to {flag} early. | 哈，你太了解我了。是的，有件事我想早点提出来。
+~ 坏消息
+A: OK. {Hit me}. | 好，你说吧。
+B: Unfortunately, the launch will slip by about a week. | 不巧的是，上线大概要推迟一周。
+A: A week? What happened? | 一周？出什么事了？
+B: We're still waiting on the audit report. The auditors pushed us back five days. | 我们还在等审计报告。审计方把我们往后推了五天。
+A: Ugh. That's {out of our hands}, I guess. | 唉，这也不是我们能控制的。
+B: Right. But I didn't want to wait until the last minute to tell you. I'd rather be proactive. | 对。但我不想拖到最后一刻才告诉你，我宁愿主动早点说。
+A: I really appreciate that. And sorry for the delay in my replies this week. Investor meetings. | 真的很感谢。还有，这周我回消息慢了，不好意思，一直在见投资人。
+B: {No worries}. The good thing is, the delay only affects the smart contract. Everything else keeps moving. | 没关系。好在这次延期只影响智能合约，其他部分都在照常推进。
+~ 管理预期
+A: OK. So what do I tell our partners? | 好。那我该怎么跟合作方说？
+B: I'd say mid-May, not May 8th. It's better to manage expectations now. | 我建议说五月中旬，而不是 5 月 8 日。现在就把预期管理好比较好。
+A: You don't want to promise the 8th, {just in case}? | 你不想先承诺 8 号，万一能赶上呢？
+B: No. I'd rather not overpromise and underdeliver. If we finish early, that's a nice surprise. | 不了。我不想承诺太多、最后做不到。如果提前完成，那就是个惊喜。
+A: Fair. Can you write something short to reassure them? | 有道理。你能写一段简短的话让他们放心吗？
+B: Sure. Something like, "Rest assured, the product is ready. We're just waiting for the final security check." | 当然。大概这样写：「请放心，产品已经准备好了，我们只是在等最后的安全审查。」
+A: Perfect. And you'll keep sending the weekly update? | 很好。你会继续发周报吧？
+B: Of course. Every Friday, plus a message {the moment} the audit comes back. | 当然。每周五一次，审计结果一出来我马上发消息给你。
+A: Thanks, Kevin. Honestly, this is exactly why we hired you. | 谢谢你，Kevin。说实话，这正是我们请你的原因。
+* I'll start with the good news. ... | 我先说好消息。…… | I'll start with the good news. The payment flow passed all the tests. | 先说好消息：支付流程所有测试都通过了。
+* I want to flag ... early. | 我想早点提出……（风险或问题） | I want to flag a possible risk with the API limits early. | 我想早点提出 API 限额可能带来的风险。
+* Unfortunately, ... will slip by ... because ... | 不巧的是，……会推迟……，因为…… | Unfortunately, the release will slip by two days because the app store review is slow. | 不巧的是，发布会推迟两天，因为应用商店审核比较慢。
+* We're still waiting on ... | 我们还在等……（卡在对方那里） | We're still waiting on the production API keys from your team. | 我们还在等你们团队的生产环境 API 密钥。
+* It's better to ... now than to ... later. | 现在……，比以后……要好。 | It's better to cut one feature now than to miss the launch later. | 现在砍掉一个功能，比以后错过上线要好。
+! 延期通知邮件模板，背下来直接用：Hi Emma, quick update. Good news first: the checkout flow is done, as promised. Unfortunately, the launch will slip by about a week, because we're still waiting on the audit report. Rest assured, everything else is on schedule. To manage expectations, I'd suggest telling partners mid-May. I'll keep you posted in my weekly update. Best, Kevin.
