@@ -1,0 +1,68 @@
+=UNIT 76 | 简历和 LinkedIn
+
+=GROUP 💼 | 求职与面试 | 简历：写成果，不写职责
+tip: 中文简历习惯写「负责……」，英文简历要写成果。公式：强动词 + 做了什么 + 数字。Rebuilt the checkout flow in React, which increased conversion by 18%. 少用 Responsible for ...。
+tip: 海外简历不放照片、年龄、婚姻状况、身份证号；技术岗 1–2 页就够，最上面放 GitHub、作品集和 LinkedIn 链接。
+fam: achieve → achievement；quantity → quantify；tailor-made（量身定做的）
+w: resume | /ˈrezəmeɪ/ | n. | 简历 | 美式说法，读 REZ-uh-may，不要读成动词 re-ZOOM（继续）。也写 résumé。 | Could you take a look at my resume? I'm applying for remote roles. | 你能帮我看看简历吗？我在投远程岗位。
+w: CV | /ˌsiː ˈviː/ | abbr. | 简历（英式） | curriculum vitae。英国、欧洲、亚洲多说 CV，美国说 resume；技术岗里基本可以互换。 | Please send your CV and a link to your GitHub. | 请发一下你的简历和 GitHub 链接。
+w: achievement | /əˈtʃiːvmənt/ | n. | 成就；成果 | 简历要列 achievements，不要只列 responsibilities。每一条用过去式强动词开头：Built、Led、Cut、Shipped、Reduced。 | Put your achievements first, like "Cut page load time by 60 percent." | 把成果放在最前面，比如「页面加载时间缩短 60%」。
+w: quantify | /ˈkwɑːntɪfaɪ/ | v. | 量化 | quantify your impact：用户数、百分比、金额、时间都行。实在没有精确数字，可以用 about、over、roughly。 | Try to quantify everything. How many users? How much faster? | 尽量把所有东西都量化。多少用户？快了多少？
+w: tailor | /ˈteɪlər/ | v. | 针对性修改 | tailor your resume to / for a job（按职位改简历）。原意是「裁缝」，引申为量身定做。 | I tailor my resume for every job, so the first bullet matches what they need. | 每个职位我都会改简历，让第一条正好对上他们的需求。
+w: keyword | /ˈkiːwɜːrd/ | n. | 关键词 | 很多公司用 ATS（简历筛选系统）按关键词筛选，所以要照抄职位描述里的原词，比如 TypeScript、wagmi、Solidity。 | Use the same keywords as the job description, or the system might filter you out. | 用和职位描述一样的关键词，不然可能会被系统筛掉。
+w: portfolio | /pɔːrtˈfoʊlioʊ/ | n. | 作品集 | 开发者的 portfolio 一般是个人网站 + GitHub + 上线的项目；Web3 里还可以放已验证的合约地址。重音在 FO。 | My portfolio has three live dApps and links to the verified contracts. | 我的作品集里有三个已上线的 dApp，还有已验证合约的链接。
+
+=GROUP 💼 | 求职与面试 | 打造 LinkedIn 主页
+tip: 海外招聘方很多是在 LinkedIn 上搜人的。headline 写方向和关键词，比写公司名有用得多：Senior Full-Stack Engineer · React, TypeScript, Web3 · Open to remote。
+tip: 招聘方私信你，哪怕暂时不考虑也回一句：Thanks for reaching out! I'm not looking right now, but let's keep in touch. 以后很可能用得上。
+w: profile | /ˈproʊfaɪl/ | n. | 个人主页；个人资料 | LinkedIn profile、update your profile、profile picture（头像）。读 PRO-file。 | I just updated my LinkedIn profile. Any feedback? | 我刚更新了 LinkedIn 主页，有什么建议吗？
+w: headline | /ˈhedlaɪn/ | n. | （LinkedIn）标题栏 | 名字下面那一行，搜索结果里最先被看到。别只写 Developer at XX Company。 | Your headline should say what you do, not just your job title. | 你的标题栏应该写你做什么，而不只是职位名称。
+w: endorsement | /ɪnˈdɔːrsmənt/ | n. | （技能）认可 | LinkedIn 上别人给你的技能点的「赞」。比它更有分量的是 recommendation（别人写的推荐语）。 | Endorsements are nice, but a written recommendation from a manager matters more. | 技能认可是不错，但经理写的推荐语更有分量。
+w: open to work | /ˌoʊpən tə ˈwɜːrk/ | phr. | 求职中（LinkedIn 状态） | 可以设成只对招聘方可见（Recruiters only），这样现在的公司看不到头像上的绿框。 | I turned on "Open to Work", but only for recruiters. | 我开了「求职中」，但只对招聘方可见。
+w: recruiter | /rɪˈkruːtər/ | n. | 招聘人员；猎头 | in-house recruiter（公司内部招聘）和 agency recruiter（猎头公司）。注意和 hiring manager（用人经理）区分。 | A recruiter from a fintech startup messaged me on LinkedIn today. | 今天一家金融科技创业公司的招聘人员在 LinkedIn 上给我发了消息。
+
+=GROUP 💼 | 求职与面试 | 投递：求职信和内推
+tip: 内推（referral）的面试率比海投高很多。投之前先在 LinkedIn 上看看有没有认识的人在那家公司。
+tip: apply for 后面接职位，apply to 后面接公司：I applied for the frontend role. / I applied to Nova Labs. 不说 apply a job。
+w: job posting | /ˈdʒɑːb ˌpoʊstɪŋ/ | phr. | 职位发布；招聘启事 | 也说 job post、job ad。里面的职责说明叫 job description；JD 这个缩写英语里不如中文常用。 | The job posting says "Senior Frontend, remote, EU or Asia time zones." | 招聘启事上写着「高级前端，远程，欧洲或亚洲时区」。
+w: apply | /əˈplaɪ/ | v. | 申请；投递 | apply for a role、apply to a company、apply through LinkedIn。 | I applied for the senior frontend role at Nova Labs last week. | 我上周投了 Nova Labs 的高级前端岗位。
+w: application | /ˌæplɪˈkeɪʃn/ | n. | 申请；求职申请 | submit an application、application status。在求职语境里不是「应用程序」。 | Thanks for your application. We'll get back to you within a week. | 感谢你的申请，我们会在一周内回复你。
+w: cover letter | /ˈkʌvər ˌletər/ | phr. | 求职信 | 很多远程岗位是可选的（optional），但写一段 3–4 句、有针对性的短信会加分。 | My cover letter is only four sentences, but it's written for this exact role. | 我的求职信只有四句话，但完全是针对这个岗位写的。
+w: referral | /rɪˈfɜːrəl/ | n. | 内推；推荐 | get a referral、employee referral。动词是 refer（下一单元会学）。 | Could you give me a referral? I'd love to join your team. | 你能内推我一下吗？我很想加入你们团队。
+
+=DIALOGUE
+#76 简历和 LinkedIn 大改造 | Kevin 准备投海外远程岗位，请在新加坡做技术招聘的朋友 Hannah 帮他看简历和 LinkedIn。
+@ Hannah, Kevin
+A: Okay Kevin, I read your resume. {Can I be blunt}? | 好 Kevin，我看了你的简历。我能直说吗？
+B: Please. That's why I'm here. | 请说，我就是为这个来的。
+A: It reads like a job description. "Responsible for frontend." "Worked on APIs." | 它读起来像职位描述。「负责前端」「参与 API 开发」。
+B: Hmm, that's how we usually write it in China. | 嗯，我们在中国一般都这么写。
+A: {Makes sense}. But here, recruiters look for achievements. What did you actually change? | 可以理解。但在这边，招聘方看的是成果。你实际带来了什么改变？
+B: Well, I rebuilt the checkout page. Conversion went up by 18 percent. | 嗯，我重做了结账页面，转化率提升了 18%。
+A: See? {That's gold}. Put it first, and quantify everything like that. | 看到没？这就是干货。放在第一条，其他的都像这样量化。
+B: Got it. By the way, should I call it a CV or a resume? | 明白。顺便问一下，我应该叫它 CV 还是 resume？
+A: For US companies, resume. For Europe, CV. Same thing, really. | 投美国公司说 resume，投欧洲说 CV，其实是一回事。
+B: And can I send one version everywhere? | 那我能一个版本投所有地方吗？
+A: No. Tailor it for each job posting. Use their keywords, like "wagmi" or "Solidity". | 不行。每个职位都要针对性地改。用他们的关键词，比如「wagmi」或「Solidity」。
+~ LinkedIn 主页
+B: Okay. What about LinkedIn? Nobody ever messages me. | 好。那 LinkedIn 呢？从来没人给我发消息。
+A: Let me {pull up} your profile... Your headline just says "Software Engineer." | 我打开你的主页看看……你的标题栏只写了「软件工程师」。
+B: Is that bad? | 这样不好吗？
+A: It's too generic. Try "Senior Full-Stack Engineer, React and Web3, open to remote." | 太泛了。试试「高级全栈工程师，React 和 Web3，接受远程」。
+B: Nice. Should I turn on Open to Work? | 不错。要开启「求职中」吗？
+A: Yes, but set it to recruiters only. Your current boss won't see it. | 要，但设成只对招聘方可见，你现在的老板就看不到了。
+B: And endorsements? I only have like three. | 那技能认可呢？我只有三个左右。
+A: {Don't sweat it}. Nobody really checks those. A link to your portfolio matters way more. | 别在意，没人真看那个。放上你的作品集链接重要得多。
+~ 投递
+B: Okay, last question. There's a role at a DeFi startup. Should I apply now? | 好，最后一个问题。有家 DeFi 创业公司有个职位，我现在就投吗？
+A: Fix the resume first. Then write a short cover letter. Four sentences, max. | 先改简历。然后写一封简短的求职信，最多四句话。
+B: Do they even read those? | 他们真的会看吗？
+A: Sometimes. But {here's a tip}. Do you know anyone there? A referral beats a cold application every time. | 有时会。但给你个建议：你在那边认识人吗？内推每次都比海投强。
+B: Actually, a guy from my Discord works there. | 其实我 Discord 群里有个人就在那儿上班。
+A: {There you go}. Message him today. | 这不就有了。今天就给他发消息。
+* Can I be blunt? | 我能直说吗？ | Can I be blunt? This landing page has too much text. | 我能直说吗？这个落地页字太多了。
+* What did you actually ...? | 你实际……了什么？ | What did you actually ship last quarter? | 你上个季度实际上线了什么？
+* Tailor ... for each ... | 每个……都要针对性地改…… | Tailor your proposal for each client. | 给每个客户的提案都要针对性地改。
+* A ... beats a ... every time. | ……每次都比……强 | A working demo beats a long proposal every time. | 能跑的演示每次都比长篇提案强。
+* Verb + what + number | 简历要点公式：动词 + 做了什么 + 数字 | Migrated the dashboard to Next.js, which cut load time by 60%. | 把后台迁移到 Next.js，加载时间缩短了 60%。
+! 两个模板直接套用。简历每一条：Rebuilt the checkout flow in React, which increased conversion by 18%. LinkedIn 标题栏：Senior Full-Stack Engineer · React, TypeScript, Web3 · Open to remote. 投递顺序：tailor your resume → find a referral → apply with a short cover letter.
