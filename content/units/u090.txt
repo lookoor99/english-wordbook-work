@@ -1,0 +1,71 @@
+=UNIT 90 | 打造个人品牌、做独立开发
+
+=GROUP 👋 | 自我介绍与社交 | 个人品牌：先让别人认识你
+tip: 英语不好不是不发内容的理由。海外开发者圈子很欢迎「边学边分享」（learning in public / building in public）。每周发一条：这周学了什么、做了什么、踩了什么坑。
+tip: 写帖子用短句、用第一人称、带具体数字：I shipped a gas alert bot this week. 23 people tried it. Here's what I learned. 比长篇大论更有人看。
+fam: follow → follower；news → newsletter；audience；brand → branding
+w: personal brand | /ˈpɜːrsənl brænd/ | phr. | 个人品牌 | 指别人想到你时的印象：build a personal brand。说具体点更好：My personal brand is "the Web3 frontend guy." | Your personal brand is basically what people say about you when you're not in the room. | 个人品牌，基本上就是你不在场时别人怎么说你。
+w: build an audience | /bɪld ən ˈɔːdiəns/ | phr. | 积累受众；积累关注者 | 独立开发圈的核心理念：先 build an audience，再卖产品，上线时才有人买单。 | It took me a year to build an audience of about 5,000 developers. | 我花了一年时间，才积累起大约 5000 个开发者关注。
+w: followers | /ˈfɑːloʊərz/ | n. | 粉丝；关注者 | 一般用复数：I have 2,000 followers on X. 「涨粉」可以说 grow my followers / gain followers。 | I only had 200 followers last year. | 去年我只有 200 个粉丝。
+w: newsletter | /ˈnuːzletər/ | n. | 邮件简报；电子周刊 | 定期发给订阅者的邮件，比如 a weekly newsletter。订阅说 subscribe to my newsletter，订阅者叫 subscribers。 | I send a short newsletter every Sunday about what I built that week. | 我每周日发一封简短的邮件简报，讲我这周做了什么。
+w: blog post | /blɑːɡ poʊst/ | phr. | 博客文章 | 一篇博客叫 a blog post，不是 a blog（blog 是整个博客网站）。动词用 write / publish a blog post。 | My blog post about gas optimization got 10,000 views. | 我那篇关于 Gas 优化的博客文章有一万次阅读。
+
+=GROUP 🧾 | 自由职业与商务 | 独立开发：一个人做产品
+tip: 先验证再写代码：做一个落地页 + 候补名单，看看有没有人愿意留邮箱。几百人留邮箱再动手，零人就换个想法。
+tip: bootstrap 是用自己的钱（比如接外包的收入）养产品，不拿投资；和它相对的是 raise money / VC-backed。
+fam: hack → hacker → indie hacker；found → founder → solo founder；launch（名词和动词同形）
+w: indie hacker | /ˈɪndi ˈhækər/ | phr. | 独立开发者 | 指一个人或小团队自己做产品赚钱的开发者。这里的 hacker 不是黑客，是「爱折腾的程序员」。 | I'm a freelance developer by day and an indie hacker at night. | 我白天是自由开发者，晚上是独立开发者。
+w: solo founder | /ˈsoʊloʊ ˈfaʊndər/ | phr. | 独自创业者；单人创始人 | 没有联合创始人的创始人。问别人：Are you a solo founder, or do you have a cofounder? | As a solo founder, I do everything from code to customer support. | 作为单人创始人，从写代码到客服都是我一个人干。
+w: bootstrap | /ˈbuːtstræp/ | v. | 自筹资金创业；不融资起步 | I want to bootstrap. 意思是不拿投资，靠收入发展。形容词形式 bootstrapped（自筹资金的）。 | I want to bootstrap this product with my freelance income. | 我想用接外包的收入来养这个产品，不融资。
+w: SaaS | /sæs/ | abbr. | 软件即服务 | Software as a Service 的缩写，读作 /sæs/（像 sass），不要一个字母一个字母读。常说 a small SaaS / a SaaS product。 | GasNote is a small SaaS that sends alerts when gas fees drop. | GasNote 是一个小 SaaS，在 Gas 费下降时给你发提醒。
+w: landing page | /ˈlændɪŋ peɪdʒ/ | phr. | 落地页 | 介绍产品的单页网站，一般有一句话卖点、截图和一个按钮。上线前用它测试需求。 | I built a landing page before writing any real code. | 我在写任何正式代码之前，先做了一个落地页。
+w: waitlist | /ˈweɪtlɪst/ | n. | 候补名单；等候名单 | join the waitlist（加入候补名单）。上线前收集感兴趣的用户邮箱。 | Over 400 people joined the waitlist in the first month. | 第一个月就有 400 多人加入了候补名单。
+w: launch | /lɔːntʃ/ | n. / v. | 发布；上线 | 名词：launch day / a soft launch（低调上线）；动词：We launched on Product Hunt. 注意读 /lɔːntʃ/，不是 lunch。 | On launch day, I emailed the waitlist and posted on X. | 上线那天，我给候补名单发了邮件，也在 X 上发了帖子。
+
+=GROUP 📈 | 数字与趋势 | 用数字说话：收入和留存
+tip: 独立开发圈喜欢公开数字（build in public）。最常聊的三个：MRR（月度经常性收入）、churn（流失率）、多少付费用户。分享数字会让你的故事更可信。
+tip: product-market fit 是一种「感觉」：用户自己来、自己推荐、产品挂了会有人抱怨。分享时可以谦虚地说：We're not there yet, but we're getting closer.
+fam: adopt → adopter → early adopter；revenue → MRR / ARR
+w: early adopter | /ˈɜːrli əˈdɑːptər/ | phr. | 早期用户；尝鲜者 | 愿意先用新产品、也愿意给反馈的人。常给他们特别优惠：an early adopter discount。 | Our early adopters gave us the best feedback. | 早期用户给了我们最好的反馈。
+w: revenue | /ˈrevənuː/ | n. | 收入；营收 | 不可数，指营收（不扣成本）；利润是 profit。重音在第一个音节：REV-e-nue。 | It's small, but it's real revenue from real users. | 虽然不多，但这是真实用户带来的真实收入。
+w: MRR | /ˌem ɑːr ˈɑːr/ | abbr. | 月度经常性收入 | monthly recurring revenue 的缩写，订阅类产品的核心指标。年度的叫 ARR。读字母：M-R-R。 | Our MRR just passed 2,000 dollars. | 我们的月度经常性收入刚刚超过 2000 美元。
+w: churn | /tʃɜːrn/ | n. / v. | 用户流失；流失率 | 名词：monthly churn is 4%；动词：users churn（用户流失）。订阅产品里 churn 越低越好。 | Our churn is around 4% a month, which is OK for now. | 我们每月的流失率在 4% 左右，目前还可以。
+w: product-market fit | /ˈprɑːdʌkt ˈmɑːrkɪt fɪt/ | phr. | 产品市场契合 | 简称 PMF，指产品真正满足了一个市场的需求。常说 find / reach product-market fit。 | We haven't found product-market fit yet, but we're getting closer. | 我们还没找到产品市场契合，不过越来越接近了。
+
+=DIALOGUE
+#90 上播客聊独立开发 | Kevin 一边接自由职业的活，一边做了一个小 SaaS。独立开发播客的主持人 Nina 请他上节目聊聊经验。
+@ Nina, Kevin
+A: Welcome to the show, Kevin! For anyone who doesn't know you, what do you do? | 欢迎来到节目，Kevin！给还不认识你的听众介绍一下，你是做什么的？
+B: {Thanks for having me}! I'm a freelance developer and an indie hacker. I build small tools for Web3 teams. | 谢谢邀请！我是自由开发者，也是独立开发者，给 Web3 团队做一些小工具。
+A: And you're a solo founder, right? No cofounder, no investors? | 而且你是一个人创业，对吧？没有联合创始人，也没有投资人？
+B: Right. I wanted to bootstrap. My freelance work pays the bills. | 对。我想自己出钱做，接外包的收入用来付账单。
+A: Love it. So, what's the product? | 很棒。那产品是什么？
+B: It's called GasNote. A small SaaS that sends you an alert when gas fees drop. | 叫 GasNote，一个小 SaaS，Gas 费降下来的时候给你发提醒。
+~ 上线之前
+A: How did you get your first users? | 你的第一批用户是怎么来的？
+B: I built a landing page first, before any real code. Just one page and a waitlist. | 我先做了一个落地页，那时还没写正式的代码。就一个页面加一个候补名单。
+A: Smart. How many people signed up? | 聪明。有多少人报名了？
+B: About 400 in a month. Most came from my blog posts and my newsletter. | 一个月大概 400 人。大部分是从我的博客文章和邮件简报来的。
+A: So you'd already started to build an audience. | 所以你那时已经开始积累受众了。
+B: Yeah, slowly. I only had 200 followers last year. Now it's about 5,000. | 对，慢慢来的。去年我只有 200 个粉丝，现在大概 5000 个。
+A: And your English? You said it used to {hold you back}. | 那你的英语呢？你说过它以前拖了你后腿。
+B: It still does, a little! But writing in public forced me to improve. | 现在还是有一点！不过公开写东西逼着我进步了。
+A: I think that's part of your personal brand now. | 我觉得这现在已经是你个人品牌的一部分了。
+B: Ha, yeah. The honest Chinese dev {learning out loud}. | 哈，是的。一个边学边公开分享的老实中国程序员。
+~ 上线和数字
+A: So {walk us through} launch day. | 那跟我们讲讲上线那天的情况吧。
+B: I emailed the waitlist and posted on X. We got 60 paying early adopters in the first week. | 我给候补名单发了邮件，又在 X 上发了帖子。第一周就有 60 个付费的早期用户。
+A: Nice! Can you share some numbers? | 不错！能分享一些数字吗？
+B: Sure. MRR is about 2,300 dollars now. Small, but it's real revenue. | 当然。现在月度经常性收入大约 2300 美元。不多，但是真实的收入。
+A: What about churn? | 流失率呢？
+B: Around 4% a month. People who leave usually say they don't trade enough. | 每月 4% 左右。离开的人一般说自己交易不够频繁。
+A: Do you think you've found product-market fit? | 你觉得你找到产品市场契合了吗？
+B: {Not yet}. But people complain when it goes down, which is a good sign! | 还没有。不过它一挂就有人抱怨，这是个好信号！
+A: Ha! I love that. Any advice for devs who want to start? | 哈！我喜欢这个说法。对想开始的开发者有什么建议？
+B: Start sharing before you feel ready. {Nobody cares about} your code. They care about your story. | 在你觉得准备好之前就开始分享。没人在乎你的代码，大家在乎的是你的故事。
+* For anyone who doesn't know me, ... | 给还不认识我的朋友介绍一下，…… | For anyone who doesn't know me, I'm a full-stack dev based in Chengdu. | 给还不认识我的朋友介绍一下，我是一个在成都的全栈开发。
+* I'm a ... by day and a ... at night. | 我白天是……，晚上是…… | I'm a backend engineer by day and an indie hacker at night. | 我白天是后端工程师，晚上是独立开发者。
+* Most of them came from ... | 他们大部分是从……来的。 | Most of them came from one post on Reddit. | 他们大部分是从 Reddit 上的一个帖子来的。
+* Small, but ... | 不多，但是…… | Small, but it's growing every month. | 不多，但每个月都在增长。
+* Start ... before you feel ready. | 在你觉得准备好之前就开始…… | Start applying for remote jobs before you feel ready. | 在你觉得准备好之前就开始投远程工作吧。
+! 播客或社交媒体自我介绍，背下来随时用：Hi, I'm Kevin. I'm a freelance developer by day and an indie hacker at night. I'm a solo founder, and I bootstrap everything. My product is a small SaaS called GasNote. I started with a landing page and a waitlist, wrote a blog post every week to build an audience, and now we have early adopters, real revenue and about 2,300 dollars in MRR. We haven't hit product-market fit yet, but we're getting closer.
