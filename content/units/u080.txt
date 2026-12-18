@@ -1,0 +1,70 @@
+=UNIT 80 | 技术面试：边写边说
+
+=GROUP 💬 | 沟通与表达 | 边写边说的口头禅
+tip: 海外技术面试最看重的不是你一次写对，而是你的思路。最怕的是长时间沉默。卡住时说 Let me think for a second.，想到什么就 think out loud。
+tip: 面试官指出问题时，大方地说 Good catch! 然后修改，比辩解好得多。讲完一段思路，用 Does that make sense? 确认对方跟上了。
+w: think out loud | /ˌθɪŋk aʊt ˈlaʊd/ | phr. | 边想边说出来 | 开场可以说：I'll think out loud as I go.（我会边做边说）。也说 think aloud。 | Do you mind if I think out loud while I work through this? | 我边做边把想法说出来，你介意吗？
+w: let me think | /ˌlet mi ˈθɪŋk/ | phr. | 让我想一想 | 争取思考时间，比沉默好得多：Let me think for a second. / Give me a moment to think. | Hmm, let me think about the edge cases for a second. | 嗯，让我想一下边界情况。
+w: off the top of my head | /ˌɔːf ðə ˌtɑːp əv maɪ ˈhed/ | phr. | 凭印象；不假思索地 | 先给一个初步答案，同时暗示「不一定百分百准确」：Off the top of my head, I'd say ...。 | Off the top of my head, I think sorting is O of n log n. | 凭印象，我觉得排序是 O(n log n)。
+w: good catch | /ˌɡʊd ˈkætʃ/ | phr. | 发现得好；眼尖 | 别人指出你的 bug 时这样回应，显得大方自信。Code Review 里也天天用。 | Good catch, I forgot the empty array case. | 眼尖，我忘了空数组的情况。
+w: does that make sense | /ˌdʌz ðæt ˌmeɪk ˈsens/ | phr. | 这样讲清楚吗？ | 讲完思路后确认对方听懂了。别说 Do you understand?，听起来像在质疑对方。 | So I'll store each amount's index in a map. Does that make sense? | 所以我会把每个金额的下标存进一个 map 里，这样讲清楚吗？
+
+=GROUP 🧑‍💻 | 编码与工具 | 数据结构和常用写法
+tip: 常见数据结构的英文：array（数组）、hash map / hash table（哈希表）、set（集合）、stack（栈）、queue（队列）、heap（堆）、tree（树）、graph（图）、linked list（链表）。
+tip: 读代码时的动词：iterate over the array（遍历数组）、store it in a map（存进 map）、return early（提前返回）、swap（交换）。
+fam: iterate → iteration → iterative；recur → recursion → recursive
+w: data structure | /ˈdeɪtə ˌstrʌktʃər/ | phr. | 数据结构 | choose the right data structure。data 读 DAY-ta 或 DA-ta 都对。 | The right data structure here is probably a heap. | 这里合适的数据结构应该是堆。
+w: algorithm | /ˈælɡərɪðəm/ | n. | 算法 | 重音在第一音节 AL-go-ri-thm，th 发 /ð/。 | My first algorithm is just two loops. Then I'll optimize it. | 我的第一个算法就是两层循环，然后再优化。
+w: array | /əˈreɪ/ | n. | 数组 | 重音在后 a-RAY。sorted array、an empty array、array of integers。 | The input is an unsorted array of integers. | 输入是一个没排序的整数数组。
+w: hash map | /ˈhæʃ ˌmæp/ | phr. | 哈希表 | 也说 hash table、map、dictionary；在 JS 里就是 Map 或普通对象。平均查找是 O(1)。 | If I use a hash map, each lookup is O of 1. | 如果用哈希表，每次查找都是 O(1)。
+w: recursion | /rɪˈkɜːrʒn/ | n. | 递归 | 形容词 recursive。讲递归时记得提 base case（终止条件）和栈溢出（stack overflow）风险。 | Recursion is clean here, but a very deep tree could overflow the stack. | 这里用递归很简洁，但树太深的话可能会栈溢出。
+w: iterate | /ˈɪtəreɪt/ | v. | 遍历；迭代 | iterate over / through an array。产品里也指快速迭代：iterate on the design。 | I'll iterate over the array once and keep a running total. | 我遍历数组一次，同时记一个累计和。
+
+=GROUP 🧑‍💻 | 编码与工具 | 先暴力，再优化：聊复杂度
+tip: 标准套路：先说暴力解法和它的复杂度 → 问自己 Can we do better? → 用合适的数据结构优化 → 说清楚新的时间和空间复杂度。
+tip: Big O 的读法：O(1) 读 "O of one"，O(n) 读 "O of n"，O(n²) 读 "O of n squared"，O(log n) 读 "O of log n"。
+w: brute force | /ˌbruːt ˈfɔːrs/ | phr. | 暴力解法 | The brute force approach is to ...。先说暴力解法完全没问题，面试官就是想看你怎么一步步优化。 | The brute force solution checks every pair, so it's O of n squared. | 暴力解法会检查每一对，所以是 O(n²)。
+w: optimal | /ˈɑːptɪməl/ | adj. | 最优的 | optimal solution。别说 most optimal（optimal 本身已经是「最」）。 | That works, but it's not optimal. Can we do it in one pass? | 这样能行，但不是最优的。能一次遍历搞定吗？
+w: time complexity | /ˈtaɪm kəmˌpleksəti/ | phr. | 时间复杂度 | What's the time complexity? — It's O of n. | The time complexity is O of n, because we only go through the list once. | 时间复杂度是 O(n)，因为我们只遍历了一次列表。
+w: space complexity | /ˈspeɪs kəmˌpleksəti/ | phr. | 空间复杂度 | 用哈希表时常是 O(n)。面试官爱追问取舍：We trade memory for speed.（用空间换时间） | The space complexity goes up to O of n because of the map. | 因为用了 map，空间复杂度上升到 O(n)。
+w: Big O | /ˌbɪɡ ˈoʊ/ | phr. | 大 O 表示法 | 全称 Big O notation。面试官常问 What's the Big O?（复杂度是多少？） | In Big O terms, the nested loop is O of n squared. | 用大 O 表示，这个嵌套循环是 O(n²)。
+
+=DIALOGUE
+#80 现场编程：两笔付款凑出目标金额 | 开发者 Mei 在线上技术面里做一道题，面试官 Daniel 在共享编辑器里看她写代码。
+@ Daniel, Mei
+A: Okay Mei, here's the problem. Given an array of payment amounts and a target, return two payments that add up to the target. | 好 Mei，题目是这样的：给你一个付款金额数组和一个目标值，返回加起来等于目标值的两笔付款。
+B: Got it. Do you mind if I think out loud? | 明白。我边想边说，你介意吗？
+A: {Please do}. That's exactly what we want to hear. | 请说，我们就想听这个。
+B: First, {a couple of quick questions}. Is the array sorted? And can amounts repeat? | 首先，问几个小问题。数组是排好序的吗？金额会重复吗？
+A: Not sorted. Repeats are possible. Just return the two indices. | 没排序，可能重复。返回两个下标就行。
+B: Okay. The brute force way is to check every pair with two loops. | 好。暴力解法是用两层循环检查每一对。
+A: And the time complexity? | 时间复杂度呢？
+B: O of n squared. The space complexity is O of 1, because we don't store anything. | O(n²)。空间复杂度是 O(1)，因为我们什么都不存。
+A: Good. {Can we do better}? | 很好。能更好吗？
+~ 优化
+B: Hmm, let me think... I need faster lookups. What data structure gives me that? A hash map. | 嗯，让我想想……我需要更快的查找。哪种数据结构能做到？哈希表。
+A: {Go on}. | 继续说。
+B: I iterate over the array once. For each amount, I check if the target minus that amount is already in the map. | 我遍历数组一次。对每个金额，检查目标值减去它的结果是不是已经在 map 里。
+A: And if it's not? | 如果不在呢？
+B: Then I store the amount and its index, and move on. Does that make sense? | 那就把这个金额和它的下标存进去，继续往下走。这样讲清楚吗？
+A: Makes total sense. So what's the Big O now? | 完全清楚。那现在复杂度是多少？
+B: O of n time, and O of n space. We trade memory for speed. | 时间 O(n)，空间 O(n)。用空间换时间。
+A: Is that optimal? | 这是最优的吗？
+B: I think so. We have to look at every amount at least once anyway. | 我觉得是。反正每个金额至少都得看一次。
+~ 检查边界情况
+A: Okay, let's look at your code. What happens with two equal amounts, like 50 and 50? | 好，我们看看你的代码。如果有两个相同的金额，比如 50 和 50，会怎样？
+B: I check the map before I store the amount, so it should still work. | 我是先查 map 再存，所以应该没问题。
+A: Right. But what if the array is empty? | 对。但如果数组是空的呢？
+B: Oh, {good catch}. Right now it returns undefined. I'll return an empty array instead. | 哦，眼尖。现在会返回 undefined，我改成返回空数组。
+A: Nice. Would recursion help here at all? | 不错。递归在这里有用吗？
+B: Not really. Recursion is great for trees. For a flat list, a loop is simpler. | 不太有用。递归适合处理树，平铺的列表用循环更简单。
+A: Agreed. And if the input were sorted, what algorithm would you use? | 同意。如果输入是排好序的，你会用什么算法？
+B: Off the top of my head, two pointers. One from each end. That's O of 1 space. | 凭印象的话，双指针，两头各一个。空间是 O(1)。
+A: {That's all from me}. You explained everything really clearly. | 我这边就这些了。你每一步都讲得很清楚。
+B: Thanks, Daniel. {That was fun}, actually. | 谢谢 Daniel，其实挺好玩的。
+* Do you mind if I ...? | 我……你介意吗？ | Do you mind if I write some pseudocode first? | 我先写一点伪代码，你介意吗？
+* The brute force way is to ... That's O of ... | 暴力解法是……，复杂度是…… | The brute force way is to sort first. That's O of n log n. | 暴力解法是先排序，复杂度是 O(n log n)。
+* What if I use a ...? | 要是我用……呢？ | What if I use a set to track the values I've seen? | 要是我用一个 set 记录见过的值呢？
+* ... Does that make sense? | ……这样讲清楚吗？ | I'll handle the empty input first, then the main loop. Does that make sense? | 我先处理空输入，再写主循环。这样讲清楚吗？
+* Off the top of my head, ... | 凭印象，…… | Off the top of my head, a binary search would work here. | 凭印象，这里用二分查找应该可以。
+! 技术面试五步口头模板，每道题都这么走：1. Clarify: Is the array sorted? Can values repeat? 2. Brute force: The brute force way is ... That's O of n squared. 3. Optimize: Let me think... What if I use a hash map? 4. Code and think out loud. 5. Test: What about an empty array? Does that make sense?
