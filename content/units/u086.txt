@@ -1,0 +1,68 @@
+=UNIT 86 | 合同和工作范围
+
+=GROUP 🧾 | 自由职业与商务 | 签之前：搞清楚有哪些文件
+tip: 自由职业常见的三份文件：NDA（保密协议，最先签）、主合同（contract，规定双方关系）、SOW（工作范围说明，写清楚做什么、交什么、多少钱）。范围写得越细，以后吵架越少。
+tip: 对合同有疑问完全正常，直接问：Most of it looks good. I just have a few questions about the liability clause. 不要因为英语不好就闭眼签。
+fam: agree → agreement；bind → binding → legally binding；confident（自信）≠ confidential（保密）
+w: contract | /ˈkɑːntrækt/ | n. | 合同 | sign a contract / under contract。名词重音在前：CON-tract。contractor 是「承包人、合同工」，自由职业者在合同里常被称为 contractor。 | I never start work before the contract is signed. | 合同签好之前我从不开工。
+w: agreement | /əˈɡriːmənt/ | n. | 协议 | 比 contract 范围更广，正式合同名称里常见：Service Agreement、Freelance Agreement。也指口头上的共识：We reached an agreement. | Once we both sign it, the change becomes part of our agreement. | 我们双方签字之后，这个变更就成为协议的一部分。
+w: statement of work | /ˈsteɪtmənt əv wɜːrk/ | phr. | 工作说明书；工作范围说明 | 简称 SOW（读字母 S-O-W）。列出具体任务、交付物、时间和价格。不在 SOW 里的，就是额外的工作。 | The referral program isn't in the statement of work. | 推荐奖励功能不在工作范围说明里。
+w: NDA | /ˌen diː ˈeɪ/ | abbr. | 保密协议 | non-disclosure agreement 的缩写。说法：sign an NDA（注意用 an，因为 N 的读音以元音开头）。 | They asked me to sign an NDA before the first call. | 他们要求我在第一次通话前签一份保密协议。
+w: terms and conditions | /tɜːrmz ən kənˈdɪʃənz/ | phr. | 条款与条件 | 合同里的一般性条款，也常缩写 T&Cs。口语：What are your terms? 也是在问合作条件。 | Please read the terms and conditions before you sign. | 签字之前请先读一下条款与条件。
+w: legally binding | /ˈliːɡəli ˈbaɪndɪŋ/ | phr. | 具有法律约束力的 | a legally binding contract。在多数国家，双方确认的邮件也可能有约束力，所以重要的事情要写清楚。 | A signed change request is just as legally binding as the original contract. | 签过字的变更申请和原合同一样具有法律约束力。
+
+=GROUP 🧾 | 自由职业与商务 | 读懂关键条款
+tip: 自由职业者最该看的三个条款：知识产权（钱付清前代码归谁）、责任上限（出事最多赔多少）、终止条款（提前结束怎么结算）。
+tip: 想改条款时不要说 I don't accept this.，用商量的语气：Would you be open to capping the liability at the project fee?
+fam: liable → liability；terminate → termination；warrant → warranty
+w: clause | /klɔːz/ | n. | 条款 | 合同里的一条：the payment clause / the IP clause / the termination clause。读音和 claws 一样。 | Can we add a clause about reusing my own open-source libraries? | 我们能加一条关于我复用自己开源库的条款吗？
+w: intellectual property | /ˌɪntəˈlektʃuəl ˈprɑːpərti/ | phr. | 知识产权 | 简称 IP（读字母 I-P）。常见安排：the client owns the IP once the final invoice is paid。 | The intellectual property transfers to you once the final invoice is paid. | 尾款付清后，知识产权就转给你们。
+w: liability | /ˌlaɪəˈbɪləti/ | n. | 法律责任；赔偿责任 | 常说 limit / cap liability（限制责任上限），unlimited liability（无限责任）对自由职业者风险很大。 | Could we cap my liability at the total project fee? | 能不能把我的赔偿责任上限定为项目总费用？
+w: terminate | /ˈtɜːrmɪneɪt/ | v. | 终止（合同） | terminate the contract / agreement，比 end 正式。常见写法：Either party may terminate with 14 days' notice. | Either side can terminate the contract with two weeks' notice. | 任何一方都可以提前两周通知终止合同。
+w: warranty | /ˈwɔːrənti/ | n. | 质保；保修 | 软件合同里一般指交付后一段时间内免费修 bug：a 30-day warranty。注意：新功能不在质保范围内。 | The warranty covers bugs for 30 days, not new features. | 质保期 30 天，只包修 bug，不包新功能。
+w: confidential | /ˌkɑːnfɪˈdenʃl/ | adj. | 保密的；机密的 | keep something confidential。邮件开头常见 Confidential: please don't share. 别和 confident（自信）混。 | All user data and business plans will stay confidential. | 所有用户数据和商业计划都会严格保密。
+
+=GROUP 🤝 | 会议与协作 | 守住范围：改需求要走流程
+tip: 客户说 It's just a small change 的时候，就是 scope creep 开始的时候。不要直接拒绝，也不要默默多做，而是：Happy to do it. Since it's outside the scope, I'll send a change request.
+tip: 所有口头答应的事，当天用邮件确认：Just to confirm what we discussed today... 「白纸黑字」英文叫 in writing。
+fam: revise → revision；extend → extension；request → change request
+w: scope creep | /skoʊp kriːp/ | phr. | 范围蔓延；需求不断膨胀 | 项目范围被一点点「顺便」加大，钱和时间却不变。creep 本义是「慢慢爬」。 | Small "quick favors" are how scope creep starts. | 一个个「顺手帮个小忙」，就是需求膨胀的开始。
+w: change request | /tʃeɪndʒ rɪˈkwest/ | phr. | 变更申请 | 范围外的新需求走这个流程：写清楚改什么、多少钱、多几天，双方签字。 | I'll send you a change request with the cost and the new timeline. | 我会把费用和新的时间表写进一份变更申请发给你。
+w: revision | /rɪˈvɪʒn/ | n. | 修改；修订 | 报价里常写 includes two rounds of revisions（包含两轮修改）。修改指改已有的东西，不是加新功能。 | The quote includes two rounds of revisions on the design. | 报价包含两轮设计修改。
+w: deadline extension | /ˈdedlaɪn ɪkˈstenʃn/ | phr. | 延长截止日期 | 常说 ask for / request / get a deadline extension。范围加了，截止日期也要跟着延，这是专业而不是找借口。 | The new feature means we'll need a three-day deadline extension. | 加了新功能，意味着截止日期要延后三天。
+w: in writing | /ɪn ˈraɪtɪŋ/ | phr. | 书面形式；白纸黑字 | put something in writing / confirm in writing。口头答应过的价格和范围，一定要书面确认。 | Could you confirm the new scope in writing? | 你能书面确认一下新的工作范围吗？
+
+=DIALOGUE
+#86 过合同，以及第一次「需求膨胀」 | 自由开发者 Leo 和客户 Northpeak Labs 的运营负责人 Rachel 一起过合同；两周后，Rachel 想「顺便」加一个新功能。
+@ Rachel, Leo
+A: Hi Leo. Did you {get a chance to} read the contract? | 嗨 Leo，合同你看过了吗？
+B: I did, thanks. Most of it looks good. I just have a few questions. | 看了，谢谢。大部分都没问题，只有几个小问题。
+A: Sure, {go ahead}. | 好，你说。
+B: First, the NDA. I'm happy to sign it. Can I still show the project in my portfolio? | 第一个是保密协议，我很乐意签。项目上线后我还能放到作品集里吗？
+A: Only the public parts. Anything confidential, like user data, stays private. | 只能放公开的部分。用户数据这类机密的东西不能公开。
+B: Totally fair. Next, the intellectual property. You own the code once the final invoice is paid, right? | 完全合理。第二个是知识产权：尾款付清后代码归你们，对吧？
+A: Right. Is that a problem? | 对。有问题吗？
+B: No, that's standard. But I'd like to keep my own reusable libraries. Can we add a clause about that? | 没有，这很常规。不过我想保留我自己的通用库。能不能加一条这方面的条款？
+A: I think so. What else? | 应该可以。还有吗？
+B: The liability section. Right now it's unlimited. Would you be open to capping it at the project fee? | 赔偿责任那部分，现在是无上限的。你们能接受把上限定在项目费用吗？
+A: I'll check with our lawyer, but that sounds reasonable. | 我要跟律师确认一下，不过听起来挺合理。
+B: Thanks. Also, there's a 30-day warranty. I'll fix any bugs for free during that time. | 谢谢。另外有 30 天质保，这期间有 bug 我都免费修。
+A: Great. And either side can terminate with two weeks' notice? | 好的。双方都可以提前两周通知终止合同，对吧？
+B: Yes, as long as the work done so far is paid. | 对，只要把已经完成的部分结清就行。
+~ 两周后
+A: Hey Leo, {quick favor}. Can you add a referral program too? It's pretty small. | 嗨 Leo，帮个小忙。你能顺便加一个推荐奖励功能吗？挺小的。
+B: {Happy to help}. But it's not in the statement of work, so I'll need to send a change request. | 很乐意帮忙。不过它不在工作范围说明里，所以我得发一份变更申请。
+A: Oh. I thought it was just a small revision. | 哦，我以为这只是个小修改。
+B: Revisions are changes to existing features. This is a new feature. It's about three extra days. | 修改是指改已有的功能，这个是新功能，大概要多三天。
+A: Hmm. Can't you just {squeeze it in}? | 嗯，你不能顺手挤一挤时间做了吗？
+B: {I'd rather not}. Little extras like this are how scope creep starts. It's not good for either of us. | 我不太想这么做。这种小小的额外需求就是范围膨胀的开始，对我们双方都不好。
+A: {Fair point}. So what do you need? | 有道理。那你需要什么？
+B: A three-day deadline extension, plus the extra fee. I'll send it to you in writing today. | 截止日期延后三天，再加上额外费用。我今天书面发给你。
+A: OK. Once we both sign it, it's part of the agreement? | 好。我们双方签字之后，它就是协议的一部分了？
+B: Exactly. It's legally binding, just like the original terms and conditions. | 没错。它和原来的条款与条件一样，具有法律约束力。
+* Most of it looks good. I just have a few questions about ... | 大部分都没问题，只是对……有几个问题。 | Most of it looks good. I just have a few questions about the payment schedule. | 大部分都没问题，只是对付款时间安排有几个问题。
+* Would you be open to ...? | 你们能接受……吗？ | Would you be open to splitting the payment into two milestones? | 你们能接受把付款分成两个阶段吗？
+* Happy to help. But it's not in ..., so ... | 很乐意帮忙。不过这不在……里，所以…… | Happy to help. But it's not in the original scope, so I'll send a quick quote first. | 很乐意帮忙。不过这不在原来的范围里，所以我先发个简单的报价。
+* ... is/are how ... starts. | ……就是……的开始。 | Unclear requirements are how most project fights start. | 需求不清楚就是大部分项目纠纷的开始。
+* I'll send it to you in writing ... | 我会……把它书面发给你。 | I'll send it to you in writing after the call. | 通话结束后我会书面发给你。
+! 客户要加需求时，回复这段（中英都背）：Happy to help with this! Since it's not in the statement of work, I'll treat it as a change request. It adds about three days, so we'll need a short deadline extension and an extra fee. I'll send the details in writing today, and I'll start as soon as you sign. 先说好，再说流程，最后给具体数字。
